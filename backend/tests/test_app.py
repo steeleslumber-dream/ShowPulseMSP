@@ -37,7 +37,7 @@ def client(repo, monkeypatch):
 
 def test_all_venues_and_aliases():
     assert len(VENUES) == 44
-    assert resolve_venue("black water bar").id == "blackwater-bar"
+    assert resolve_venue("7th Street Entry").id == "7th-st-entry"
     assert resolve_venue("Dantes").id == "amsterdam"
     assert resolve_venue("Moda Center") is None
 
@@ -138,7 +138,7 @@ def test_jsonld_scraper_converts_utc_to_local():
           {"@type": "ComedyEvent", "name": "Jokes", "startDate": "2027-01-03"}]
     [out] = parse_jsonld(resolve_venue("Icehouse"), f'<script type="application/ld+json">{json.dumps(ld)}</script>')
     assert (out["title"], out["date"], out["time"], out["price"]) == ("Late & Loud", "2027-01-02", "23:00", "$13.15–$19")
-    assert out["source_url"] == "https://www.icehouse.org/e/1"
+    assert out["source_url"] == "https://icehouse.turntabletickets.com/e/1"
 
 
 def test_pages_export_keeps_data_and_drops_cancelled(tmp_path, repo):
