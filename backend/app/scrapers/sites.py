@@ -238,12 +238,50 @@ def bunkers(venue, soup):
                 yield event(venue, parts[i + 2], parse_date(part))
 
 
+def events_calendar(venue, soup):
+    """White Squirrel and MetroNOME run the same WordPress calendar."""
+    for n in soup.select("li.tribe-events-calendar-list__event-row"):
+        title = text_of(n, ".tribe-events-calendar-list__event-title")
+        if re.search(r"happy hour|league night|bogo", title, re.I):
+            continue  # taproom specials, not shows
+        tag = n.select_one("time.tribe-events-calendar-list__event-date-tag-datetime")
+        start = text_of(n, ".tribe-events-calendar-list__event-datetime").split("@")[-1].split(" - ")[0]
+        yield event(venue, title, tag.get("datetime") if tag else None, parse_time(start),
+                    url=_href(n, "a.tribe-events-calendar-list__event-title-link"))
+
+
+def club_331(venue, soup):
+    """One block per day, holding one paragraph per act with its time."""
+    for n in soup.select("div.event"):
+        day = parse_date(f"{text_of(n, '.event-date .month')} {text_of(n, '.event-date .date')}")
+        for p in n.select(".event-content p"):
+            text = " ".join(p.get_text(" ", strip=True).split())
+            clock = re.search(r"\b(\d{1,2})(?::(\d\d))?\s*(?:[ap]m)?\s*(?:-\s*\d{1,2}(?::\d\d)?\s*)?([ap])m\b", text, re.I)
+            if not clock:
+                continue  # notes without a set time
+            when = parse_time(f"{clock[1]}:{clock[2] or '00'} {clock[3]}m")
+            yield event(venue, text[:clock.start()].strip(" -|,"), day, when, url=_href(p, "a"))
+
+
+def music_cafe(venue, soup):
+    """A table of date, weekday, band."""
+    parts = list(soup.stripped_strings)
+    for i, part in enumerate(parts[:-2]):
+        m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(20\d\d)", part)
+        if m and parts[i + 1].endswith("day"):
+            title = " ".join(parts[i + 2].split())
+            if not re.fullmatch(r"(\d{1,2}/\d{1,2}/20\d\d|closed.*)", title, re.I):
+                yield event(venue, title, infer_date(int(m[1]), int(m[2]), int(m[3])))
+
+
 READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": cedar,
            "hook-and-ladder": hook_and_ladder, "icehouse": icehouse, "underground": underground,
            "grand-casino-arena": event_items, "roy-wilkins": event_items, "berlin": berlin,
            "orpheum": hennepin, "pantages": hennepin, "green-room": green_room, "pillar-forum": pillar,
            "crooners": crooners, "state-fair-grandstand": state_fair, "ordway": ordway,
-           "bunkers": bunkers}
+           "bunkers": bunkers,
+           "white-squirrel": events_calendar, "metronome": events_calendar, "331-club": club_331,
+           "mn-music-cafe": music_cafe}
 
 
 def keep(venue, events: list[dict]) -> list[dict]:
@@ -265,6 +303,10 @@ def _months_ahead(count: int) -> list[tuple[int, int]]:
 def next_pages(venue, html: str) -> list[str]:
     if venue.id in FIRST_AVE:
         return [f"{venue.calendar_url}?start_date={y}{m:02d}01" for y, m in _months_ahead(6)]
+    if venue.id == "white-squirrel":
+        return [f"{venue.calendar_url}list/page/{n}/" for n in range(2, 7)]
+    if venue.id == "metronome":
+        return [f"{venue.calendar_url}list/page/{n}/" for n in range(2, 7)]
     if venue.id == "dakota":
         return [f"{venue.calendar_url}{y}-{m:02d}/" for y, m in _months_ahead(3)]
     return []
