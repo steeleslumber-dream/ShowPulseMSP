@@ -128,7 +128,8 @@ def browse(url: str, pick: str | None) -> str:
         page = browser.new_page(user_agent=USER_AGENT)
         page.goto(url, wait_until="networkidle", timeout=45000)
         if pick:
-            page.locator("li", has_text=re.compile(rf"^\s*{pick}\s*$")).first.click(timeout=10000)
+            page.locator(".category-dropdown button.select").first.click(timeout=10000)
+            page.locator(".event_filter_item", has_text=re.compile(rf"^\s*{pick}\s*$")).first.click(timeout=10000)
             page.wait_for_timeout(4000)
         for _ in range(12):
             more, before = page.locator("#loadMoreEvents"), page.locator(".eventItem").count()
