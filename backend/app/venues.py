@@ -14,7 +14,7 @@ class Venue:
 
 
 VENUES: tuple[Venue, ...] = (
-    Venue('armory', 'The Armory', 'https://armorymn.com/', ('armory',)),
+    Venue('armory', 'The Armory', 'https://first-avenue.com/shows/', ('armory',)),
     Venue('orpheum', 'Orpheum Theatre', 'https://hennepinarts.org/events', ('orpheum theater', 'orpheum')),
     Venue('fillmore', 'The Fillmore Minneapolis', 'https://www.fillmoreminneapolis.com/shows', ('fillmore',)),
     Venue('first-avenue', 'First Avenue (Mainroom)', 'https://first-avenue.com/shows/', ('first avenue', 'first ave', 'mainroom')),

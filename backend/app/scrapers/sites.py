@@ -1,11 +1,12 @@
 """Free per-site readers (no LLM). Venues that share a website platform share a reader."""
+import json
 import re
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-from ..config import show_day
+from ..config import PACIFIC, show_day
 
 MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 _MONTH_DAY = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(20\d\d))?", re.I)
@@ -81,7 +82,7 @@ def _plain(name: str) -> str:
 # Rooms named on First Avenue's own all-venue calendar
 FIRST_AVE = {"first-avenue": "First Avenue", "fine-line": "Fine Line", "7th-st-entry": "7th St Entry",
              "palace": "Palace Theatre", "fitzgerald": "Fitzgerald Theater", "turf-club": "Turf Club",
-             "amsterdam": "Amsterdam Bar & Hall", "clown-lounge": "Clown Lounge"}
+             "amsterdam": "Amsterdam Bar & Hall", "armory": "Armory", "clown-lounge": "Clown Lounge"}
 
 
 def first_avenue(venue, soup):
@@ -200,21 +201,18 @@ def pillar(venue, soup):
         yield event(venue, m[1].replace("-", " ").title(), day, url=a["href"])
 
 
-def armory(venue, soup):
-    for n in soup.select("article.category-events.category-music"):
-        when = text_of(n, ".post_date")
-        show = re.search(r"show at (\d{1,2}):(\d\d)", when, re.I)
-        clock = f"{int(show[1]) % 12 + 12:02d}:{show[2]}" if show else None  # listed times are evenings
-        age = re.search(r"\b(18\+|21\+|All Ages)", when)
-        yield event(venue, text_of(n, "h2.post-title"), parse_date(when), clock, age=age[1] if age else None,
-                    url=_href(n, "a[href*='/events/']"))
-
-
 def crooners(venue, soup):
-    for n in soup.select(".eventbriteEventCard"):
-        yield event(venue, text_of(n, ".eventbriteEventCard__title"), parse_date(text_of(n, ".eventbriteEventCard__date")),
-                    parse_time(text_of(n, ".eventbriteEventCard__time")), text_of(n, ".eventbriteEventCard__price"),
-                    url=_href(n, ".eventbriteEventCard__titleLink"))
+    """The calendar page carries every show as JSON."""
+    tag = soup.select_one("script.eventbriteEventListing__data")
+    data = json.loads(tag.string) if tag else []
+    rooms = next((x for x in data if isinstance(x, dict)), {})
+    for show in next((x for x in data if isinstance(x, list)), []):
+        start = datetime.fromtimestamp(show["start"], PACIFIC)
+        if start.date() < show_day() - timedelta(days=1):
+            continue
+        room = rooms.get(str(show.get("venue")))
+        title = f"{show['title']} ({room})" if room else show["title"]
+        yield event(venue, title, start.date().isoformat(), start.strftime("%H:%M"), show.get("price"), url=show.get("url"))
 
 
 def state_fair(venue, soup):
@@ -244,7 +242,7 @@ READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": 
            "hook-and-ladder": hook_and_ladder, "icehouse": icehouse, "underground": underground,
            "grand-casino-arena": event_items, "roy-wilkins": event_items, "berlin": berlin,
            "orpheum": hennepin, "pantages": hennepin, "green-room": green_room, "pillar-forum": pillar,
-           "armory": armory, "crooners": crooners, "state-fair-grandstand": state_fair, "ordway": ordway,
+           "crooners": crooners, "state-fair-grandstand": state_fair, "ordway": ordway,
            "bunkers": bunkers}
 
 
