@@ -136,6 +136,10 @@
    "apple": null,
    "genre": null
   },
+  "ancestraltongue": {
+   "apple": "https://music.apple.com/us/artist/ancestral-tongue/6818602890",
+   "genre": null
+  },
   "andrewbradyplaysmozartsbassoonconcerto": {
    "apple": null,
    "genre": null
@@ -153,6 +157,10 @@
    "genre": null
   },
   "aneveningofjamestaylor": {
+   "apple": null,
+   "genre": null
+  },
+  "angiedivebarfashion": {
    "apple": null,
    "genre": null
   },
@@ -255,6 +263,10 @@
   "badgirlsclub": {
    "apple": "https://music.apple.com/us/artist/badgirlsclub/1600979238",
    "genre": "Punk"
+  },
+  "badmama": {
+   "apple": "https://music.apple.com/us/artist/bad-mama/1697686003",
+   "genre": "Rock"
   },
   "badplusfarewelltourfinale": {
    "apple": null,
@@ -360,6 +372,10 @@
    "apple": "https://music.apple.com/us/artist/bizhiki/1740815856",
    "genre": "Indie & Alternative"
   },
+  "bluecanyon": {
+   "apple": "https://music.apple.com/us/artist/blue-canyon/1714902317",
+   "genre": null
+  },
   "bluegrasssunday": {
    "apple": null,
    "genre": null
@@ -403,6 +419,10 @@
   "braymores": {
    "apple": "https://music.apple.com/us/artist/the-braymores/1686649595",
    "genre": "Indie & Alternative"
+  },
+  "bretthollanddirtbikeboyfriend420bash": {
+   "apple": null,
+   "genre": null
   },
   "brightyoungthings": {
    "apple": "https://music.apple.com/us/artist/bright-young-things/1798887223",
@@ -872,6 +892,10 @@
    "apple": "https://music.apple.com/us/artist/eddie-and-the-getaway/1529710693",
    "genre": "Folk & Country"
   },
+  "efmijamband": {
+   "apple": null,
+   "genre": null
+  },
   "elder": {
    "apple": "https://music.apple.com/us/artist/elder/461077602",
    "genre": "Rock"
@@ -925,6 +949,10 @@
    "genre": null
   },
   "errlwwitchtree": {
+   "apple": null,
+   "genre": null
+  },
+  "evanminskerproject": {
    "apple": null,
    "genre": null
   },
@@ -1037,6 +1065,10 @@
    "genre": "Pop"
   },
   "frend": {
+   "apple": null,
+   "genre": null
+  },
+  "fromneworleans": {
    "apple": null,
    "genre": null
   },
@@ -1236,6 +1268,10 @@
    "apple": "https://music.apple.com/us/artist/the-hellp/1143680187",
    "genre": "Electronic"
   },
+  "hellseher": {
+   "apple": "https://music.apple.com/us/artist/hellseher/1439575122",
+   "genre": "Electronic"
+  },
   "hermanosgutierrez": {
    "apple": "https://music.apple.com/us/artist/hermanos-guti%C3%A9rrez/1218012318",
    "genre": "World & Latin"
@@ -1377,6 +1413,10 @@
    "genre": null
   },
   "jaybeeandtheroutine912": {
+   "apple": null,
+   "genre": null
+  },
+  "jayskiandthedawn": {
    "apple": null,
    "genre": null
   },
@@ -1820,6 +1860,10 @@
    "apple": null,
    "genre": null
   },
+  "mattparkinspresents": {
+   "apple": null,
+   "genre": null
+  },
   "maygenandthebirdwatcherandsplash": {
    "apple": null,
    "genre": null
@@ -1851,6 +1895,10 @@
   "miadorr": {
    "apple": "https://music.apple.com/us/artist/mia-dorr/1499182302",
    "genre": "Jazz & Blues"
+  },
+  "micksterlingandthestudbrothers": {
+   "apple": null,
+   "genre": null
   },
   "mickydolenz": {
    "apple": "https://music.apple.com/us/artist/micky-dolenz/23423986",
@@ -1937,6 +1985,10 @@
    "genre": null
   },
   "mondaysmetronome": {
+   "apple": null,
+   "genre": null
+  },
+  "morpheusfundraiser": {
    "apple": null,
    "genre": null
   },
@@ -2056,6 +2108,10 @@
    "apple": "https://music.apple.com/us/artist/northern-hammer/1600961089",
    "genre": "Metal"
   },
+  "notimeforfame": {
+   "apple": "https://music.apple.com/us/artist/no-time-for-fame/1514957774",
+   "genre": "Rock"
+  },
   "novajazzorchestra79": {
    "apple": null,
    "genre": null
@@ -2063,6 +2119,10 @@
   "nurd": {
    "apple": "https://music.apple.com/us/artist/nur-d/1401345021",
    "genre": "Hip-Hop & R&B"
+  },
+  "oldcountryboys": {
+   "apple": null,
+   "genre": null
   },
   "oldgodsofappalachia": {
    "apple": null,
@@ -2468,6 +2528,10 @@
    "apple": "https://music.apple.com/us/artist/shit-dumpster/1885405951",
    "genre": null
   },
+  "shoelessrevolution": {
+   "apple": "https://music.apple.com/us/artist/shoeless-revolution/294143618",
+   "genre": "Pop"
+  },
   "shortpayriders": {
    "apple": "https://music.apple.com/us/artist/the-short-pay-riders/1557772662",
    "genre": "Folk & Country"
@@ -2519,6 +2583,10 @@
   "sirpsycho": {
    "apple": "https://music.apple.com/us/artist/sir-psycho/1871496334",
    "genre": "Hip-Hop & R&B"
+  },
+  "skedydahcronwood": {
+   "apple": null,
+   "genre": null
   },
   "slipperypeoplethemusicoftalkingheads": {
    "apple": null,
@@ -2623,6 +2691,10 @@
   "steepwaterband": {
    "apple": "https://music.apple.com/us/artist/the-steepwater-band/7432278",
    "genre": "Rock"
+  },
+  "stereokitchen": {
+   "apple": "https://music.apple.com/us/artist/stereokitchen/358939822",
+   "genre": "Electronic"
   },
   "steveclarkesmusicalbirthdaycelebration": {
    "apple": null,
@@ -3512,6 +3584,81 @@
   "bunkers|2027-03-18|jaybeeandtheroutine": "2026-12-28T20:09:52+00:00",
   "bunkers|2027-03-19|highandmighty": "2026-12-28T20:09:52+00:00",
   "bunkers|2027-03-20|goodthebadandthefunky": "2026-12-28T20:09:52+00:00",
+  "bunkers|2027-03-21|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-23|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-24|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-25|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-26|someshittycoverband": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-27|chaseandovation": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-28|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-30|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-03-31|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-01|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-02|rfactor": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-03|70smagicsunshineband": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-04|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-06|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-07|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-08|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-09|danristromandthebigthrowdown": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-10|gbleighton": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-11|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-13|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-14|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-15|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-16|shoelessrevolution": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-17|goodthebadandthefunky": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-18|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-20|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-21|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-22|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-23|someshittycoverband": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-24|micksterlingandthestudbrothers": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-25|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-27|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-28|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-29|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-04-30|chaseandovation": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-01|stereokitchen": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-02|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-04|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-05|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-06|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-07|alexrossi": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-08|belfastcowboys": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-09|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-11|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-12|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-13|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-14|goodthebadandthefunky": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-15|demitrirallisband": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-16|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-18|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-19|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-20|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-21|someshittycoverband": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-22|fromneworleans17yroldsensationrivereckertwithtwine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-23|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-25|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-26|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-27|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-29|highandmighty": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-05-30|drmamboscombo": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-01|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-02|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-03|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-06|drmamboscomboweeklyfor40yearshereatbunkers": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-08|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-09|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-10|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-13|drmamboscomboweeklyfor40yearshereatbunkers": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-15|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-16|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-17|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-20|drmamboscomboweeklyfor40yearshereatbunkers": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-22|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-23|twine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-24|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
   "cabooze|2026-12-31|ultimatenewyearseveparty": "",
   "cabooze|2027-01-01|firstdance": "",
   "cabooze|2027-01-02|rockolive": "",
@@ -3813,6 +3960,74 @@
   "driftwood|2027-03-20|tincantelehone": "2026-12-28T20:09:52+00:00",
   "driftwood|2027-03-21|arthousetheaterproductions": "2026-12-28T20:09:52+00:00",
   "driftwood|2027-03-21|phineandfriends": "2026-12-28T20:09:52+00:00",
+  "driftwood|2027-03-21|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-03-23|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-03-26|skedydahcronwood": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-03-27|machineryhill": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-03-28|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-03-28|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-03-28|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-03-30|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-04|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-04|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-04|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-05|acoustijam": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-06|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-09|efmijamband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-10|ancestraltongue": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-10|walkinloons": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-11|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-11|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-11|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-13|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-17|badmama": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-17|notimeforfame": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-18|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-18|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-18|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-20|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-25|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-25|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-25|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-27|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-02|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-02|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-02|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-03|acoustijam": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-04|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-09|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-09|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-09|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-11|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-16|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-16|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-16|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-18|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-22|comebacks": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-22|greatnorthern": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-23|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-23|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-23|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-25|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-29|hellseher": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-30|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-30|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-30|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-01|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-05|angiedivebarfashion": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-06|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-06|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-06|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-07|acoustijam": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-08|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-13|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-13|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-13|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-15|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-20|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-20|phineandfriends": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-20|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-22|stdominicstrio": "2026-12-28T20:15:19+00:00",
   "eagles-34|2026-12-30|missshannontinglers": "2026-12-28T20:09:52+00:00",
   "eagles-34|2026-12-31|joelgiffinnewyearparty": "2026-12-28T20:09:52+00:00",
   "eagles-34|2026-12-31|lgbtqlatindance": "2026-12-28T20:09:52+00:00",
@@ -3869,6 +4084,33 @@
   "eagles-34|2027-03-17|missshannonpresents": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-03-20|northernhammer": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-03-21|tailspin": "2026-12-28T20:09:52+00:00",
+  "eagles-34|2027-03-24|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-03-26|northernruinpunkfestival2027day1": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-03-27|evanminskerproject": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-03-27|northernruinpunkfestivalday2": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-03-28|johnnynocash": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-03-31|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-04|countrydoctorsband": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-07|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-11|bluecanyon": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-14|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-17|morpheusfundraiser": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-18|tcramblers": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-20|bretthollanddirtbikeboyfriend420bash": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-21|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-25|johnnynocash": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-28|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-02|countrydoctorsband": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-05|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-08|mattparkinspresentsvolsungasagaapothicmassiveshadowmasonlampsrahvn": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-09|neighborzband": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-12|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-16|tailspin": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-19|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-23|oldcountryboys": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-26|missshannonpresents": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-05-30|downtheroad": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-06-02|missshannonpresents": "2026-12-28T20:15:19+00:00",
   "fine-line|2026-12-31|finaldrophouseandtechnonyeparty": "",
   "fine-line|2027-01-09|drakenightadjaymandodedicationexperience": "",
   "fine-line|2027-01-15|missio": "",
@@ -3902,6 +4144,7 @@
   "fine-line|2027-03-06|croweboysandgareth": "",
   "fine-line|2027-03-07|noahrinker": "",
   "fine-line|2027-03-09|jackkaysandhisband": "",
+  "fine-line|2027-03-10|jayskiandthedawn": "2026-12-28T20:15:19+00:00",
   "fine-line|2027-03-11|tropidelic": "",
   "fine-line|2027-03-12|wasiaproject": "",
   "fine-line|2027-03-13|carolinerose": "",
@@ -4093,6 +4336,26 @@
   "merlins-rest|2027-03-17|music": "2026-12-28T20:09:52+00:00",
   "merlins-rest|2027-03-20|rootpickers": "2026-12-28T20:09:52+00:00",
   "merlins-rest|2027-03-21|bluegrasssunday": "2026-12-28T20:09:52+00:00",
+  "merlins-rest|2027-03-27|deanoandthedinosaurs": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-04-03|lochtune": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-04-04|bluegrasssunday": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-04-10|gusthebard": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-04-17|rootpickers": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-04-18|bluegrasssunday": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-04-19|shantysing": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-04-24|deanoandthedinosaurs": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-05-01|lochtune": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-05-02|bluegrasssunday": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-05-08|gusthebard": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-05-15|rootpickers": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-05-16|bluegrasssunday": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-05-17|shantysing": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-05-22|deanoandthedinosaurs": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-06-06|bluegrasssunday": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-06-12|gusthebard": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-06-20|bluegrasssunday": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-06-21|shantysing": "2026-12-28T20:15:19+00:00",
+  "merlins-rest|2027-06-26|deanoandthedinosaurs": "2026-12-28T20:15:19+00:00",
   "metronome|2026-12-28|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
   "metronome|2026-12-30|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
   "metronome|2027-01-02|saturdaynightjazzs1episode1": "2026-12-28T18:57:04+00:00",

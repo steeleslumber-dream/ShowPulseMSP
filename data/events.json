@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:03:54+00:00",
+ "updated_at": "2026-12-28T20:14:18+00:00",
  "events": [
   {
    "dedup_key": "crooners|2026-12-27|aneveningofintimatejazz",
@@ -14396,6 +14396,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "fine-line|2027-03-10|jayskiandthedawn",
+   "venue_id": "fine-line",
+   "title": "Jayski and the Dawn featuring Jay Lane",
+   "date": "2027-03-10",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/jayski-and-the-dawn-featuring-jay-lane/",
+   "source_urls": [
+    "https://first-avenue.com/event/jayski-and-the-dawn-featuring-jay-lane/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crooners|2027-03-11|heartlightamusicaltributetothelifeandlyricsofneildiamond",
    "venue_id": "crooners",
    "title": "Heartlight – A Musical Tribute to the Life and Lyrics of Neil Diamond (Main Stage Showroom)",
@@ -16026,6 +16042,6263 @@
    "source_url": "https://www.instagram.com/switchyard.band.mpls?igsh=eTJ6OTk2eXVubHZt",
    "source_urls": [
     "https://www.instagram.com/switchyard.band.mpls?igsh=eTJ6OTk2eXVubHZt"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-21|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-03-21",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-21|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-03-21",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-03-21|alexcameron",
+   "venue_id": "turf-club",
+   "title": "Alex Cameron",
+   "date": "2027-03-21",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-alex-cameron/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-alex-cameron/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-03-21|gamesweplay",
+   "venue_id": "amsterdam",
+   "title": "Games We Play",
+   "date": "2027-03-21",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-games-we-play/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-games-we-play/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dakota|2027-03-22|avishaicohentrio",
+   "venue_id": "dakota",
+   "title": "Avishai Cohen Trio",
+   "date": "2027-03-22",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/series/avishai-cohen-trio/2027-03-22/",
+   "source_urls": [
+    "https://www.dakotacooks.com/series/avishai-cohen-trio/2027-03-22/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-03-22|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-03-22",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-03-22/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-03-22/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dakota|2027-03-23|newyorkphilharmonicstringquartet",
+   "venue_id": "dakota",
+   "title": "New York Philharmonic String Quartet",
+   "date": "2027-03-23",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/series/new-york-philharmonic-string-quartet/2027-03-23/",
+   "source_urls": [
+    "https://www.dakotacooks.com/series/new-york-philharmonic-string-quartet/2027-03-23/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-23|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-03-23",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-03-23|franckvigroux",
+   "venue_id": "cedar",
+   "title": "Franck Vigroux with ZETI",
+   "date": "2027-03-23",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/franck-vigroux-zeti",
+   "source_urls": [
+    "https://www.thecedar.org/events/franck-vigroux-zeti"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-23|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-03-23",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-03-23|forager",
+   "venue_id": "7th-st-entry",
+   "title": "FORAGER",
+   "date": "2027-03-23",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-forager/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-forager/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-03-23|mrbrockofmodestmouse",
+   "venue_id": "fitzgerald",
+   "title": "Mr. Brock of Modest Mouse",
+   "date": "2027-03-23",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-mr-brock-of-modest-mouse/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-mr-brock-of-modest-mouse/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-03-24|magicnightsmetronome",
+   "venue_id": "metronome",
+   "title": "Magic Nights @ MetroNOME!",
+   "date": "2027-03-24",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-03-24/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-03-24/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-24|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-03-24",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-03-24|jigjam",
+   "venue_id": "cedar",
+   "title": "JigJam",
+   "date": "2027-03-24",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/jigjam",
+   "source_urls": [
+    "https://www.thecedar.org/events/jigjam"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dakota|2027-03-24|waltertrout",
+   "venue_id": "dakota",
+   "title": "Walter Trout",
+   "date": "2027-03-24",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/series/walter-trout/2027-03-24/2/",
+   "source_urls": [
+    "https://www.dakotacooks.com/series/walter-trout/2027-03-24/1/",
+    "https://www.dakotacooks.com/series/walter-trout/2027-03-24/2/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-24|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-03-24",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-03-24|nikorubio",
+   "venue_id": "7th-st-entry",
+   "title": "Niko Rubio",
+   "date": "2027-03-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-niko-rubio/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-niko-rubio/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-03-24|marywallopers",
+   "venue_id": "fine-line",
+   "title": "The Mary Wallopers",
+   "date": "2027-03-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-the-mary-wallopers/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-the-mary-wallopers/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-03-25|ghostedorenambarchijohanberthlingandandreaswerliin",
+   "venue_id": "cedar",
+   "title": "GHOSTED - Oren Ambarchi, Johan Berthling, and Andreas Werliin",
+   "date": "2027-03-25",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/ghosted",
+   "source_urls": [
+    "https://www.thecedar.org/events/ghosted"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-25|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-03-25",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-03-25|julianlagequartet",
+   "venue_id": "fitzgerald",
+   "title": "An Evening with Julian Lage Quartet",
+   "date": "2027-03-25",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-julian-lage-quartet/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-julian-lage-quartet/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-03-25|teenagefanclub",
+   "venue_id": "fine-line",
+   "title": "Teenage Fanclub",
+   "date": "2027-03-25",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-teenage-fanclub/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-teenage-fanclub/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-26|northernruinpunkfestival2027day1",
+   "venue_id": "eagles-34",
+   "title": "Northern Ruin Punk Festival 2027 day 1",
+   "date": "2027-03-26",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-26|skedydahcronwood",
+   "venue_id": "driftwood",
+   "title": "Skedydah/CronWood",
+   "date": "2027-03-26",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-03-26|bencookfeltzamostlysoloretrospective",
+   "venue_id": "metronome",
+   "title": "Ben Cook-Feltz – A Mostly Solo Retrospective; w/Special Guest Matthew French",
+   "date": "2027-03-26",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/ben-cook-feltz-a-mostly-solo-retrospective-w-special-guest-matthew-french/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/ben-cook-feltz-a-mostly-solo-retrospective-w-special-guest-matthew-french/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-03-26|manudelagoandmaxzt",
+   "venue_id": "cedar",
+   "title": "Manu Delago & Max ZT with May Klug",
+   "date": "2027-03-26",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/manu-delago-max-zt",
+   "source_urls": [
+    "https://www.thecedar.org/events/manu-delago-max-zt"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "green-room|2027-03-26|mc4d",
+   "venue_id": "green-room",
+   "title": "MC4D",
+   "date": "2027-03-26",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://shows.greenroommn.com/shows/mc4d-186230",
+   "source_urls": [
+    "https://shows.greenroommn.com/shows/mc4d-186230"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-26|someshittycoverband",
+   "venue_id": "bunkers",
+   "title": "Some Shitty Cover Band",
+   "date": "2027-03-26",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-03-26|akirayamaoka",
+   "venue_id": "fitzgerald",
+   "title": "Akira Yamaoka",
+   "date": "2027-03-26",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-akira-yamaoka/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-akira-yamaoka/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-03-26|chvrches",
+   "venue_id": "palace",
+   "title": "CHVRCHES",
+   "date": "2027-03-26",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-chvrches/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-chvrches/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-03-26|radiofreealice",
+   "venue_id": "7th-st-entry",
+   "title": "Radio Free Alice",
+   "date": "2027-03-26",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-radio-free-alice/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-radio-free-alice/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-03-27|deanoandthedinosaurs",
+   "venue_id": "merlins-rest",
+   "title": "Deano and the Dinosaurs",
+   "date": "2027-03-27",
+   "time": "07:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-27|evanminskerproject",
+   "venue_id": "eagles-34",
+   "title": "Evan Minsker project",
+   "date": "2027-03-27",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "crooners|2027-03-27|maggiesmashups",
+   "venue_id": "crooners",
+   "title": "Maggie’s Mash-ups with Joel Shapira featuring Benny Weinbeck (Maggie's Piano Lounge)",
+   "date": "2027-03-27",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/maggies-mash-ups-with-joel-shapira-featuring-benny-weinbeck/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/maggies-mash-ups-with-joel-shapira-featuring-benny-weinbeck/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-27|northernruinpunkfestivalday2",
+   "venue_id": "eagles-34",
+   "title": "Northern Ruin Punk festival day 2",
+   "date": "2027-03-27",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-27|machineryhill",
+   "venue_id": "driftwood",
+   "title": "Machinery Hill",
+   "date": "2027-03-27",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "hook-and-ladder|2027-03-27|panicinthedeadofwinter",
+   "venue_id": "hook-and-ladder",
+   "title": "Panic IN THE DEAD OF WINTER with Demitrious Rallis Band",
+   "date": "2027-03-27",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/panic-in-the-dead-of-winter-with-demitrious-rallis-band-march-26-2027-807333",
+   "source_urls": [
+    "https://thehookmpls.com/shows/panic-in-the-dead-of-winter-with-demitrious-rallis-band-march-26-2027-807333"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cabooze|2027-03-27|nirvanagrungexperience",
+   "venue_id": "cabooze",
+   "title": "Nirvana Grunge Xperience with Seven Circle Sunrise",
+   "date": "2027-03-27",
+   "time": "20:00",
+   "price": "$23.49 to $36.50",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://cabooze.com/event/nirvana-grunge-xperience-with-seven-circle-sunrise/the-cabooze/",
+   "source_urls": [
+    "https://cabooze.com/event/nirvana-grunge-xperience-with-seven-circle-sunrise/the-cabooze/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-27|chaseandovation",
+   "venue_id": "bunkers",
+   "title": "Chase & Ovation",
+   "date": "2027-03-27",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-03-27|chvrches",
+   "venue_id": "palace",
+   "title": "CHVRCHES",
+   "date": "2027-03-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-chvrches-sat/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-chvrches-sat/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "target-center|2027-03-27|defleppardandgoogoodolls",
+   "venue_id": "target-center",
+   "title": "Def Leppard and Goo Goo Dolls",
+   "date": "2027-03-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.targetcenter.com/events/detail/defleppardandgoogoodolls",
+   "source_urls": [
+    "https://www.targetcenter.com/events/detail/defleppardandgoogoodolls"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-03-27|goldieboutilier",
+   "venue_id": "first-avenue",
+   "title": "Goldie Boutilier",
+   "date": "2027-03-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-goldie-boutilier/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-goldie-boutilier/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-03-27|magoo",
+   "venue_id": "turf-club",
+   "title": "Magoo",
+   "date": "2027-03-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-magoo/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-magoo/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-03-27|midrift",
+   "venue_id": "amsterdam",
+   "title": "Midrift",
+   "date": "2027-03-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-midrift/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-midrift/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-03-27|freelabel",
+   "venue_id": "7th-st-entry",
+   "title": "The Free Label",
+   "date": "2027-03-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-the-free-label/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-the-free-label/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-28|johnnynocash",
+   "venue_id": "eagles-34",
+   "title": "Johnny no Cash",
+   "date": "2027-03-28",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-28|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-03-28",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-28|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-03-28",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-28|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-03-28",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-28|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-03-28",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-03-28|chapterhouse",
+   "venue_id": "turf-club",
+   "title": "Chapterhouse",
+   "date": "2027-03-28",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-chapterhouse/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-chapterhouse/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-03-28|gangofyouths",
+   "venue_id": "fine-line",
+   "title": "Gang Of Youths",
+   "date": "2027-03-28",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-gang-of-youths/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-gang-of-youths/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dakota|2027-03-29|danilopereztriopanamonk",
+   "venue_id": "dakota",
+   "title": "Danilo Pérez Trio: Panamonk",
+   "date": "2027-03-29",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/series/danilo-perez-trio/panamonk/2027-03-29/",
+   "source_urls": [
+    "https://www.dakotacooks.com/series/danilo-perez-trio/panamonk/2027-03-29/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-03-29|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-03-29",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-03-29/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-03-29/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-03-29|welcometonightvale",
+   "venue_id": "fitzgerald",
+   "title": "Welcome to Night Vale",
+   "date": "2027-03-29",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-welcome-to-night-vale/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-welcome-to-night-vale/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-03-30|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-03-30",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-30|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-03-30",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-03-30|vnvnation",
+   "venue_id": "amsterdam",
+   "title": "An Evening with VNV Nation",
+   "date": "2027-03-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-vnv-nation/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-vnv-nation/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-03-30|hurrayfortheriffraff",
+   "venue_id": "fine-line",
+   "title": "Hurray For The Riff Raff",
+   "date": "2027-03-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-hurray-for-the-riff-raff/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-hurray-for-the-riff-raff/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "grand-casino-arena|2027-03-30|nickelback",
+   "venue_id": "grand-casino-arena",
+   "title": "Nickelback",
+   "date": "2027-03-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.grandcasinoarena.com/events/detail/nickelback-2027",
+   "source_urls": [
+    "https://www.grandcasinoarena.com/events/detail/nickelback-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-03-30|rickshawbilliesburgerpatrol",
+   "venue_id": "turf-club",
+   "title": "Rickshaw Billie's Burger Patrol",
+   "date": "2027-03-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-rickshaw-billies-burger-patrol/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-rickshaw-billies-burger-patrol/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "pillar-forum|2027-03-30|socialcinema",
+   "venue_id": "pillar-forum",
+   "title": "Social Cinema",
+   "date": "2027-03-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.pilllar.com/collections/tickets/products/music-social-cinema-3-30-2027",
+   "source_urls": [
+    "https://www.pilllar.com/collections/tickets/products/music-social-cinema-3-30-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-03-31|magicnightsmetronome",
+   "venue_id": "metronome",
+   "title": "Magic Nights @ MetroNOME!",
+   "date": "2027-03-31",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-03-31/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-03-31/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-31|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-03-31",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-03-31|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-03-31",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-03-31|jackandjack",
+   "venue_id": "7th-st-entry",
+   "title": "Jack & Jack",
+   "date": "2027-03-31",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-jack-and-jack/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-jack-and-jack/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-03-31|rubywaters",
+   "venue_id": "fine-line",
+   "title": "Ruby Waters",
+   "date": "2027-03-31",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-03-ruby-waters/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-03-ruby-waters/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-01|sml",
+   "venue_id": "cedar",
+   "title": "The Cedar and Walker Art Center Present SML",
+   "date": "2027-04-01",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/the-cedar-and-walker-art-center-present-sml",
+   "source_urls": [
+    "https://www.thecedar.org/events/the-cedar-and-walker-art-center-present-sml"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-01|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-04-01",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-01|backfires",
+   "venue_id": "7th-st-entry",
+   "title": "The Backfires",
+   "date": "2027-04-01",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-the-backfires/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-the-backfires/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-01|tiffanyday",
+   "venue_id": "first-avenue",
+   "title": "Tiffany Day",
+   "date": "2027-04-01",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-tiffany-day/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-tiffany-day/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-01|vincentlima",
+   "venue_id": "fine-line",
+   "title": "Vincent Lima",
+   "date": "2027-04-01",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-vincent-lima/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-vincent-lima/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-02|rfactor",
+   "venue_id": "bunkers",
+   "title": "R-Factor",
+   "date": "2027-04-02",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-04-02|bayaan",
+   "venue_id": "amsterdam",
+   "title": "Bayaan",
+   "date": "2027-04-02",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-bayaan/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-bayaan/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-02|kumo99",
+   "venue_id": "7th-st-entry",
+   "title": "Kumo 99",
+   "date": "2027-04-02",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-kumo-99/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-kumo-99/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "hook-and-ladder|2027-04-03|wanderingeye",
+   "venue_id": "hook-and-ladder",
+   "title": "The Wandering Eye",
+   "date": "2027-04-03",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/the-wandering-eye-april-02-2027-734002",
+   "source_urls": [
+    "https://thehookmpls.com/shows/the-wandering-eye-april-02-2027-734002"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-04-03|lochtune",
+   "venue_id": "merlins-rest",
+   "title": "Lochtune",
+   "date": "2027-04-03",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-03|70smagicsunshineband",
+   "venue_id": "bunkers",
+   "title": "70's Magic Sunshine Band",
+   "date": "2027-04-03",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-03|lambrinigirls",
+   "venue_id": "first-avenue",
+   "title": "Lambrini Girls",
+   "date": "2027-04-03",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-lambrini-girls/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-lambrini-girls/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-04|countrydoctorsband",
+   "venue_id": "eagles-34",
+   "title": "The Country Doctors Band",
+   "date": "2027-04-04",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-04|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-04-04",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-04-04|bluegrasssunday",
+   "venue_id": "merlins-rest",
+   "title": "BLUEGRASS SUNDAY",
+   "date": "2027-04-04",
+   "time": "16:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-04|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-04-04",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-04|yasuakishimizuandmiekoshimizu",
+   "venue_id": "cedar",
+   "title": "An Evening with Yasuaki Shimizu and Mieko Shimizu",
+   "date": "2027-04-04",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/yasuaki-shimizu",
+   "source_urls": [
+    "https://www.thecedar.org/events/yasuaki-shimizu"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-04|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-04-04",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-04|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-04-04",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-04-04|gettheledout",
+   "venue_id": "palace",
+   "title": "Get The Led Out",
+   "date": "2027-04-04",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-get-the-led-out/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-get-the-led-out/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-04|stomachbook",
+   "venue_id": "fine-line",
+   "title": "Stomach Book",
+   "date": "2027-04-04",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-stomach-book/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-stomach-book/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-04|thisisthekit",
+   "venue_id": "turf-club",
+   "title": "This Is The Kit",
+   "date": "2027-04-04",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-this-is-the-kit/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-this-is-the-kit/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-05|acoustijam",
+   "venue_id": "driftwood",
+   "title": "ACOUSTI JAM",
+   "date": "2027-04-05",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-05|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-04-05",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-05/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-05/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-05|cornelius",
+   "venue_id": "fine-line",
+   "title": "Cornelius",
+   "date": "2027-04-05",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-cornelius/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-cornelius/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-05|sarahjulia",
+   "venue_id": "7th-st-entry",
+   "title": "Sarah Julia",
+   "date": "2027-04-05",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-sarah-julia/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-sarah-julia/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-04-05|susannahjoffe",
+   "venue_id": "amsterdam",
+   "title": "Susannah Joffe",
+   "date": "2027-04-05",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-susannah-joffe/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-susannah-joffe/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "hook-and-ladder|2027-04-06|groovytuesdaydanceparty",
+   "venue_id": "hook-and-ladder",
+   "title": "Groovy Tuesday Dance Party",
+   "date": "2027-04-06",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/groovy-tuesday-dance-party-april-06-2027-821387",
+   "source_urls": [
+    "https://thehookmpls.com/shows/groovy-tuesday-dance-party-april-06-2027-821387"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-06|redplanet",
+   "venue_id": "metronome",
+   "title": "Red Planet",
+   "date": "2027-04-06",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/red-planet-25/2027-04-06/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/red-planet-25/2027-04-06/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-06|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-04-06",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-06|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-04-06",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-04-06|alexsampson",
+   "venue_id": "amsterdam",
+   "title": "Alex Sampson",
+   "date": "2027-04-06",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-alex-sampson/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-alex-sampson/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-06|chasingabbey",
+   "venue_id": "fine-line",
+   "title": "Chasing Abbey",
+   "date": "2027-04-06",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-chasing-abbey/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-chasing-abbey/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-06|fennelily",
+   "venue_id": "turf-club",
+   "title": "Fenne Lily",
+   "date": "2027-04-06",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-fenne-lily/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-fenne-lily/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-07|magicnightsmetronome",
+   "venue_id": "metronome",
+   "title": "Magic Nights @ MetroNOME!",
+   "date": "2027-04-07",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-04-07/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-04-07/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-07|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-04-07",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-07|avishaicohenbigvicious",
+   "venue_id": "cedar",
+   "title": "Avishai Cohen Big Vicious",
+   "date": "2027-04-07",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/avishai-cohen-big-vicious",
+   "source_urls": [
+    "https://www.thecedar.org/events/avishai-cohen-big-vicious"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-07|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-04-07",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-07|destroyboys",
+   "venue_id": "fine-line",
+   "title": "Destroy Boys",
+   "date": "2027-04-07",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-destroy-boys/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-destroy-boys/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-07|rasputina",
+   "venue_id": "turf-club",
+   "title": "Rasputina",
+   "date": "2027-04-07",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-rasputina/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-rasputina/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-08|cheapalache",
+   "venue_id": "cedar",
+   "title": "Che Apalache",
+   "date": "2027-04-08",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/che-apalache",
+   "source_urls": [
+    "https://www.thecedar.org/events/che-apalache"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-08|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-04-08",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-08|delivery",
+   "venue_id": "turf-club",
+   "title": "Delivery",
+   "date": "2027-04-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-delivery/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-delivery/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-08|teamdresch",
+   "venue_id": "fine-line",
+   "title": "Team Dresch",
+   "date": "2027-04-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-team-dresch/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-team-dresch/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-08|wheelerwalkerjr",
+   "venue_id": "first-avenue",
+   "title": "Wheeler Walker Jr.",
+   "date": "2027-04-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-wheeler-walker-jr/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-wheeler-walker-jr/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-08|wildpink",
+   "venue_id": "7th-st-entry",
+   "title": "Wild Pink",
+   "date": "2027-04-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-wild-pink/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-wild-pink/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-09|efmijamband",
+   "venue_id": "driftwood",
+   "title": "EFMI Jam Band",
+   "date": "2027-04-09",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-09|danristromandthebigthrowdown",
+   "venue_id": "bunkers",
+   "title": "Dan Ristrom & the Big Throwdown",
+   "date": "2027-04-09",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-04-09|garygulmans7thhour",
+   "venue_id": "fitzgerald",
+   "title": "Gary Gulman’s 7th Hour",
+   "date": "2027-04-09",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-gary-gulman/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-gary-gulman/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-09|gweniferraymond",
+   "venue_id": "turf-club",
+   "title": "Gwenifer Raymond",
+   "date": "2027-04-09",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-06-gwenifer-raymond/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-06-gwenifer-raymond/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "pantages|2027-04-09|robertcrayband",
+   "venue_id": "pantages",
+   "title": "The Robert Cray Band",
+   "date": "2027-04-09",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/the-robert-cray-band-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/the-robert-cray-band-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-04-10|gusthebard",
+   "venue_id": "merlins-rest",
+   "title": "Gus The Bard",
+   "date": "2027-04-10",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-10|walkinloons",
+   "venue_id": "driftwood",
+   "title": "Walkin' Loons",
+   "date": "2027-04-10",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-10|recomposingamerica",
+   "venue_id": "cedar",
+   "title": "American Composers Forum presents Recomposing America featuring WHITEBOYSUMMER",
+   "date": "2027-04-10",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/american-composers-forum-recomposing-america-whiteboysummer",
+   "source_urls": [
+    "https://www.thecedar.org/events/american-composers-forum-recomposing-america-whiteboysummer"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-10|ancestraltongue",
+   "venue_id": "driftwood",
+   "title": "Ancestral Tongue",
+   "date": "2027-04-10",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-10|gbleighton",
+   "venue_id": "bunkers",
+   "title": "GB Leighton",
+   "date": "2027-04-10",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-10|augustana",
+   "venue_id": "turf-club",
+   "title": "Augustana with String Quartet",
+   "date": "2027-04-10",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-augustana-with-string-quartet/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-augustana-with-string-quartet/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-10|lilyseabird",
+   "venue_id": "7th-st-entry",
+   "title": "Lily Seabird",
+   "date": "2027-04-10",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-lily-seabird/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-lily-seabird/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "us-bank-stadium|2027-04-10|lukecombs",
+   "venue_id": "us-bank-stadium",
+   "title": "Luke Combs",
+   "date": "2027-04-10",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.usbankstadium.com/events/detail/luke-combs-1",
+   "source_urls": [
+    "https://www.usbankstadium.com/events/detail/luke-combs-1"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-11|bluecanyon",
+   "venue_id": "eagles-34",
+   "title": "Blue Canyon",
+   "date": "2027-04-11",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-11|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-04-11",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "crooners|2027-04-11|maggiesmashups",
+   "venue_id": "crooners",
+   "title": "Maggie’s Mash-ups with Joel Shapira featuring Krin McMillen (Maggie's Piano Lounge)",
+   "date": "2027-04-11",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/maggies-mash-ups-with-joel-shapira-featuring-krin-mcmillen/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/maggies-mash-ups-with-joel-shapira-featuring-krin-mcmillen/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-11|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-04-11",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-11|cedarandcelticjunctionartscenterpresentgnoss",
+   "venue_id": "cedar",
+   "title": "The Cedar and Celtic Junction Arts Center present An Evening with Gnoss",
+   "date": "2027-04-11",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/an-evening-with-gnoss",
+   "source_urls": [
+    "https://www.thecedar.org/events/an-evening-with-gnoss"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-11|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-04-11",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-11|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-04-11",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-04-11|beirut",
+   "venue_id": "palace",
+   "title": "Beirut",
+   "date": "2027-04-11",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-beirut/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-beirut/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-11|surfingfordaisy",
+   "venue_id": "7th-st-entry",
+   "title": "Surfing for Daisy",
+   "date": "2027-04-11",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-surfing-for-daisy/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-surfing-for-daisy/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-12|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-04-12",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-12/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-12/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-12|shayferjamesdistresscallandromedatour2027",
+   "venue_id": "cedar",
+   "title": "Shayfer James - Distress Call, Andromeda Tour 2027 with special guest Candi Carpenter",
+   "date": "2027-04-12",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/shayfer-james-2027",
+   "source_urls": [
+    "https://www.thecedar.org/events/shayfer-james-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-12|vladholiday",
+   "venue_id": "7th-st-entry",
+   "title": "Vlad Holiday",
+   "date": "2027-04-12",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-vlad-holiday/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-vlad-holiday/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-13|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-04-13",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-13|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-04-13",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-04-13|earthtoeve",
+   "venue_id": "amsterdam",
+   "title": "Earth to Eve",
+   "date": "2027-04-13",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-earth-to-eve/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-earth-to-eve/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-13|rechall",
+   "venue_id": "7th-st-entry",
+   "title": "Rec Hall",
+   "date": "2027-04-13",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-rec-hall/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-rec-hall/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-13|royalblood",
+   "venue_id": "first-avenue",
+   "title": "Royal Blood",
+   "date": "2027-04-13",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-royal-blood/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-royal-blood/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-14|magicnightsmetronome",
+   "venue_id": "metronome",
+   "title": "Magic Nights @ MetroNOME!",
+   "date": "2027-04-14",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-04-14/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-04-14/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-14|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-04-14",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-14|maryocher",
+   "venue_id": "cedar",
+   "title": "Mary Ocher",
+   "date": "2027-04-14",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/mary-ocher",
+   "source_urls": [
+    "https://www.thecedar.org/events/mary-ocher"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-14|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-04-14",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-14|cursive",
+   "venue_id": "turf-club",
+   "title": "Cursive",
+   "date": "2027-04-14",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-cursive/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-cursive/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-14|magentawave",
+   "venue_id": "7th-st-entry",
+   "title": "Magenta Wave",
+   "date": "2027-04-14",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-magenta-wave/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-magenta-wave/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-15|dirtyprojectors",
+   "venue_id": "cedar",
+   "title": "First Avenue presents Dirty Projectors (solo) with Otto Benson",
+   "date": "2027-04-15",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/first-avenue-presents-dirty-projectors-solo",
+   "source_urls": [
+    "https://www.thecedar.org/events/first-avenue-presents-dirty-projectors-solo"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-15|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-04-15",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-15|elder",
+   "venue_id": "fine-line",
+   "title": "Elder",
+   "date": "2027-04-15",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-elder/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-elder/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-04-15|foyvance",
+   "venue_id": "fitzgerald",
+   "title": "Foy Vance",
+   "date": "2027-04-15",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-foy-vance/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-foy-vance/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "crooners|2027-04-16|katiekadanandloganmetz",
+   "venue_id": "crooners",
+   "title": "Katie Kadan (The Voice) & Logan Metz (POTR, Willie Nelson) (Dunsmore Jazz Room)",
+   "date": "2027-04-16",
+   "time": "19:30",
+   "price": "$25.00 - $35.00",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/katie-kadan-the-voice-logan-metz-potr-willie-nelson/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/katie-kadan-the-voice-logan-metz-potr-willie-nelson/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-16|mynewbandbelieve",
+   "venue_id": "cedar",
+   "title": "First Avenue and The Cedar present My New Band Believe with Threshold",
+   "date": "2027-04-16",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/the-cedar-and-first-avenue-present-my-new-band-believe",
+   "source_urls": [
+    "https://www.thecedar.org/events/the-cedar-and-first-avenue-present-my-new-band-believe"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-16|shoelessrevolution",
+   "venue_id": "bunkers",
+   "title": "Shoeless Revolution",
+   "date": "2027-04-16",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-16|gusdapperton",
+   "venue_id": "fine-line",
+   "title": "Gus Dapperton",
+   "date": "2027-04-16",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-gus-dapperton/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-gus-dapperton/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-16|steelpulse",
+   "venue_id": "first-avenue",
+   "title": "Steel Pulse",
+   "date": "2027-04-16",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-steel-pulse/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-steel-pulse/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-16|tempercity",
+   "venue_id": "7th-st-entry",
+   "title": "Temper City",
+   "date": "2027-04-16",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-temper-city/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-temper-city/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-17|badmama",
+   "venue_id": "driftwood",
+   "title": "Bad Mama",
+   "date": "2027-04-17",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-17|morpheusfundraiser",
+   "venue_id": "eagles-34",
+   "title": "Morpheus fundraiser!",
+   "date": "2027-04-17",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-04-17|rootpickers",
+   "venue_id": "merlins-rest",
+   "title": "Root Pickers",
+   "date": "2027-04-17",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "hook-and-ladder|2027-04-17|hipshaker",
+   "venue_id": "hook-and-ladder",
+   "title": "Hipshaker",
+   "date": "2027-04-17",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/hipshaker-april-16-2027-802044",
+   "source_urls": [
+    "https://thehookmpls.com/shows/hipshaker-april-16-2027-802044"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-17|notimeforfame",
+   "venue_id": "driftwood",
+   "title": "No time for fame",
+   "date": "2027-04-17",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-17|goodthebadandthefunky",
+   "venue_id": "bunkers",
+   "title": "The Good the Bad & the Funky",
+   "date": "2027-04-17",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-17|markfarina",
+   "venue_id": "7th-st-entry",
+   "title": "Mark Farina",
+   "date": "2027-04-17",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-mark-farina/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-mark-farina/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-04-17|stevehofstetter",
+   "venue_id": "fitzgerald",
+   "title": "Steve Hofstetter",
+   "date": "2027-04-17",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-steve-hofstetter/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-steve-hofstetter/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-17|whitebuffalo",
+   "venue_id": "first-avenue",
+   "title": "The White Buffalo",
+   "date": "2027-04-17",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-the-white-buffalo/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-the-white-buffalo/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-18|tcramblers",
+   "venue_id": "eagles-34",
+   "title": "TC Ramblers",
+   "date": "2027-04-18",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-18|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-04-18",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-04-18|bluegrasssunday",
+   "venue_id": "merlins-rest",
+   "title": "BLUEGRASS SUNDAY",
+   "date": "2027-04-18",
+   "time": "16:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-18|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-04-18",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-18|felicebrothers",
+   "venue_id": "cedar",
+   "title": "The Felice Brothers",
+   "date": "2027-04-18",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/the-felice-brothers",
+   "source_urls": [
+    "https://www.thecedar.org/events/the-felice-brothers"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-18|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-04-18",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-18|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-04-18",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-18|knifeplay",
+   "venue_id": "7th-st-entry",
+   "title": "Knifeplay",
+   "date": "2027-04-18",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-knifeplay/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-knifeplay/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-18|spencersutherland",
+   "venue_id": "fine-line",
+   "title": "Spencer Sutherland",
+   "date": "2027-04-18",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-spencer-sutherland/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-spencer-sutherland/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-19|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-04-19",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-19/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-19/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-04-19|shantysing",
+   "venue_id": "merlins-rest",
+   "title": "Shanty Sing",
+   "date": "2027-04-19",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-20|bretthollanddirtbikeboyfriend420bash",
+   "venue_id": "eagles-34",
+   "title": "Brett Holland Dirt Bike Boyfriend 4.20 bash",
+   "date": "2027-04-20",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-20|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-04-20",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-20|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-04-20",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-21|magicnightsmetronome",
+   "venue_id": "metronome",
+   "title": "Magic Nights @ MetroNOME!",
+   "date": "2027-04-21",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-04-21/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-04-21/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-21|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-04-21",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-21|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-04-21",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-21|faun",
+   "venue_id": "fine-line",
+   "title": "An Evening with FAUN",
+   "date": "2027-04-21",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-faun/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-faun/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-22|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-04-22",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-22|bryanandrews",
+   "venue_id": "turf-club",
+   "title": "Bryan Andrews",
+   "date": "2027-04-22",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-bryan-andrews/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-bryan-andrews/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-22|johnsplithoff",
+   "venue_id": "fine-line",
+   "title": "John Splithoff",
+   "date": "2027-04-22",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-john-splithoff/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-john-splithoff/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-04-22|pointnorth",
+   "venue_id": "amsterdam",
+   "title": "Point North",
+   "date": "2027-04-22",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-point-north/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-point-north/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "green-room|2027-04-23|slowcrush",
+   "venue_id": "green-room",
+   "title": "Slow Crush",
+   "date": "2027-04-23",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://shows.greenroommn.com/shows/slow-crush-200581",
+   "source_urls": [
+    "https://shows.greenroommn.com/shows/slow-crush-200581"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-23|someshittycoverband",
+   "venue_id": "bunkers",
+   "title": "Some Shitty Cover Band",
+   "date": "2027-04-23",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-04-23|lolayoung",
+   "venue_id": "palace",
+   "title": "Lola Young",
+   "date": "2027-04-23",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-lola-young/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-lola-young/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-04-23|peeldreammagazine",
+   "venue_id": "7th-st-entry",
+   "title": "Peel Dream Magazine",
+   "date": "2027-04-23",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-peel-dream-magazine/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-peel-dream-magazine/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "pillar-forum|2027-04-23|runnerandbobby",
+   "venue_id": "pillar-forum",
+   "title": "Runner And Bobby",
+   "date": "2027-04-23",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.pilllar.com/collections/tickets/products/music-runner-and-bobby-4-23-2027",
+   "source_urls": [
+    "https://www.pilllar.com/collections/tickets/products/music-runner-and-bobby-4-23-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-04-24|deanoandthedinosaurs",
+   "venue_id": "merlins-rest",
+   "title": "Deano and the Dinosaurs",
+   "date": "2027-04-24",
+   "time": "07:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-24|makingmovies",
+   "venue_id": "cedar",
+   "title": "Making Movies",
+   "date": "2027-04-24",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/making-movies",
+   "source_urls": [
+    "https://www.thecedar.org/events/making-movies"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-24|micksterlingandthestudbrothers",
+   "venue_id": "bunkers",
+   "title": "Mick Sterling & the Stud Brothers",
+   "date": "2027-04-24",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-24|jroddywalstonandtheautomaticband",
+   "venue_id": "fine-line",
+   "title": "J Roddy Walston & The Automatic Band",
+   "date": "2027-04-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-j-roddy-walston-the-automatic-band/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-j-roddy-walston-the-automatic-band/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "target-center|2027-04-24|josiahqueen",
+   "venue_id": "target-center",
+   "title": "Josiah Queen",
+   "date": "2027-04-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.targetcenter.com/events/detail/josiahqueen",
+   "source_urls": [
+    "https://www.targetcenter.com/events/detail/josiahqueen"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "pillar-forum|2027-04-24|trellis",
+   "venue_id": "pillar-forum",
+   "title": "Trellis",
+   "date": "2027-04-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.pilllar.com/collections/tickets/products/music-trellis-4-24-2027",
+   "source_urls": [
+    "https://www.pilllar.com/collections/tickets/products/music-trellis-4-24-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-04-24|wethree",
+   "venue_id": "turf-club",
+   "title": "We Three",
+   "date": "2027-04-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-we-three/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-we-three/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-25|johnnynocash",
+   "venue_id": "eagles-34",
+   "title": "Johnny no Cash",
+   "date": "2027-04-25",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-25|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-04-25",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-25|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-04-25",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-25|hollynear",
+   "venue_id": "cedar",
+   "title": "Holly Near with Jan Martinelli, Tammy Hall, and Emma’s Revolution",
+   "date": "2027-04-25",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/holly-near-2027",
+   "source_urls": [
+    "https://www.thecedar.org/events/holly-near-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-25|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-04-25",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-25|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-04-25",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-04-26|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-04-26",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-26/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-04-26/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-04-27|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-04-27",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-27|vasen",
+   "venue_id": "cedar",
+   "title": "An Evening with Väsen",
+   "date": "2027-04-27",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/vasen",
+   "source_urls": [
+    "https://www.thecedar.org/events/vasen"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-27|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-04-27",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-28|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-04-28",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-28|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-04-28",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-28|rickymontgomery",
+   "venue_id": "first-avenue",
+   "title": "Ricky Montgomery",
+   "date": "2027-04-28",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-ricky-montgomery/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-ricky-montgomery/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "us-bank-stadium|2027-04-28|zachbryan",
+   "venue_id": "us-bank-stadium",
+   "title": "Zach Bryan",
+   "date": "2027-04-28",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.usbankstadium.com/events/detail/zach-bryan-1",
+   "source_urls": [
+    "https://www.usbankstadium.com/events/detail/zach-bryan-1"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-29|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-04-29",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-04-29|bigxthaplug",
+   "venue_id": "first-avenue",
+   "title": "BigXthaPlug",
+   "date": "2027-04-29",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-bigxthaplug/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-bigxthaplug/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "grand-casino-arena|2027-04-29|calvinharris",
+   "venue_id": "grand-casino-arena",
+   "title": "Calvin Harris",
+   "date": "2027-04-29",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.grandcasinoarena.com/events/detail/calvin-harris",
+   "source_urls": [
+    "https://www.grandcasinoarena.com/events/detail/calvin-harris"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-29|rioromeo",
+   "venue_id": "fine-line",
+   "title": "Rio Romeo",
+   "date": "2027-04-29",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-rio-romeo/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-rio-romeo/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-04-30|gyedublayambolley",
+   "venue_id": "cedar",
+   "title": "Gyedu-Blay Ambolley",
+   "date": "2027-04-30",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/gyedu-blay-ambolley",
+   "source_urls": [
+    "https://www.thecedar.org/events/gyedu-blay-ambolley"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-04-30|chaseandovation",
+   "venue_id": "bunkers",
+   "title": "Chase & Ovation",
+   "date": "2027-04-30",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-04-30|southall",
+   "venue_id": "fine-line",
+   "title": "Southall",
+   "date": "2027-04-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-southall/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-southall/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-04-30|tovelo",
+   "venue_id": "palace",
+   "title": "Tove Lo",
+   "date": "2027-04-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-04-tove-lo/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-04-tove-lo/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-05-01|lochtune",
+   "venue_id": "merlins-rest",
+   "title": "Lochtune",
+   "date": "2027-05-01",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-05-01|carsieblanton",
+   "venue_id": "cedar",
+   "title": "Carsie Blanton",
+   "date": "2027-05-01",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/carsie-blanton-2027",
+   "source_urls": [
+    "https://www.thecedar.org/events/carsie-blanton-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-01|stereokitchen",
+   "venue_id": "bunkers",
+   "title": "Stereo Kitchen",
+   "date": "2027-05-01",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-05-01|eddieandthegetaway",
+   "venue_id": "turf-club",
+   "title": "Eddie And The Getaway",
+   "date": "2027-05-01",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-eddie-and-the-getaway/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-eddie-and-the-getaway/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-05-01|twrp",
+   "venue_id": "fine-line",
+   "title": "TWRP",
+   "date": "2027-05-01",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-twrp/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-twrp/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-05-01|torikelly",
+   "venue_id": "fitzgerald",
+   "title": "Tori Kelly",
+   "date": "2027-05-01",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-tori-kelly/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-tori-kelly/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-02|countrydoctorsband",
+   "venue_id": "eagles-34",
+   "title": "The Country Doctors Band",
+   "date": "2027-05-02",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-02|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-05-02",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-05-02|bluegrasssunday",
+   "venue_id": "merlins-rest",
+   "title": "BLUEGRASS SUNDAY",
+   "date": "2027-05-02",
+   "time": "16:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-02|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-05-02",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-02|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-05-02",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-02|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-05-02",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-05-02|haidenhenderson",
+   "venue_id": "7th-st-entry",
+   "title": "Haiden Henderson",
+   "date": "2027-05-02",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-haiden-henderson/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-haiden-henderson/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-03|acoustijam",
+   "venue_id": "driftwood",
+   "title": "ACOUSTI JAM",
+   "date": "2027-05-03",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-05-03|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-05-03",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-03/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-03/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-05-03|getdownservices",
+   "venue_id": "fine-line",
+   "title": "Getdown Services",
+   "date": "2027-05-03",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-getdown-services/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-getdown-services/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-05-03|gurriers",
+   "venue_id": "7th-st-entry",
+   "title": "Gurriers",
+   "date": "2027-05-03",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-gurriers/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-gurriers/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-05-04|redplanet",
+   "venue_id": "metronome",
+   "title": "Red Planet",
+   "date": "2027-05-04",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/red-planet-25/2027-05-04/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/red-planet-25/2027-05-04/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-04|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-05-04",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-04|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-05-04",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-04|beachbunny",
+   "venue_id": "first-avenue",
+   "title": "Beach Bunny",
+   "date": "2027-05-04",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-beach-bunny/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-beach-bunny/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-05-04|kingbuffalo",
+   "venue_id": "fine-line",
+   "title": "King Buffalo",
+   "date": "2027-05-04",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-king-buffalo/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-king-buffalo/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "green-room|2027-05-05|mike",
+   "venue_id": "green-room",
+   "title": "MIKE",
+   "date": "2027-05-05",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://shows.greenroommn.com/shows/mike-207602",
+   "source_urls": [
+    "https://shows.greenroommn.com/shows/mike-207602"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-05|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-05-05",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-05|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-05-05",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-05-05|hermanosgutierrez",
+   "venue_id": "palace",
+   "title": "Hermanos Gutiérrez",
+   "date": "2027-05-05",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-hermanos-gutierrez/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-hermanos-gutierrez/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-05-05|marcscibilia",
+   "venue_id": "turf-club",
+   "title": "Marc Scibilia",
+   "date": "2027-05-05",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-marc-scibilia/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-marc-scibilia/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-05|wombats",
+   "venue_id": "first-avenue",
+   "title": "The Wombats",
+   "date": "2027-05-05",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-the-wombats/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-the-wombats/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-05-06|garnetrogers",
+   "venue_id": "cedar",
+   "title": "An Evening with Garnet Rogers",
+   "date": "2027-05-06",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/garnet-rogers-2027",
+   "source_urls": [
+    "https://www.thecedar.org/events/garnet-rogers-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-06|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-05-06",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-05-06|temples",
+   "venue_id": "turf-club",
+   "title": "Temples",
+   "date": "2027-05-06",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-temples/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-temples/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-07|alexrossi",
+   "venue_id": "bunkers",
+   "title": "Alex Rossi",
+   "date": "2027-05-07",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-05-07|clapyourhandssayyeah",
+   "venue_id": "turf-club",
+   "title": "Clap Your Hands Say Yeah",
+   "date": "2027-05-07",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-clap-your-hands-say-yeah/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-clap-your-hands-say-yeah/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-07|corywong",
+   "venue_id": "first-avenue",
+   "title": "Cory Wong",
+   "date": "2027-05-07",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-cory-wong-fri/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-cory-wong-fri/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "amsterdam|2027-05-07|snottynoserezkids",
+   "venue_id": "amsterdam",
+   "title": "Snotty Nose Rez Kids",
+   "date": "2027-05-07",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-snotty-nose-rez-kids/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-snotty-nose-rez-kids/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-05-08|gusthebard",
+   "venue_id": "merlins-rest",
+   "title": "Gus The Bard",
+   "date": "2027-05-08",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-08|mattparkinspresentsvolsungasagaapothicmassiveshadowmasonlampsrahvn",
+   "venue_id": "eagles-34",
+   "title": "Matt Parkins presents:VolsungaSaga Apothic Massive Shadow Mason Lamps (Omaha) Rahvn",
+   "date": "2027-05-08",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-08|belfastcowboys",
+   "venue_id": "bunkers",
+   "title": "Belfast Cowboys",
+   "date": "2027-05-08",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-05-08|babesincanyon",
+   "venue_id": "7th-st-entry",
+   "title": "Babes in Canyon",
+   "date": "2027-05-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-babes-in-canyon/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-babes-in-canyon/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-05-08|brokenbythescream",
+   "venue_id": "fine-line",
+   "title": "Broken By The Scream",
+   "date": "2027-05-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-broken-by-the-scream/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-broken-by-the-scream/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-08|corywong",
+   "venue_id": "first-avenue",
+   "title": "Cory Wong",
+   "date": "2027-05-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-cory-wong-sat/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-cory-wong-sat/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-05-08|sindhuvee",
+   "venue_id": "fitzgerald",
+   "title": "Sindhu Vee",
+   "date": "2027-05-08",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-sindhu-vee/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-sindhu-vee/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-09|neighborzband",
+   "venue_id": "eagles-34",
+   "title": "The Neighborz Band featuring Larry Rose",
+   "date": "2027-05-09",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-09|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-05-09",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-09|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-05-09",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-09|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-05-09",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-09|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-05-09",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-05-09|twodoorcinemaclub",
+   "venue_id": "palace",
+   "title": "Two Door Cinema Club",
+   "date": "2027-05-09",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-two-door-cinema-club/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-two-door-cinema-club/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-05-09|mikewatt",
+   "venue_id": "turf-club",
+   "title": "mike watt + the missingmen",
+   "date": "2027-05-09",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-mike-watt-the-missingmen/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-mike-watt-the-missingmen/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-05-10|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-05-10",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-10/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-10/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-11|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-05-11",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-11|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-05-11",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-11|hellp",
+   "venue_id": "first-avenue",
+   "title": "The Hellp",
+   "date": "2027-05-11",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-the-hellp/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-the-hellp/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-12|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-05-12",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-12|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-05-12",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-05-12|hudsonfreeman",
+   "venue_id": "turf-club",
+   "title": "Hudson Freeman",
+   "date": "2027-05-12",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-hudson-freeman/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-hudson-freeman/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-05-13|divka",
+   "venue_id": "cedar",
+   "title": "DIVKA",
+   "date": "2027-05-13",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/divka",
+   "source_urls": [
+    "https://www.thecedar.org/events/divka"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-13|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-05-13",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-05-13|oldgodsofappalachia",
+   "venue_id": "fitzgerald",
+   "title": "Old Gods of Appalachia",
+   "date": "2027-05-13",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-old-gods-of-appalachia/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-old-gods-of-appalachia/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "turf-club|2027-05-13|zouz",
+   "venue_id": "turf-club",
+   "title": "zouz",
+   "date": "2027-05-13",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-zouz/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-zouz/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-14|goodthebadandthefunky",
+   "venue_id": "bunkers",
+   "title": "The Good the Bad & the Funky",
+   "date": "2027-05-14",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-14|hazlett",
+   "venue_id": "first-avenue",
+   "title": "Hazlett",
+   "date": "2027-05-14",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-hazlett/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-hazlett/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "grand-casino-arena|2027-05-14|queensofthestoneage",
+   "venue_id": "grand-casino-arena",
+   "title": "Queens of the Stone Age",
+   "date": "2027-05-14",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.grandcasinoarena.com/events/detail/queens-of-the-stone-age",
+   "source_urls": [
+    "https://www.grandcasinoarena.com/events/detail/queens-of-the-stone-age"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "green-room|2027-05-15|discolandabbadaytimeparty",
+   "venue_id": "green-room",
+   "title": "Discoland: ABBA Daytime Party",
+   "date": "2027-05-15",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://shows.greenroommn.com/shows/discoland-abba-daytime-party-210156",
+   "source_urls": [
+    "https://shows.greenroommn.com/shows/discoland-abba-daytime-party-210156"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-05-15|rootpickers",
+   "venue_id": "merlins-rest",
+   "title": "Root Pickers",
+   "date": "2027-05-15",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-15|demitrirallisband",
+   "venue_id": "bunkers",
+   "title": "Demitri Rallis Band",
+   "date": "2027-05-15",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-15|yolatengo",
+   "venue_id": "first-avenue",
+   "title": "An Evening with Yo La Tengo",
+   "date": "2027-05-15",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-yo-la-tengo/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-yo-la-tengo/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-05-15|gamertour",
+   "venue_id": "fine-line",
+   "title": "CG5 presents ⏤ The GAMER Tour",
+   "date": "2027-05-15",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-cg5/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-cg5/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "pantages|2027-05-15|justinhaywardlovelytoseeyou",
+   "venue_id": "pantages",
+   "title": "Justin Hayward - Lovely to See You",
+   "date": "2027-05-15",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/justin-hayward-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/justin-hayward-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-16|tailspin",
+   "venue_id": "eagles-34",
+   "title": "Tailspin",
+   "date": "2027-05-16",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-16|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-05-16",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-05-16|bluegrasssunday",
+   "venue_id": "merlins-rest",
+   "title": "BLUEGRASS SUNDAY",
+   "date": "2027-05-16",
+   "time": "16:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-16|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-05-16",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-16|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-05-16",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-16|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-05-16",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-05-17|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-05-17",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-17/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-17/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-05-17|shantysing",
+   "venue_id": "merlins-rest",
+   "title": "Shanty Sing",
+   "date": "2027-05-17",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-18|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-05-18",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-18|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-05-18",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-05-18|cleopatrick",
+   "venue_id": "fine-line",
+   "title": "cleopatrick",
+   "date": "2027-05-18",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-cleopatrick/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-cleopatrick/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-19|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-05-19",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-19|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-05-19",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-05-19|johnmichaelhowell",
+   "venue_id": "first-avenue",
+   "title": "John Michael Howell",
+   "date": "2027-05-19",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-john-michael-howell/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-john-michael-howell/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-20|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-05-20",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-05-20|amberautry",
+   "venue_id": "fitzgerald",
+   "title": "Amber Autry",
+   "date": "2027-05-20",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-amber-autry-thu/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-amber-autry-thu/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-21|someshittycoverband",
+   "venue_id": "bunkers",
+   "title": "Some Shitty Cover Band",
+   "date": "2027-05-21",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-05-21|amberautry",
+   "venue_id": "fitzgerald",
+   "title": "Amber Autry ( SOLD OUT )",
+   "date": "2027-05-21",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-amber-autry/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-amber-autry/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-05-21|angusandjuliastone",
+   "venue_id": "palace",
+   "title": "Angus & Julia Stone",
+   "date": "2027-05-21",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-05-angus-julia-stone/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-05-angus-julia-stone/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-05-22|deanoandthedinosaurs",
+   "venue_id": "merlins-rest",
+   "title": "Deano and the Dinosaurs",
+   "date": "2027-05-22",
+   "time": "07:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-22|greatnorthern",
+   "venue_id": "driftwood",
+   "title": "The Great Northern",
+   "date": "2027-05-22",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-22|comebacks",
+   "venue_id": "driftwood",
+   "title": "The Comebacks",
+   "date": "2027-05-22",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-22|fromneworleans17yroldsensationrivereckertwithtwine",
+   "venue_id": "bunkers",
+   "title": "From New Orleans, 17yr old Sensation River Eckert--with Twine",
+   "date": "2027-05-22",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "us-bank-stadium|2027-05-22|kennychesney",
+   "venue_id": "us-bank-stadium",
+   "title": "Kenny Chesney",
+   "date": "2027-05-22",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.usbankstadium.com/events/detail/kenny-chesney-2027",
+   "source_urls": [
+    "https://www.usbankstadium.com/events/detail/kenny-chesney-2027"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-23|oldcountryboys",
+   "venue_id": "eagles-34",
+   "title": "Old Country Boys",
+   "date": "2027-05-23",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-23|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-05-23",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-23|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-05-23",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "cedar|2027-05-23|darlingside",
+   "venue_id": "cedar",
+   "title": "Darlingside",
+   "date": "2027-05-23",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.thecedar.org/events/darlingside",
+   "source_urls": [
+    "https://www.thecedar.org/events/darlingside"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-23|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-05-23",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-23|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-05-23",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-05-24|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-05-24",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-24/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-24/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-25|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-05-25",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-25|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-05-25",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-26|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-05-26",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-26|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-05-26",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-27|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-05-27",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-29|hellseher",
+   "venue_id": "driftwood",
+   "title": "Hellseher",
+   "date": "2027-05-29",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-29|highandmighty",
+   "venue_id": "bunkers",
+   "title": "High & Mighty",
+   "date": "2027-05-29",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-05-30|downtheroad",
+   "venue_id": "eagles-34",
+   "title": "Down the Road",
+   "date": "2027-05-30",
+   "time": "14:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-30|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-05-30",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-30|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-05-30",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-30|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-05-30",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-05-30|drmamboscombo",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo",
+   "date": "2027-05-30",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-05-31|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-05-31",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-31/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-05-31/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-06-01|redplanet",
+   "venue_id": "metronome",
+   "title": "Red Planet",
+   "date": "2027-06-01",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/red-planet-25/2027-06-01/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/red-planet-25/2027-06-01/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-01|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-06-01",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-01|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-06-01",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-06-01|tysegall",
+   "venue_id": "first-avenue",
+   "title": "Ty Segall",
+   "date": "2027-06-01",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-06-ty-segall/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-06-ty-segall/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-06-02|missshannonpresents",
+   "venue_id": "eagles-34",
+   "title": "Miss Shannon presents",
+   "date": "2027-06-02",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "green-room|2027-06-02|martinkemberandunitpurplemusicology",
+   "venue_id": "green-room",
+   "title": "Martin Kember and UNIT. “Purple Musicology.”",
+   "date": "2027-06-02",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://shows.greenroommn.com/shows/martin-kember-and-unit-purple-musicology-208273",
+   "source_urls": [
+    "https://shows.greenroommn.com/shows/martin-kember-and-unit-purple-musicology-208273"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-02|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-06-02",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-03|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-06-03",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "palace|2027-06-04|drdog",
+   "venue_id": "palace",
+   "title": "An Evening with Dr. Dog",
+   "date": "2027-06-04",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-06-dr-dog/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-06-dr-dog/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-05|angiedivebarfashion",
+   "venue_id": "driftwood",
+   "title": "Angie Dive Bar Fashion",
+   "date": "2027-06-05",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-06|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-06-06",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-06-06|bluegrasssunday",
+   "venue_id": "merlins-rest",
+   "title": "BLUEGRASS SUNDAY",
+   "date": "2027-06-06",
+   "time": "16:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-06|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-06-06",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-06|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-06-06",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-06|drmamboscomboweeklyfor40yearshereatbunkers",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo, Weekly For 40 Years here at Bunkers",
+   "date": "2027-06-06",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-07|acoustijam",
+   "venue_id": "driftwood",
+   "title": "ACOUSTI JAM",
+   "date": "2027-06-07",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-06-07|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-06-07",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-07/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-07/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "7th-st-entry|2027-06-07|alfiejukes",
+   "venue_id": "7th-st-entry",
+   "title": "Alfie Jukes",
+   "date": "2027-06-07",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-06-alfie-jukes/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-06-alfie-jukes/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-08|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-06-08",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-08|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-06-08",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-09|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-06-09",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-10|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-06-10",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fine-line|2027-06-10|xana",
+   "venue_id": "fine-line",
+   "title": "Xana",
+   "date": "2027-06-10",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-06-xana/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-06-xana/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-06-12|gusthebard",
+   "venue_id": "merlins-rest",
+   "title": "Gus The Bard",
+   "date": "2027-06-12",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-13|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-06-13",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-13|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-06-13",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-13|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-06-13",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-13|drmamboscomboweeklyfor40yearshereatbunkers",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo, Weekly For 40 Years here at Bunkers",
+   "date": "2027-06-13",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "fitzgerald|2027-06-13|mickydolenz",
+   "venue_id": "fitzgerald",
+   "title": "Micky Dolenz",
+   "date": "2027-06-13",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-06-micky-dolenz/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-06-micky-dolenz/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-06-14|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-06-14",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-14/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-14/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-15|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-06-15",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-15|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-06-15",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-16|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-06-16",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-17|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-06-17",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-20|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-06-20",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-06-20|bluegrasssunday",
+   "venue_id": "merlins-rest",
+   "title": "BLUEGRASS SUNDAY",
+   "date": "2027-06-20",
+   "time": "16:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-20|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-06-20",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-20|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-06-20",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-20|drmamboscomboweeklyfor40yearshereatbunkers",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo, Weekly For 40 Years here at Bunkers",
+   "date": "2027-06-20",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-06-21|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-06-21",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-21/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-21/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-06-21|shantysing",
+   "venue_id": "merlins-rest",
+   "title": "Shanty Sing",
+   "date": "2027-06-21",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-22|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-06-22",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-22|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-06-22",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-23|twine",
+   "venue_id": "bunkers",
+   "title": "Twine",
+   "date": "2027-06-23",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-24|jaybeeandtheroutine",
+   "venue_id": "bunkers",
+   "title": "JayBee & the Routine",
+   "date": "2027-06-24",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "merlins-rest|2027-06-26|deanoandthedinosaurs",
+   "venue_id": "merlins-rest",
+   "title": "Deano and the Dinosaurs",
+   "date": "2027-06-26",
+   "time": "07:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
+   "source_urls": [
+    "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-06-27|whitney",
+   "venue_id": "first-avenue",
+   "title": "Whitney",
+   "date": "2027-06-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-06-whitney/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-06-whitney/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-06-28|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-06-28",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-28/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-06-28/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-07-05|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-07-05",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-07-05/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-07-05/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-07-06|redplanet",
+   "venue_id": "metronome",
+   "title": "Red Planet",
+   "date": "2027-07-06",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/red-planet-25/2027-07-06/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/red-planet-25/2027-07-06/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "underground|2027-07-16|rockyleeandgeekedgang",
+   "venue_id": "underground",
+   "title": "Rocky Lee & GeekedGanG",
+   "date": "2027-07-16",
+   "time": "18:30",
+   "price": "$19.62",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://link.dice.fm/G93d475e274e?pid=6af4c91f",
+   "source_urls": [
+    "https://link.dice.fm/G93d475e274e?pid=6af4c91f"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "state-fair-grandstand|2027-08-31|baileyzimmerman",
+   "venue_id": "state-fair-grandstand",
+   "title": "Bailey Zimmerman",
+   "date": "2027-08-31",
+   "time": "19:00",
+   "price": "$48 - $91.40",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mnstatefair.org/grandstand/bailey-zimmerman",
+   "source_urls": [
+    "https://www.mnstatefair.org/grandstand/bailey-zimmerman"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "state-fair-grandstand|2027-09-02|gabrielfluffyiglesiaslive",
+   "venue_id": "state-fair-grandstand",
+   "title": "Gabriel \"Fluffy\" Iglesias Live",
+   "date": "2027-09-02",
+   "time": "19:00",
+   "price": "$37 - $70.90",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mnstatefair.org/grandstand/gabriel-fluffy-iglesias-live",
+   "source_urls": [
+    "https://www.mnstatefair.org/grandstand/gabriel-fluffy-iglesias-live"
    ],
    "is_demo": false
   }

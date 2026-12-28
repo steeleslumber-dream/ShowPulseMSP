@@ -1175,6 +1175,138 @@
   "artist": "The Braymores",
   "genre": "Indie & Alternative"
  },
+ "7th-st-entry|2027-03-23|forager": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/forager/1586687484",
+  "artist": "FORAGER",
+  "genre": "Hip-Hop & R&B"
+ },
+ "7th-st-entry|2027-03-24|nikorubio": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/niko-rubio/1301992136",
+  "artist": "Niko Rubio",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-03-26|radiofreealice": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/radio-free-alice/1509790283",
+  "artist": "Radio Free Alice",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-03-27|freelabel": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/the-free-label/1406225618",
+  "artist": "The Free Label",
+  "genre": "Pop"
+ },
+ "7th-st-entry|2027-03-31|jackandjack": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/jack-jack/944171951",
+  "artist": "Jack & Jack",
+  "genre": "Pop"
+ },
+ "7th-st-entry|2027-04-01|backfires": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/the-backfires/1532651819",
+  "artist": "The Backfires",
+  "genre": "Rock"
+ },
+ "7th-st-entry|2027-04-02|kumo99": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/kumo-99/1509742764",
+  "artist": "Kumo 99",
+  "genre": null
+ },
+ "7th-st-entry|2027-04-05|sarahjulia": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/sarah-julia/1720969719",
+  "artist": "Sarah Julia",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-04-08|wildpink": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/wild-pink/999873480",
+  "artist": "Wild Pink",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-04-10|lilyseabird": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/lily-seabird/1360832315",
+  "artist": "Lily Seabird",
+  "genre": "Rock"
+ },
+ "7th-st-entry|2027-04-11|surfingfordaisy": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/surfing-for-daisy/1689160758",
+  "artist": "Surfing for Daisy",
+  "genre": "Folk & Country"
+ },
+ "7th-st-entry|2027-04-12|vladholiday": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/vlad-holiday/596576577",
+  "artist": "Vlad Holiday",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-04-13|rechall": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/rec-hall/1566147535",
+  "artist": "Rec Hall",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-04-14|magentawave": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/magenta-wave/1727651174",
+  "artist": "Magenta Wave",
+  "genre": "Rock"
+ },
+ "7th-st-entry|2027-04-16|tempercity": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/temper-city/1872869285",
+  "artist": "Temper City",
+  "genre": null
+ },
+ "7th-st-entry|2027-04-17|markfarina": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/mark-farina/2856635",
+  "artist": "Mark Farina",
+  "genre": "Electronic"
+ },
+ "7th-st-entry|2027-04-18|knifeplay": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/knifeplay/1290468584",
+  "artist": "Knifeplay",
+  "genre": "Rock"
+ },
+ "7th-st-entry|2027-04-23|peeldreammagazine": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/peel-dream-magazine/1412170457",
+  "artist": "Peel Dream Magazine",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-05-02|haidenhenderson": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/haiden-henderson/1553587317",
+  "artist": "Haiden Henderson",
+  "genre": "Pop"
+ },
+ "7th-st-entry|2027-05-03|gurriers": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/gurriers/1582307686",
+  "artist": "Gurriers",
+  "genre": "Indie & Alternative"
+ },
+ "7th-st-entry|2027-05-08|babesincanyon": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/babes-in-canyon/1606849819",
+  "artist": "Babes in Canyon",
+  "genre": "Folk & Country"
+ },
+ "7th-st-entry|2027-06-07|alfiejukes": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/alfie-jukes/1593862264",
+  "artist": "Alfie Jukes",
+  "genre": "Pop"
+ },
  "amsterdam|2027-01-30|jakeminch": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/jake-minch/1524217026",
@@ -1222,6 +1354,60 @@
   "apple": "https://music.apple.com/us/artist/forrest-nolan/1242535527",
   "artist": "Forrest Nolan",
   "genre": "Pop"
+ },
+ "amsterdam|2027-03-21|gamesweplay": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/games-we-play/924630114",
+  "artist": "Games We Play",
+  "genre": "Rock"
+ },
+ "amsterdam|2027-03-27|midrift": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/midrift/1658454602",
+  "artist": "Midrift",
+  "genre": "Indie & Alternative"
+ },
+ "amsterdam|2027-03-30|vnvnation": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
+ "amsterdam|2027-04-02|bayaan": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/bayaan/1450934782",
+  "artist": "Bayaan",
+  "genre": "Pop"
+ },
+ "amsterdam|2027-04-05|susannahjoffe": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/susannah-joffe/1497474765",
+  "artist": "Susannah Joffe",
+  "genre": "Pop"
+ },
+ "amsterdam|2027-04-06|alexsampson": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/alex-sampson/1486112083",
+  "artist": "Alex Sampson",
+  "genre": "Pop"
+ },
+ "amsterdam|2027-04-13|earthtoeve": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/earth-to-eve/1485905098",
+  "artist": "Earth to Eve",
+  "genre": "Pop"
+ },
+ "amsterdam|2027-04-22|pointnorth": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/point-north/1192501281",
+  "artist": "Point North",
+  "genre": "Rock"
+ },
+ "amsterdam|2027-05-07|snottynoserezkids": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/snotty-nose-rez-kids/1291112510",
+  "artist": "Snotty Nose Rez Kids",
+  "genre": "Hip-Hop & R&B"
  },
  "armory|2027-02-08|2hollis": {
   "added": "",
@@ -1697,6 +1883,456 @@
   "artist": "The Good the Bad & the Funky",
   "genre": null
  },
+ "bunkers|2027-03-21|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-03-23|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-03-24|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-03-25|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-03-26|someshittycoverband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Some Shitty Cover Band",
+  "genre": "Tribute & Covers"
+ },
+ "bunkers|2027-03-27|chaseandovation": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Chase & Ovation",
+  "genre": null
+ },
+ "bunkers|2027-03-28|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-03-30|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-03-31|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-04-01|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-04-02|rfactor": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/r-factor/1690727306",
+  "artist": "R-Factor",
+  "genre": null
+ },
+ "bunkers|2027-04-03|70smagicsunshineband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "70's Magic Sunshine Band",
+  "genre": null
+ },
+ "bunkers|2027-04-04|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-04-06|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-04-07|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-04-08|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-04-09|danristromandthebigthrowdown": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dan Ristrom & the Big Throwdown",
+  "genre": null
+ },
+ "bunkers|2027-04-10|gbleighton": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/gb-leighton/41865555",
+  "artist": "GB Leighton",
+  "genre": "Rock"
+ },
+ "bunkers|2027-04-11|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-04-13|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-04-14|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-04-15|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-04-16|shoelessrevolution": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/shoeless-revolution/294143618",
+  "artist": "Shoeless Revolution",
+  "genre": "Pop"
+ },
+ "bunkers|2027-04-17|goodthebadandthefunky": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "The Good the Bad & the Funky",
+  "genre": null
+ },
+ "bunkers|2027-04-18|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-04-20|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-04-21|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-04-22|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-04-23|someshittycoverband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Some Shitty Cover Band",
+  "genre": "Tribute & Covers"
+ },
+ "bunkers|2027-04-24|micksterlingandthestudbrothers": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Mick Sterling & the Stud Brothers",
+  "genre": null
+ },
+ "bunkers|2027-04-25|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-04-27|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-04-28|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-04-29|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-04-30|chaseandovation": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Chase & Ovation",
+  "genre": null
+ },
+ "bunkers|2027-05-01|stereokitchen": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/stereokitchen/358939822",
+  "artist": "Stereo Kitchen",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-05-02|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-05-04|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-05-05|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-05-06|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-05-07|alexrossi": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/alex-rossi/1569173827",
+  "artist": "Alex Rossi",
+  "genre": "Jazz & Blues"
+ },
+ "bunkers|2027-05-08|belfastcowboys": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/the-belfast-cowboys/301282172",
+  "artist": "Belfast Cowboys",
+  "genre": "Rock"
+ },
+ "bunkers|2027-05-09|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-05-11|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-05-12|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-05-13|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-05-14|goodthebadandthefunky": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "The Good the Bad & the Funky",
+  "genre": null
+ },
+ "bunkers|2027-05-15|demitrirallisband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Demitri Rallis Band",
+  "genre": null
+ },
+ "bunkers|2027-05-16|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-05-18|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-05-19|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-05-20|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-05-21|someshittycoverband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Some Shitty Cover Band",
+  "genre": "Tribute & Covers"
+ },
+ "bunkers|2027-05-22|fromneworleans17yroldsensationrivereckertwithtwine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "From New Orleans",
+  "genre": null
+ },
+ "bunkers|2027-05-23|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-05-25|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-05-26|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-05-27|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-05-29|highandmighty": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/the-high-mighty/19624855",
+  "artist": "High & Mighty",
+  "genre": "Hip-Hop & R&B"
+ },
+ "bunkers|2027-05-30|drmamboscombo": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-06-01|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-06-02|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-06-03|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-06-06|drmamboscomboweeklyfor40yearshereatbunkers": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-06-08|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-06-09|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-06-10|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-06-13|drmamboscomboweeklyfor40yearshereatbunkers": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-06-15|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-06-16|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-06-17|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
+ "bunkers|2027-06-20|drmamboscomboweeklyfor40yearshereatbunkers": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
+ "bunkers|2027-06-22|internationalreggaeallstars": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "International Reggae Allstars",
+  "genre": null
+ },
+ "bunkers|2027-06-23|twine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/twine/886028945",
+  "artist": "Twine",
+  "genre": "Electronic"
+ },
+ "bunkers|2027-06-24|jaybeeandtheroutine": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "JayBee & the Routine",
+  "genre": null
+ },
  "cabooze|2026-12-31|ultimatenewyearseveparty": {
   "added": "",
   "apple": null,
@@ -1725,6 +2361,12 @@
   "added": "",
   "apple": null,
   "artist": "TERRAPIN FLYER",
+  "genre": null
+ },
+ "cabooze|2027-03-27|nirvanagrungexperience": {
+  "added": "",
+  "apple": null,
+  "artist": "Nirvana Grunge Xperience",
   "genre": null
  },
  "cedar|2027-01-08|kelleysmithandthelaplants": {
@@ -1846,6 +2488,144 @@
   "apple": "https://music.apple.com/us/artist/sunken-cages/1514250750",
   "artist": "Sunken Cages",
   "genre": "Electronic"
+ },
+ "cedar|2027-03-23|franckvigroux": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/franck-vigroux/139489784",
+  "artist": "Franck Vigroux",
+  "genre": "Electronic"
+ },
+ "cedar|2027-03-24|jigjam": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/jigjam/1330153410",
+  "artist": "JigJam",
+  "genre": "Folk & Country"
+ },
+ "cedar|2027-03-25|ghostedorenambarchijohanberthlingandandreaswerliin": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/ghosted/1368215469",
+  "artist": "GHOSTED",
+  "genre": "Electronic"
+ },
+ "cedar|2027-03-26|manudelagoandmaxzt": {
+  "added": "",
+  "apple": null,
+  "artist": "Manu Delago & Max ZT",
+  "genre": null
+ },
+ "cedar|2027-04-01|sml": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/sml/1746439635",
+  "artist": "SML",
+  "genre": "Jazz & Blues"
+ },
+ "cedar|2027-04-04|yasuakishimizuandmiekoshimizu": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
+ "cedar|2027-04-07|avishaicohenbigvicious": {
+  "added": "",
+  "apple": null,
+  "artist": "Avishai Cohen Big Vicious",
+  "genre": null
+ },
+ "cedar|2027-04-08|cheapalache": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/che-apalache/1262875118",
+  "artist": "Che Apalache",
+  "genre": "Folk & Country"
+ },
+ "cedar|2027-04-10|recomposingamerica": {
+  "added": "",
+  "apple": null,
+  "artist": "Recomposing America",
+  "genre": null
+ },
+ "cedar|2027-04-11|cedarandcelticjunctionartscenterpresentgnoss": {
+  "added": "",
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
+ "cedar|2027-04-12|shayferjamesdistresscallandromedatour2027": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/shayfer-james/294117212",
+  "artist": "Shayfer James",
+  "genre": "Folk & Country"
+ },
+ "cedar|2027-04-14|maryocher": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/mary-ocher/414913091",
+  "artist": "Mary Ocher",
+  "genre": "Electronic"
+ },
+ "cedar|2027-04-15|dirtyprojectors": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/dirty-projectors/42056970",
+  "artist": "Dirty Projectors",
+  "genre": "Indie & Alternative"
+ },
+ "cedar|2027-04-16|mynewbandbelieve": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/my-new-band-believe/1797832141",
+  "artist": "My New Band Believe",
+  "genre": "Indie & Alternative"
+ },
+ "cedar|2027-04-18|felicebrothers": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/the-felice-brothers/208118879",
+  "artist": "The Felice Brothers",
+  "genre": "Rock"
+ },
+ "cedar|2027-04-24|makingmovies": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/making-movies/277133417",
+  "artist": "Making Movies",
+  "genre": "World & Latin"
+ },
+ "cedar|2027-04-25|hollynear": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/holly-near/2762958",
+  "artist": "Holly Near",
+  "genre": "Folk & Country"
+ },
+ "cedar|2027-04-27|vasen": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
+ "cedar|2027-04-30|gyedublayambolley": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/gyedu-blay-ambolley/6667937",
+  "artist": "Gyedu-Blay Ambolley",
+  "genre": null
+ },
+ "cedar|2027-05-01|carsieblanton": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/carsie-blanton/125056352",
+  "artist": "Carsie Blanton",
+  "genre": "Folk & Country"
+ },
+ "cedar|2027-05-06|garnetrogers": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
+ "cedar|2027-05-13|divka": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/divka/1632908275",
+  "artist": "DIVKA",
+  "genre": "Electronic"
+ },
+ "cedar|2027-05-23|darlingside": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/darlingside/254259212",
+  "artist": "Darlingside",
+  "genre": "Indie & Alternative"
  },
  "crooners|2026-12-27|acharliebrownchristmas": {
   "added": "",
@@ -2236,6 +3016,24 @@
   "apple": null,
   "artist": "Emmaline “Love Songs by Starlight” Tour",
   "genre": null
+ },
+ "crooners|2027-03-27|maggiesmashups": {
+  "added": "",
+  "apple": null,
+  "artist": "Maggie’s Mash-ups",
+  "genre": null
+ },
+ "crooners|2027-04-11|maggiesmashups": {
+  "added": "",
+  "apple": null,
+  "artist": "Maggie’s Mash-ups",
+  "genre": null
+ },
+ "crooners|2027-04-16|katiekadanandloganmetz": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/katie-kadan/670158762",
+  "artist": "Katie Kadan",
+  "genre": "Jazz & Blues"
  },
  "dakota|2026-12-27|badplusfarewelltourfinale": {
   "added": "",
@@ -2631,6 +3429,30 @@
   "added": "",
   "apple": null,
   "artist": "Vijay Iyer Quartet",
+  "genre": null
+ },
+ "dakota|2027-03-22|avishaicohentrio": {
+  "added": "",
+  "apple": null,
+  "artist": "Avishai Cohen Trio",
+  "genre": null
+ },
+ "dakota|2027-03-23|newyorkphilharmonicstringquartet": {
+  "added": "",
+  "apple": null,
+  "artist": "New York Philharmonic String Quartet",
+  "genre": null
+ },
+ "dakota|2027-03-24|waltertrout": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/walter-trout/75178476",
+  "artist": "Walter Trout",
+  "genre": "Jazz & Blues"
+ },
+ "dakota|2027-03-29|danilopereztriopanamonk": {
+  "added": "",
+  "apple": null,
+  "artist": "Danilo Pérez Trio",
   "genre": null
  },
  "driftwood|2026-12-28|russiansagainstwar": {
@@ -3317,6 +4139,414 @@
   "artist": "Phine & Friends",
   "genre": null
  },
+ "driftwood|2027-03-21|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-03-23|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-03-26|skedydahcronwood": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Skedydah/CronWood",
+  "genre": null
+ },
+ "driftwood|2027-03-27|machineryhill": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/machinery-hill/355855158",
+  "artist": "Machinery Hill",
+  "genre": "Rock"
+ },
+ "driftwood|2027-03-28|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-03-28|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-03-28|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-03-30|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-04-04|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-04-04|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-04-04|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-04-05|acoustijam": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "ACOUSTI JAM",
+  "genre": null
+ },
+ "driftwood|2027-04-06|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-04-09|efmijamband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "EFMI Jam Band",
+  "genre": null
+ },
+ "driftwood|2027-04-10|ancestraltongue": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/ancestral-tongue/6818602890",
+  "artist": "Ancestral Tongue",
+  "genre": null
+ },
+ "driftwood|2027-04-10|walkinloons": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Walkin' Loons",
+  "genre": null
+ },
+ "driftwood|2027-04-11|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-04-11|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-04-11|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-04-13|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-04-17|badmama": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/bad-mama/1697686003",
+  "artist": "Bad Mama",
+  "genre": "Rock"
+ },
+ "driftwood|2027-04-17|notimeforfame": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/no-time-for-fame/1514957774",
+  "artist": "No time for fame",
+  "genre": "Rock"
+ },
+ "driftwood|2027-04-18|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-04-18|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-04-18|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-04-20|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-04-25|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-04-25|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-04-25|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-04-27|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-05-02|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-05-02|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-05-02|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-05-03|acoustijam": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "ACOUSTI JAM",
+  "genre": null
+ },
+ "driftwood|2027-05-04|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-05-09|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-05-09|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-05-09|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-05-11|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-05-16|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-05-16|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-05-16|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-05-18|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-05-22|comebacks": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/the-comebacks/265508877",
+  "artist": "The Comebacks",
+  "genre": "Electronic"
+ },
+ "driftwood|2027-05-22|greatnorthern": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/the-great-northern/1583054097",
+  "artist": "The Great Northern",
+  "genre": null
+ },
+ "driftwood|2027-05-23|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-05-23|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-05-23|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-05-25|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-05-29|hellseher": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/hellseher/1439575122",
+  "artist": "Hellseher",
+  "genre": "Electronic"
+ },
+ "driftwood|2027-05-30|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-05-30|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-05-30|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-06-01|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-06-05|angiedivebarfashion": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Angie Dive Bar Fashion",
+  "genre": null
+ },
+ "driftwood|2027-06-06|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-06-06|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-06-06|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-06-07|acoustijam": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "ACOUSTI JAM",
+  "genre": null
+ },
+ "driftwood|2027-06-08|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-06-13|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-06-13|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-06-13|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-06-15|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
+ "driftwood|2027-06-20|arthousetheaterproductions": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-06-20|phineandfriends": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-06-20|shotgunragtimeband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
+ },
+ "driftwood|2027-06-22|stdominicstrio": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
+  "artist": "St Dominic's Trio",
+  "genre": "Rock"
+ },
  "eagles-34|2026-12-30|missshannontinglers": {
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
@@ -3653,6 +4883,168 @@
   "artist": "Tailspin",
   "genre": "Punk"
  },
+ "eagles-34|2027-03-24|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-03-26|northernruinpunkfestival2027day1": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Punk"
+ },
+ "eagles-34|2027-03-27|evanminskerproject": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Evan Minsker project",
+  "genre": null
+ },
+ "eagles-34|2027-03-27|northernruinpunkfestivalday2": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Punk"
+ },
+ "eagles-34|2027-03-28|johnnynocash": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/johnny-no-cash/1889731779",
+  "artist": "Johnny no Cash",
+  "genre": null
+ },
+ "eagles-34|2027-03-31|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-04-04|countrydoctorsband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "The Country Doctors Band",
+  "genre": "Folk & Country"
+ },
+ "eagles-34|2027-04-07|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-04-11|bluecanyon": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/blue-canyon/1714902317",
+  "artist": "Blue Canyon",
+  "genre": null
+ },
+ "eagles-34|2027-04-14|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-04-17|morpheusfundraiser": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Morpheus fundraiser",
+  "genre": null
+ },
+ "eagles-34|2027-04-18|tcramblers": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "TC Ramblers",
+  "genre": null
+ },
+ "eagles-34|2027-04-20|bretthollanddirtbikeboyfriend420bash": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Brett Holland Dirt Bike Boyfriend 4.20 bash",
+  "genre": null
+ },
+ "eagles-34|2027-04-21|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-04-25|johnnynocash": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/johnny-no-cash/1889731779",
+  "artist": "Johnny no Cash",
+  "genre": null
+ },
+ "eagles-34|2027-04-28|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-05-02|countrydoctorsband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "The Country Doctors Band",
+  "genre": "Folk & Country"
+ },
+ "eagles-34|2027-05-05|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-05-08|mattparkinspresentsvolsungasagaapothicmassiveshadowmasonlampsrahvn": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Matt Parkins presents",
+  "genre": null
+ },
+ "eagles-34|2027-05-09|neighborzband": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "The Neighborz Band",
+  "genre": null
+ },
+ "eagles-34|2027-05-12|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-05-16|tailspin": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/tailspin/1746585163",
+  "artist": "Tailspin",
+  "genre": "Punk"
+ },
+ "eagles-34|2027-05-19|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-05-23|oldcountryboys": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Old Country Boys",
+  "genre": "Folk & Country"
+ },
+ "eagles-34|2027-05-26|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
+ "eagles-34|2027-05-30|downtheroad": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/down-the-road/1795234016",
+  "artist": "Down the Road",
+  "genre": "Rock"
+ },
+ "eagles-34|2027-06-02|missshannonpresents": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Miss Shannon presents",
+  "genre": null
+ },
  "fine-line|2026-12-31|finaldrophouseandtechnonyeparty": {
   "added": "",
   "apple": null,
@@ -3851,6 +5243,12 @@
   "artist": "Jack Kays And His Band",
   "genre": null
  },
+ "fine-line|2027-03-10|jayskiandthedawn": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Jayski and the Dawn",
+  "genre": null
+ },
  "fine-line|2027-03-11|tropidelic": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/tropidelic/359319340",
@@ -3886,6 +5284,162 @@
   "apple": "https://music.apple.com/us/artist/death-from-above-1979/31683901",
   "artist": "Death From Above 1979",
   "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-03-24|marywallopers": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/the-mary-wallopers/1480009717",
+  "artist": "The Mary Wallopers",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-03-25|teenagefanclub": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/teenage-fanclub/1295756",
+  "artist": "Teenage Fanclub",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-03-28|gangofyouths": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/gang-of-youths/687934696",
+  "artist": "Gang Of Youths",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-03-30|hurrayfortheriffraff": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/hurray-for-the-riff-raff/301631355",
+  "artist": "Hurray For The Riff Raff",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-03-31|rubywaters": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/ruby-waters/1441595388",
+  "artist": "Ruby Waters",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-04-01|vincentlima": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/vincent-lima/1435649835",
+  "artist": "Vincent Lima",
+  "genre": "Folk & Country"
+ },
+ "fine-line|2027-04-04|stomachbook": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/stomach-book/1551276096",
+  "artist": "Stomach Book",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-04-05|cornelius": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/cornelius/323179",
+  "artist": "Cornelius",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-04-06|chasingabbey": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/chasing-abbey/1214387163",
+  "artist": "Chasing Abbey",
+  "genre": "Electronic"
+ },
+ "fine-line|2027-04-07|destroyboys": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/destroy-boys/1202438410",
+  "artist": "Destroy Boys",
+  "genre": "Rock"
+ },
+ "fine-line|2027-04-08|teamdresch": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/team-dresch/2818938",
+  "artist": "Team Dresch",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-04-15|elder": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/elder/461077602",
+  "artist": "Elder",
+  "genre": "Rock"
+ },
+ "fine-line|2027-04-16|gusdapperton": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/gus-dapperton/1083049158",
+  "artist": "Gus Dapperton",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-04-18|spencersutherland": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/spencer-sutherland/769508624",
+  "artist": "Spencer Sutherland",
+  "genre": "Pop"
+ },
+ "fine-line|2027-04-21|faun": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
+ "fine-line|2027-04-22|johnsplithoff": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/john-splithoff/715959373",
+  "artist": "John Splithoff",
+  "genre": "Pop"
+ },
+ "fine-line|2027-04-24|jroddywalstonandtheautomaticband": {
+  "added": "",
+  "apple": null,
+  "artist": "J Roddy Walston & The Automatic Band",
+  "genre": null
+ },
+ "fine-line|2027-04-29|rioromeo": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/rio-romeo/1532384652",
+  "artist": "Rio Romeo",
+  "genre": "Pop"
+ },
+ "fine-line|2027-04-30|southall": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/southall/1137638249",
+  "artist": "Southall",
+  "genre": "Folk & Country"
+ },
+ "fine-line|2027-05-01|twrp": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/twrp/410071172",
+  "artist": "TWRP",
+  "genre": "Rock"
+ },
+ "fine-line|2027-05-03|getdownservices": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/getdown-services/1547195934",
+  "artist": "Getdown Services",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-05-04|kingbuffalo": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/king-buffalo/779559027",
+  "artist": "King Buffalo",
+  "genre": "Rock"
+ },
+ "fine-line|2027-05-08|brokenbythescream": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/broken-by-the-scream/1358578752",
+  "artist": "Broken By The Scream",
+  "genre": "Rock"
+ },
+ "fine-line|2027-05-15|gamertour": {
+  "added": "",
+  "apple": null,
+  "artist": "⏤ The GAMER Tour",
+  "genre": null
+ },
+ "fine-line|2027-05-18|cleopatrick": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/cleopatrick/1079055121",
+  "artist": "cleopatrick",
+  "genre": "Indie & Alternative"
+ },
+ "fine-line|2027-06-10|xana": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/xana/1527936940",
+  "artist": "Xana",
+  "genre": "Pop"
  },
  "first-avenue|2026-12-31|backtothefuturenewyearseve": {
   "added": "",
@@ -4037,6 +5591,120 @@
   "artist": "Silversun Pickups",
   "genre": "Indie & Alternative"
  },
+ "first-avenue|2027-03-27|goldieboutilier": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/goldie-boutilier/1497564703",
+  "artist": "Goldie Boutilier",
+  "genre": "Indie & Alternative"
+ },
+ "first-avenue|2027-04-01|tiffanyday": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/tiffany-day/1125468067",
+  "artist": "Tiffany Day",
+  "genre": "Pop"
+ },
+ "first-avenue|2027-04-03|lambrinigirls": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/lambrini-girls/1541291393",
+  "artist": "Lambrini Girls",
+  "genre": "Punk"
+ },
+ "first-avenue|2027-04-08|wheelerwalkerjr": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/wheeler-walker-jr/1031980513",
+  "artist": "Wheeler Walker Jr",
+  "genre": "Folk & Country"
+ },
+ "first-avenue|2027-04-13|royalblood": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/royal-blood/809772445",
+  "artist": "Royal Blood",
+  "genre": "Indie & Alternative"
+ },
+ "first-avenue|2027-04-16|steelpulse": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/steel-pulse/77420",
+  "artist": "Steel Pulse",
+  "genre": "World & Latin"
+ },
+ "first-avenue|2027-04-17|whitebuffalo": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/the-white-buffalo/81654323",
+  "artist": "The White Buffalo",
+  "genre": "Folk & Country"
+ },
+ "first-avenue|2027-04-28|rickymontgomery": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/ricky-montgomery/885635994",
+  "artist": "Ricky Montgomery",
+  "genre": "Indie & Alternative"
+ },
+ "first-avenue|2027-04-29|bigxthaplug": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/bigxthaplug/1482508209",
+  "artist": "BigXthaPlug",
+  "genre": "Hip-Hop & R&B"
+ },
+ "first-avenue|2027-05-04|beachbunny": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/beach-bunny/1147783278",
+  "artist": "Beach Bunny",
+  "genre": "Indie & Alternative"
+ },
+ "first-avenue|2027-05-05|wombats": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/the-wombats/162731772",
+  "artist": "The Wombats",
+  "genre": "Indie & Alternative"
+ },
+ "first-avenue|2027-05-07|corywong": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/cory-wong/1277188895",
+  "artist": "Cory Wong",
+  "genre": "Hip-Hop & R&B"
+ },
+ "first-avenue|2027-05-08|corywong": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/cory-wong/1277188895",
+  "artist": "Cory Wong",
+  "genre": "Hip-Hop & R&B"
+ },
+ "first-avenue|2027-05-11|hellp": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/the-hellp/1143680187",
+  "artist": "The Hellp",
+  "genre": "Electronic"
+ },
+ "first-avenue|2027-05-14|hazlett": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/hazlett/274443511",
+  "artist": "Hazlett",
+  "genre": "Folk & Country"
+ },
+ "first-avenue|2027-05-15|yolatengo": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
+ "first-avenue|2027-05-19|johnmichaelhowell": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/john-michael-howell/1603499505",
+  "artist": "John Michael Howell",
+  "genre": "Pop"
+ },
+ "first-avenue|2027-06-01|tysegall": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/ty-segall/435800519",
+  "artist": "Ty Segall",
+  "genre": "Indie & Alternative"
+ },
+ "first-avenue|2027-06-27|whitney": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/whitney/1076723147",
+  "artist": "Whitney",
+  "genre": "Indie & Alternative"
+ },
  "fitzgerald|2027-01-16|happybirthdayjanisthefinalcelebrationatributetothelifeandmusicofjanisjoplin": {
   "added": "",
   "apple": null,
@@ -4127,11 +5795,107 @@
   "artist": "Bored Teachers",
   "genre": null
  },
+ "fitzgerald|2027-03-23|mrbrockofmodestmouse": {
+  "added": "",
+  "apple": null,
+  "artist": "Mr. Brock of Modest Mouse",
+  "genre": null
+ },
+ "fitzgerald|2027-03-25|julianlagequartet": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
+ "fitzgerald|2027-03-26|akirayamaoka": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/akira-yamaoka/262028864",
+  "artist": "Akira Yamaoka",
+  "genre": null
+ },
+ "fitzgerald|2027-03-29|welcometonightvale": {
+  "added": "",
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
+ "fitzgerald|2027-04-09|garygulmans7thhour": {
+  "added": "",
+  "apple": null,
+  "artist": "Gary Gulman’s 7th Hour",
+  "genre": null
+ },
+ "fitzgerald|2027-04-15|foyvance": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/foy-vance/68235486",
+  "artist": "Foy Vance",
+  "genre": "Folk & Country"
+ },
+ "fitzgerald|2027-04-17|stevehofstetter": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/steve-hofstetter/130203571",
+  "artist": "Steve Hofstetter",
+  "genre": null
+ },
+ "fitzgerald|2027-05-01|torikelly": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/tori-kelly/437581991",
+  "artist": "Tori Kelly",
+  "genre": "Pop"
+ },
+ "fitzgerald|2027-05-08|sindhuvee": {
+  "added": "",
+  "apple": "https://books.apple.com/us/artist/sindhu-vee/1577163326",
+  "artist": "Sindhu Vee",
+  "genre": null
+ },
+ "fitzgerald|2027-05-13|oldgodsofappalachia": {
+  "added": "",
+  "apple": null,
+  "artist": "Old Gods of Appalachia",
+  "genre": null
+ },
+ "fitzgerald|2027-05-20|amberautry": {
+  "added": "",
+  "apple": null,
+  "artist": "Amber Autry",
+  "genre": null
+ },
+ "fitzgerald|2027-05-21|amberautry": {
+  "added": "",
+  "apple": null,
+  "artist": "Amber Autry",
+  "genre": null
+ },
+ "fitzgerald|2027-06-13|mickydolenz": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/micky-dolenz/23423986",
+  "artist": "Micky Dolenz",
+  "genre": "Pop"
+ },
  "grand-casino-arena|2027-03-17|niallhoran": {
   "added": "2026-12-28T19:19:54+00:00",
   "apple": "https://music.apple.com/us/artist/niall-horan/471260298",
   "artist": "Niall Horan",
   "genre": "Pop"
+ },
+ "grand-casino-arena|2027-03-30|nickelback": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/nickelback/5280361",
+  "artist": "Nickelback",
+  "genre": "Rock"
+ },
+ "grand-casino-arena|2027-04-29|calvinharris": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/calvin-harris/201955086",
+  "artist": "Calvin Harris",
+  "genre": "Electronic"
+ },
+ "grand-casino-arena|2027-05-14|queensofthestoneage": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/queens-of-the-stone-age/857919",
+  "artist": "Queens of the Stone Age",
+  "genre": "Rock"
  },
  "green-room|2026-12-29|tomdickandharry": {
   "added": "",
@@ -4265,6 +6029,36 @@
   "artist": null,
   "genre": "Open Mic"
  },
+ "green-room|2027-03-26|mc4d": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/mc4d/1278959109",
+  "artist": "MC4D",
+  "genre": "Electronic"
+ },
+ "green-room|2027-04-23|slowcrush": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/slow-crush/1235181300",
+  "artist": "Slow Crush",
+  "genre": "Indie & Alternative"
+ },
+ "green-room|2027-05-05|mike": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/mike/434664923",
+  "artist": "MIKE",
+  "genre": "Hip-Hop & R&B"
+ },
+ "green-room|2027-05-15|discolandabbadaytimeparty": {
+  "added": "",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "green-room|2027-06-02|martinkemberandunitpurplemusicology": {
+  "added": "",
+  "apple": null,
+  "artist": "Martin Kember and UNIT. “Purple Musicology.”",
+  "genre": null
+ },
  "hook-and-ladder|2027-01-01|y2gayanexclusivelysapphicnyeparty": {
   "added": "",
   "apple": null,
@@ -4360,6 +6154,30 @@
   "apple": "https://music.apple.com/us/artist/the-steepwater-band/7432278",
   "artist": "The Steepwater Band",
   "genre": "Rock"
+ },
+ "hook-and-ladder|2027-03-27|panicinthedeadofwinter": {
+  "added": "",
+  "apple": null,
+  "artist": "Panic IN THE DEAD OF WINTER",
+  "genre": null
+ },
+ "hook-and-ladder|2027-04-03|wanderingeye": {
+  "added": "",
+  "apple": null,
+  "artist": "The Wandering Eye",
+  "genre": null
+ },
+ "hook-and-ladder|2027-04-06|groovytuesdaydanceparty": {
+  "added": "",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "hook-and-ladder|2027-04-17|hipshaker": {
+  "added": "",
+  "apple": null,
+  "artist": "Hipshaker",
+  "genre": null
  },
  "icehouse|2027-01-02|treeandcossinglereleaseshowjoinedbywillowwatersandwitness": {
   "added": "",
@@ -4576,6 +6394,126 @@
   "apple": null,
   "artist": "BLUEGRASS SUNDAY",
   "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-03-27|deanoandthedinosaurs": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Deano and the Dinosaurs",
+  "genre": null
+ },
+ "merlins-rest|2027-04-03|lochtune": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/lochtune/1761705067",
+  "artist": "Lochtune",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-04-04|bluegrasssunday": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "BLUEGRASS SUNDAY",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-04-10|gusthebard": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Gus The Bard",
+  "genre": null
+ },
+ "merlins-rest|2027-04-17|rootpickers": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Root Pickers",
+  "genre": null
+ },
+ "merlins-rest|2027-04-18|bluegrasssunday": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "BLUEGRASS SUNDAY",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-04-19|shantysing": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shanty Sing",
+  "genre": null
+ },
+ "merlins-rest|2027-04-24|deanoandthedinosaurs": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Deano and the Dinosaurs",
+  "genre": null
+ },
+ "merlins-rest|2027-05-01|lochtune": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": "https://music.apple.com/us/artist/lochtune/1761705067",
+  "artist": "Lochtune",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-05-02|bluegrasssunday": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "BLUEGRASS SUNDAY",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-05-08|gusthebard": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Gus The Bard",
+  "genre": null
+ },
+ "merlins-rest|2027-05-15|rootpickers": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Root Pickers",
+  "genre": null
+ },
+ "merlins-rest|2027-05-16|bluegrasssunday": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "BLUEGRASS SUNDAY",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-05-17|shantysing": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shanty Sing",
+  "genre": null
+ },
+ "merlins-rest|2027-05-22|deanoandthedinosaurs": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Deano and the Dinosaurs",
+  "genre": null
+ },
+ "merlins-rest|2027-06-06|bluegrasssunday": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "BLUEGRASS SUNDAY",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-06-12|gusthebard": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Gus The Bard",
+  "genre": null
+ },
+ "merlins-rest|2027-06-20|bluegrasssunday": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "BLUEGRASS SUNDAY",
+  "genre": "Folk & Country"
+ },
+ "merlins-rest|2027-06-21|shantysing": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Shanty Sing",
+  "genre": null
+ },
+ "merlins-rest|2027-06-26|deanoandthedinosaurs": {
+  "added": "2026-12-28T20:15:19+00:00",
+  "apple": null,
+  "artist": "Deano and the Dinosaurs",
+  "genre": null
  },
  "metronome|2026-12-28|mondaysmetronomefreecommunityconcerts": {
   "added": "2026-12-28T18:57:04+00:00",
@@ -4817,6 +6755,162 @@
   "artist": "Magic Nights @ MetroNOME",
   "genre": null
  },
+ "metronome|2027-03-22|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-03-24|magicnightsmetronome": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Magic Nights @ MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-03-26|bencookfeltzamostlysoloretrospective": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/ben-cook-feltz/1051185103",
+  "artist": "Ben Cook-Feltz",
+  "genre": "Rock"
+ },
+ "metronome|2027-03-29|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-03-31|magicnightsmetronome": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Magic Nights @ MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-04-05|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-04-06|redplanet": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/red-planet/14332432",
+  "artist": "Red Planet",
+  "genre": "Rock"
+ },
+ "metronome|2027-04-07|magicnightsmetronome": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Magic Nights @ MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-04-12|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-04-14|magicnightsmetronome": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Magic Nights @ MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-04-19|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-04-21|magicnightsmetronome": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Magic Nights @ MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-04-26|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-05-03|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-05-04|redplanet": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/red-planet/14332432",
+  "artist": "Red Planet",
+  "genre": "Rock"
+ },
+ "metronome|2027-05-10|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-05-17|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-05-24|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-05-31|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-06-01|redplanet": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/red-planet/14332432",
+  "artist": "Red Planet",
+  "genre": "Rock"
+ },
+ "metronome|2027-06-07|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-06-14|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-06-21|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-06-28|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-07-05|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-07-06|redplanet": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/red-planet/14332432",
+  "artist": "Red Planet",
+  "genre": "Rock"
+ },
  "mn-music-cafe|2026-12-28|mondayjamholidayparty710": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -5051,6 +7145,66 @@
   "artist": "Semisonic",
   "genre": "Rock"
  },
+ "palace|2027-03-26|chvrches": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/chvrches/566867492",
+  "artist": "CHVRCHES",
+  "genre": "Indie & Alternative"
+ },
+ "palace|2027-03-27|chvrches": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/chvrches/566867492",
+  "artist": "CHVRCHES",
+  "genre": "Indie & Alternative"
+ },
+ "palace|2027-04-04|gettheledout": {
+  "added": "",
+  "apple": null,
+  "artist": "Get The Led Out",
+  "genre": null
+ },
+ "palace|2027-04-11|beirut": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/beirut/139266387",
+  "artist": "Beirut",
+  "genre": "Indie & Alternative"
+ },
+ "palace|2027-04-23|lolayoung": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/lola-young/452271760",
+  "artist": "Lola Young",
+  "genre": "Hip-Hop & R&B"
+ },
+ "palace|2027-04-30|tovelo": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/tove-lo/570136838",
+  "artist": "Tove Lo",
+  "genre": "Indie & Alternative"
+ },
+ "palace|2027-05-05|hermanosgutierrez": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/hermanos-guti%C3%A9rrez/1218012318",
+  "artist": "Hermanos Gutiérrez",
+  "genre": "World & Latin"
+ },
+ "palace|2027-05-09|twodoorcinemaclub": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/two-door-cinema-club/291005449",
+  "artist": "Two Door Cinema Club",
+  "genre": "Indie & Alternative"
+ },
+ "palace|2027-05-21|angusandjuliastone": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/angus-julia-stone/169843517",
+  "artist": "Angus & Julia Stone",
+  "genre": "Folk & Country"
+ },
+ "palace|2027-06-04|drdog": {
+  "added": "",
+  "apple": null,
+  "artist": "An Evening",
+  "genre": null
+ },
  "pantages|2027-02-13|pinkmartini": {
   "added": "2026-12-28T19:19:54+00:00",
   "apple": "https://music.apple.com/us/artist/pink-martini/57663283",
@@ -5068,6 +7222,18 @@
   "apple": null,
   "artist": "The East Pointers and Lúnasa",
   "genre": null
+ },
+ "pantages|2027-04-09|robertcrayband": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/the-robert-cray-band/129597",
+  "artist": "The Robert Cray Band",
+  "genre": "Jazz & Blues"
+ },
+ "pantages|2027-05-15|justinhaywardlovelytoseeyou": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/justin-hayward/7266889",
+  "artist": "Justin Hayward",
+  "genre": "Rock"
  },
  "pillar-forum|2026-12-28|physics": {
   "added": "",
@@ -5261,10 +7427,40 @@
   "artist": "Fiona Hayes",
   "genre": "Indie & Alternative"
  },
+ "pillar-forum|2027-03-30|socialcinema": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/social-cinema/1589151130",
+  "artist": "Social Cinema",
+  "genre": "Pop"
+ },
+ "pillar-forum|2027-04-23|runnerandbobby": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/runner-and-bobby/1472934528",
+  "artist": "Runner And Bobby",
+  "genre": "Indie & Alternative"
+ },
+ "pillar-forum|2027-04-24|trellis": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/trellis/1836939518",
+  "artist": "Trellis",
+  "genre": "Rock"
+ },
  "roy-wilkins|2027-02-20|letterkennylive": {
   "added": "",
   "apple": null,
   "artist": "LETTERKENNY LIVE",
+  "genre": null
+ },
+ "state-fair-grandstand|2027-08-31|baileyzimmerman": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/bailey-zimmerman/1551033783",
+  "artist": "Bailey Zimmerman",
+  "genre": "Folk & Country"
+ },
+ "state-fair-grandstand|2027-09-02|gabrielfluffyiglesiaslive": {
+  "added": "",
+  "apple": null,
+  "artist": "Gabriel \"Fluffy\" Iglesias Live",
   "genre": null
  },
  "target-center|2027-01-10|katseye": {
@@ -5284,6 +7480,18 @@
   "apple": "https://music.apple.com/us/artist/jhen%C3%A9-aiko/198431322",
   "artist": "Jhené Aiko",
   "genre": "Hip-Hop & R&B"
+ },
+ "target-center|2027-03-27|defleppardandgoogoodolls": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": null,
+  "artist": "Def Leppard and Goo Goo Dolls",
+  "genre": null
+ },
+ "target-center|2027-04-24|josiahqueen": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/josiah-queen/1498117530",
+  "artist": "Josiah Queen",
+  "genre": null
  },
  "turf-club|2026-12-30|alltomorrowspetty": {
   "added": "",
@@ -5561,6 +7769,126 @@
   "artist": "The Lemonheads",
   "genre": "Rock"
  },
+ "turf-club|2027-03-21|alexcameron": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/alex-cameron/305609747",
+  "artist": "Alex Cameron",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-03-27|magoo": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/magoo/1703500618",
+  "artist": "Magoo",
+  "genre": "Folk & Country"
+ },
+ "turf-club|2027-03-28|chapterhouse": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/chapterhouse/173417681",
+  "artist": "Chapterhouse",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-03-30|rickshawbilliesburgerpatrol": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/rickshaw-billies-burger-patrol/1220239925",
+  "artist": "Rickshaw Billie's Burger Patrol",
+  "genre": "Rock"
+ },
+ "turf-club|2027-04-04|thisisthekit": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/this-is-the-kit/163944323",
+  "artist": "This Is The Kit",
+  "genre": "Folk & Country"
+ },
+ "turf-club|2027-04-06|fennelily": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/fenne-lily/1104287476",
+  "artist": "Fenne Lily",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-04-07|rasputina": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/rasputina/506852",
+  "artist": "Rasputina",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-04-08|delivery": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/delivery/1554809108",
+  "artist": "Delivery",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-04-09|gweniferraymond": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/gwenifer-raymond/1286279249",
+  "artist": "Gwenifer Raymond",
+  "genre": "Folk & Country"
+ },
+ "turf-club|2027-04-10|augustana": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/augustana/62450480",
+  "artist": "Augustana",
+  "genre": "Rock"
+ },
+ "turf-club|2027-04-14|cursive": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/cursive/150633966",
+  "artist": "Cursive",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-04-22|bryanandrews": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/bryan-andrews/263806442",
+  "artist": "Bryan Andrews",
+  "genre": "Folk & Country"
+ },
+ "turf-club|2027-04-24|wethree": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/we-three/1445465818",
+  "artist": "We Three",
+  "genre": "Pop"
+ },
+ "turf-club|2027-05-01|eddieandthegetaway": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/eddie-and-the-getaway/1529710693",
+  "artist": "Eddie And The Getaway",
+  "genre": "Folk & Country"
+ },
+ "turf-club|2027-05-05|marcscibilia": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/marc-scibilia/260988047",
+  "artist": "Marc Scibilia",
+  "genre": "Folk & Country"
+ },
+ "turf-club|2027-05-06|temples": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/temples/906041141",
+  "artist": "Temples",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-05-07|clapyourhandssayyeah": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/clap-your-hands-say-yeah/81899300",
+  "artist": "Clap Your Hands Say Yeah",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-05-09|mikewatt": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/mike-watt/417202851",
+  "artist": "mike watt",
+  "genre": "Rock"
+ },
+ "turf-club|2027-05-12|hudsonfreeman": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/hudson-freeman/1067869141",
+  "artist": "Hudson Freeman",
+  "genre": "Indie & Alternative"
+ },
+ "turf-club|2027-05-13|zouz": {
+  "added": "",
+  "apple": "https://music.apple.com/us/artist/zouz/1447260841",
+  "artist": "zouz",
+  "genre": "Pop"
+ },
  "underground|2027-01-23|comehelpmaeminneapolis": {
   "added": "",
   "apple": null,
@@ -5572,6 +7900,30 @@
   "apple": null,
   "artist": "VICTORY REUNION SHOW",
   "genre": null
+ },
+ "underground|2027-07-16|rockyleeandgeekedgang": {
+  "added": "",
+  "apple": null,
+  "artist": "Rocky Lee & GeekedGanG",
+  "genre": null
+ },
+ "us-bank-stadium|2027-04-10|lukecombs": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/luke-combs/815635315",
+  "artist": "Luke Combs",
+  "genre": "Folk & Country"
+ },
+ "us-bank-stadium|2027-04-28|zachbryan": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/zach-bryan/1436413980",
+  "artist": "Zach Bryan",
+  "genre": "Folk & Country"
+ },
+ "us-bank-stadium|2027-05-22|kennychesney": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/kenny-chesney/205322",
+  "artist": "Kenny Chesney",
+  "genre": "Folk & Country"
  },
  "white-squirrel|2026-12-28|divisionofmasterswstarflowerandredteddy": {
   "added": "2026-12-28T18:57:04+00:00",
