@@ -12,9 +12,17 @@
    "apple": null,
    "genre": null
   },
+  "4lowpitches": {
+   "apple": null,
+   "genre": null
+  },
   "70smagicsunshineband": {
    "apple": null,
    "genre": null
+  },
+  "9": {
+   "apple": "https://music.apple.com/us/artist/9/1647194438",
+   "genre": "Hip-Hop & R&B"
   },
   "abstentions": {
    "apple": null,
@@ -43,6 +51,10 @@
   "adriennunez": {
    "apple": "https://music.apple.com/us/artist/adrien-nunez/1760749583",
    "genre": "Folk & Country"
+  },
+  "aemmywoodscuntryclubwmonica": {
+   "apple": null,
+   "genre": null
   },
   "ahollyjollyholiday": {
    "apple": null,
@@ -81,6 +93,10 @@
    "genre": "Pop"
   },
   "allsweetthings": {
+   "apple": null,
+   "genre": null
+  },
+  "alltheaboveweconomicheadwinds": {
    "apple": null,
    "genre": null
   },
@@ -220,6 +236,10 @@
    "apple": null,
    "genre": null
   },
+  "basementheros": {
+   "apple": null,
+   "genre": null
+  },
   "bayaan": {
    "apple": "https://music.apple.com/us/artist/bayaan/1450934782",
    "genre": "Pop"
@@ -227,6 +247,14 @@
   "beachbunny": {
    "apple": "https://music.apple.com/us/artist/beach-bunny/1147783278",
    "genre": "Indie & Alternative"
+  },
+  "beautifulbuffalodreamers": {
+   "apple": null,
+   "genre": null
+  },
+  "beckykapellandthefat6": {
+   "apple": null,
+   "genre": null
   },
   "beirut": {
    "apple": "https://music.apple.com/us/artist/beirut/139266387",
@@ -236,7 +264,15 @@
    "apple": "https://music.apple.com/us/artist/the-belfast-cowboys/301282172",
    "genre": "Rock"
   },
+  "bencookfeltz": {
+   "apple": "https://music.apple.com/us/artist/ben-cook-feltz/1051185103",
+   "genre": "Rock"
+  },
   "bennyeverettandthebestintentions": {
+   "apple": null,
+   "genre": null
+  },
+  "bennywedgargonzalez": {
    "apple": null,
    "genre": null
   },
@@ -260,11 +296,19 @@
    "apple": "https://music.apple.com/us/artist/bigxthaplug/1482508209",
    "genre": "Hip-Hop & R&B"
   },
+  "bite": {
+   "apple": "https://music.apple.com/us/artist/the-bite/64148528",
+   "genre": "Rock"
+  },
   "bizhiki": {
    "apple": "https://music.apple.com/us/artist/bizhiki/1740815856",
    "genre": "Indie & Alternative"
   },
   "bomjaversary": {
+   "apple": null,
+   "genre": null
+  },
+  "boomdaggerembahnsof": {
    "apple": null,
    "genre": null
   },
@@ -276,6 +320,10 @@
    "apple": null,
    "genre": null
   },
+  "bossopoetrycompany": {
+   "apple": null,
+   "genre": null
+  },
   "bostaloch": {
    "apple": "https://music.apple.com/us/artist/bo-staloch/1698048247",
    "genre": "Folk & Country"
@@ -283,6 +331,10 @@
   "boythrob": {
    "apple": "https://music.apple.com/us/artist/boy-throb/1858762551",
    "genre": "Pop"
+  },
+  "brassmessengers": {
+   "apple": null,
+   "genre": null
   },
   "braymores": {
    "apple": "https://music.apple.com/us/artist/the-braymores/1686649595",
@@ -331,6 +383,10 @@
   "callmefritz": {
    "apple": "https://music.apple.com/us/artist/call-me-fritz/1759290790",
    "genre": "Rock"
+  },
+  "camerashunnybearjoanofprofile": {
+   "apple": null,
+   "genre": null
   },
   "carolinerose": {
    "apple": "https://music.apple.com/us/artist/caroline-rose/436333749",
@@ -392,6 +448,10 @@
    "apple": null,
    "genre": null
   },
+  "chriss40th": {
+   "apple": null,
+   "genre": null
+  },
   "chrissipoland": {
    "apple": "https://music.apple.com/us/artist/chrissi-poland/211544848",
    "genre": "Pop"
@@ -403,6 +463,10 @@
   "chvrches": {
    "apple": "https://music.apple.com/us/artist/chvrches/566867492",
    "genre": "Indie & Alternative"
+  },
+  "circlecirclewarrowsatdawn": {
+   "apple": null,
+   "genre": null
   },
   "clapyourhandssayyeah": {
    "apple": "https://music.apple.com/us/artist/clap-your-hands-say-yeah/81899300",
@@ -428,6 +492,14 @@
    "apple": null,
    "genre": null
   },
+  "coldsweatandfriends": {
+   "apple": null,
+   "genre": null
+  },
+  "colediamondswhiskeywednesday": {
+   "apple": null,
+   "genre": null
+  },
   "comehelpmaeminneapolis": {
    "apple": null,
    "genre": null
@@ -444,13 +516,33 @@
    "apple": "https://music.apple.com/us/artist/cornelius/323179",
    "genre": "Indie & Alternative"
   },
+  "corpsereviver": {
+   "apple": "https://music.apple.com/us/artist/corpse-reviver/1084614528",
+   "genre": "Folk & Country"
+  },
   "corywong": {
    "apple": "https://music.apple.com/us/artist/cory-wong/1277188895",
    "genre": "Hip-Hop & R&B"
   },
+  "countryoke": {
+   "apple": null,
+   "genre": null
+  },
+  "courtneyyasmineh": {
+   "apple": "https://music.apple.com/us/artist/courtney-yasmineh/45268615",
+   "genre": "Indie & Alternative"
+  },
+  "crimsonboysjawkneeveelazyscorsese": {
+   "apple": null,
+   "genre": null
+  },
   "critterthing": {
    "apple": "https://music.apple.com/us/artist/critterthing/1658916436",
    "genre": "Rock"
+  },
+  "crosspollinationknifeemoj": {
+   "apple": null,
+   "genre": null
   },
   "croweboysandgareth": {
    "apple": null,
@@ -463,6 +555,18 @@
   "cursive": {
    "apple": "https://music.apple.com/us/artist/cursive/150633966",
    "genre": "Indie & Alternative"
+  },
+  "curtissa": {
+   "apple": "https://music.apple.com/us/artist/curtiss-a/275911293",
+   "genre": "Rock"
+  },
+  "customers": {
+   "apple": "https://music.apple.com/us/artist/the-customers/1721186566",
+   "genre": "Rock"
+  },
+  "dailynorm": {
+   "apple": "https://music.apple.com/us/artist/the-daily-norm/1777619506",
+   "genre": "Folk & Country"
   },
   "dakotaandersensingsjohnnyhartman": {
    "apple": null,
@@ -508,9 +612,21 @@
    "apple": null,
    "genre": null
   },
+  "decemberconspiracyseries": {
+   "apple": null,
+   "genre": null
+  },
+  "deepdarklake": {
+   "apple": "https://music.apple.com/us/artist/deep-dark-lake/1508759674",
+   "genre": "Rock"
+  },
   "delivery": {
    "apple": "https://music.apple.com/us/artist/delivery/1554809108",
    "genre": "Indie & Alternative"
+  },
+  "delvilesrobynjamnergillweather": {
+   "apple": null,
+   "genre": null
   },
   "demitrirallisband": {
    "apple": null,
@@ -520,6 +636,10 @@
    "apple": "https://music.apple.com/us/artist/destroy-boys/1202438410",
    "genre": "Rock"
   },
+  "devildodger": {
+   "apple": "https://music.apple.com/us/artist/devil-dodger/1309694524",
+   "genre": "Folk & Country"
+  },
   "dinosaurjr": {
    "apple": "https://music.apple.com/us/artist/dinosaur-jr/509577",
    "genre": "Indie & Alternative"
@@ -528,12 +648,28 @@
    "apple": "https://music.apple.com/us/artist/dirty-projectors/42056970",
    "genre": "Indie & Alternative"
   },
+  "ditchpigeon": {
+   "apple": null,
+   "genre": null
+  },
+  "divebarorchestrawaurorabaer": {
+   "apple": null,
+   "genre": null
+  },
+  "divisionofmasterswstarflowerandredteddy": {
+   "apple": null,
+   "genre": null
+  },
   "divka": {
    "apple": "https://music.apple.com/us/artist/divka/1632908275",
    "genre": "Electronic"
   },
   "djangomeetswes": {
    "apple": null,
+   "genre": null
+  },
+  "dl4": {
+   "apple": "https://music.apple.com/us/artist/dl4/6801096098",
    "genre": null
   },
   "docmeetsworld": {
@@ -552,6 +688,10 @@
    "apple": "https://music.apple.com/us/artist/doom-gong/1640546596",
    "genre": "Rock"
   },
+  "drinkinspellingbee": {
+   "apple": null,
+   "genre": null
+  },
   "drmamboscombo": {
    "apple": null,
    "genre": null
@@ -559,6 +699,14 @@
   "dronenotdrones": {
    "apple": null,
    "genre": null
+  },
+  "drsketchysantiartschool": {
+   "apple": null,
+   "genre": null
+  },
+  "dsantos": {
+   "apple": "https://music.apple.com/us/artist/d-santos/323869232",
+   "genre": "Folk & Country"
   },
   "dug": {
    "apple": "https://music.apple.com/us/artist/dug/1571650756",
@@ -588,6 +736,10 @@
    "apple": "https://music.apple.com/us/artist/earth-to-eve/1485905098",
    "genre": "Pop"
   },
+  "echosignal": {
+   "apple": "https://music.apple.com/us/artist/echo-signal/1470833330",
+   "genre": "Rock"
+  },
   "eddieandthegetaway": {
    "apple": "https://music.apple.com/us/artist/eddie-and-the-getaway/1529710693",
    "genre": "Folk & Country"
@@ -603,6 +755,10 @@
   "eleganza": {
    "apple": "https://music.apple.com/us/artist/eleganza/1525401062",
    "genre": "Rock"
+  },
+  "elevendegenerates": {
+   "apple": null,
+   "genre": null
   },
   "elijah": {
    "apple": "https://music.apple.com/us/artist/elijah/1625153459",
@@ -624,11 +780,23 @@
    "apple": "https://music.apple.com/us/artist/emma-smith/1094994137",
    "genre": "Jazz & Blues"
   },
+  "emmywoodsandfriends": {
+   "apple": null,
+   "genre": null
+  },
   "ericjohanson": {
    "apple": "https://music.apple.com/us/artist/eric-johanson/1292082026",
    "genre": "Jazz & Blues"
   },
+  "erikbrandtandthefolksingers": {
+   "apple": null,
+   "genre": null
+  },
   "erinlivingstonanddalealexander": {
+   "apple": null,
+   "genre": null
+  },
+  "errlwwitchtree": {
    "apple": null,
    "genre": null
   },
@@ -644,9 +812,25 @@
    "apple": "https://music.apple.com/us/artist/fake-names/1502542794",
    "genre": "Indie & Alternative"
   },
+  "falderalswmotherbanjo": {
+   "apple": null,
+   "genre": null
+  },
+  "familydinnerwdougandsarah": {
+   "apple": null,
+   "genre": null
+  },
   "fatedefiant": {
    "apple": "https://music.apple.com/us/artist/fatedefiant/1836446188",
    "genre": "Metal"
+  },
+  "februaryconspiracyseries": {
+   "apple": null,
+   "genre": null
+  },
+  "februarypsychuaryshowcase": {
+   "apple": null,
+   "genre": null
   },
   "felicebrothers": {
    "apple": "https://music.apple.com/us/artist/the-felice-brothers/208118879",
@@ -654,6 +838,10 @@
   },
   "fennelily": {
    "apple": "https://music.apple.com/us/artist/fenne-lily/1104287476",
+   "genre": "Indie & Alternative"
+  },
+  "feverpitch": {
+   "apple": "https://music.apple.com/us/artist/fever-pitch/1612853080",
    "genre": "Indie & Alternative"
   },
   "finick": {
@@ -668,9 +856,21 @@
    "apple": null,
    "genre": null
   },
+  "fistfulofdatas": {
+   "apple": null,
+   "genre": null
+  },
   "flaminohs": {
    "apple": "https://music.apple.com/us/artist/flamin-ohs/127834742",
    "genre": "Rock"
+  },
+  "flyingt": {
+   "apple": "https://music.apple.com/us/artist/the-flying-t/1705984917",
+   "genre": "Rock"
+  },
+  "flyingtswlochtune": {
+   "apple": null,
+   "genre": null
   },
   "forager": {
    "apple": "https://music.apple.com/us/artist/forager/1586687484",
@@ -688,6 +888,10 @@
    "apple": "https://music.apple.com/us/artist/franck-vigroux/139489784",
    "genre": "Electronic"
   },
+  "frankrandall": {
+   "apple": "https://books.apple.com/us/artist/frank-randall/145230120",
+   "genre": null
+  },
   "frankssandboxpremiere": {
    "apple": null,
    "genre": null
@@ -695,6 +899,10 @@
   "freelabel": {
    "apple": "https://music.apple.com/us/artist/the-free-label/1406225618",
    "genre": "Pop"
+  },
+  "fuzzymath": {
+   "apple": "https://music.apple.com/us/artist/fuzzy-math/956627067",
+   "genre": "Rock"
   },
   "gabrielfluffyiglesiaslive": {
    "apple": null,
@@ -744,6 +952,10 @@
    "apple": null,
    "genre": null
   },
+  "getupmondays": {
+   "apple": "https://music.apple.com/us/artist/the-get-up-mondays/6846429794",
+   "genre": null
+  },
   "ghosted": {
    "apple": "https://music.apple.com/us/artist/ghosted/1368215469",
    "genre": "Electronic"
@@ -776,6 +988,10 @@
    "apple": null,
    "genre": null
   },
+  "goodthebadthefunky811": {
+   "apple": null,
+   "genre": null
+  },
   "goyourownwayafleetwoodmacsingalong": {
    "apple": null,
    "genre": null
@@ -795,6 +1011,14 @@
   "greenskybluegrass": {
    "apple": "https://music.apple.com/us/artist/greensky-bluegrass/187258500",
    "genre": "Rock"
+  },
+  "greentopwakinghours": {
+   "apple": null,
+   "genre": null
+  },
+  "greenvalemanitouwloopth3ory": {
+   "apple": null,
+   "genre": null
   },
   "gregvolkeralbumrelease": {
    "apple": null,
@@ -825,6 +1049,10 @@
    "genre": "Pop"
   },
   "hamiltondeholandatrioplaysjobim": {
+   "apple": null,
+   "genre": null
+  },
+  "hannahhendrickson": {
    "apple": null,
    "genre": null
   },
@@ -876,6 +1104,10 @@
    "apple": null,
    "genre": null
   },
+  "hobbled": {
+   "apple": null,
+   "genre": null
+  },
   "holidayatthedunsmorelodge": {
    "apple": null,
    "genre": null
@@ -884,6 +1116,10 @@
    "apple": "https://music.apple.com/us/artist/holly-near/2762958",
    "genre": "Folk & Country"
   },
+  "honkytonkranch": {
+   "apple": null,
+   "genre": null
+  },
   "horseshoesandhandgrenades": {
    "apple": "https://music.apple.com/us/artist/horseshoes-hand-grenades/540006135",
    "genre": "Folk & Country"
@@ -891,6 +1127,10 @@
   "hotfreaks": {
    "apple": "https://music.apple.com/us/artist/hot-freaks/475970550",
    "genre": "Pop"
+  },
+  "hotgaragestringband": {
+   "apple": null,
+   "genre": null
   },
   "houseofheavy": {
    "apple": "https://music.apple.com/us/artist/house-of-heavy/299471461",
@@ -952,7 +1192,15 @@
    "apple": "https://music.apple.com/us/artist/james-marriott/458203329",
    "genre": "Indie & Alternative"
   },
+  "januaryconspiracyseries": {
+   "apple": null,
+   "genre": null
+  },
   "januaryheatwave": {
+   "apple": null,
+   "genre": null
+  },
+  "jaredmccloudwtaylorray": {
    "apple": null,
    "genre": null
   },
@@ -960,7 +1208,19 @@
    "apple": null,
    "genre": null
   },
+  "jaybeeandtheroutine912": {
+   "apple": null,
+   "genre": null
+  },
   "jeffparkerandthenewbreed": {
+   "apple": null,
+   "genre": null
+  },
+  "jesseedwardandthedrowners": {
+   "apple": null,
+   "genre": null
+  },
+  "jesseirwinwthehipshakers": {
    "apple": null,
    "genre": null
   },
@@ -976,6 +1236,10 @@
    "apple": "https://music.apple.com/us/artist/joe-pug/268675760",
    "genre": "Rock"
   },
+  "joeweckwerthwdeadnorth": {
+   "apple": null,
+   "genre": null
+  },
   "johnmichaelhowell": {
    "apple": "https://music.apple.com/us/artist/john-michael-howell/1603499505",
    "genre": "Pop"
@@ -987,6 +1251,10 @@
   "johnsplithoff": {
    "apple": "https://music.apple.com/us/artist/john-splithoff/715959373",
    "genre": "Pop"
+  },
+  "jonbuskerwskiclub": {
+   "apple": null,
+   "genre": null
   },
   "jonspencer": {
    "apple": "https://music.apple.com/us/artist/jon-spencer/4306692",
@@ -1007,6 +1275,10 @@
   "kamikehoe": {
    "apple": "https://music.apple.com/us/artist/kami-kehoe/1448056597",
    "genre": "Pop"
+  },
+  "karoakeblast": {
+   "apple": null,
+   "genre": null
   },
   "kars4skids": {
    "apple": null,
@@ -1072,6 +1344,10 @@
    "apple": "https://music.apple.com/us/artist/the-lavender-project/1832627270",
    "genre": "Rock"
   },
+  "legendaryfreeandeasyband811": {
+   "apple": null,
+   "genre": null
+  },
   "lemonheads": {
    "apple": "https://music.apple.com/us/artist/the-lemonheads/312507",
    "genre": "Rock"
@@ -1079,6 +1355,10 @@
   "lennonstella": {
    "apple": "https://music.apple.com/us/artist/lennon-stella/360635055",
    "genre": "Pop"
+  },
+  "lenzandfrenz": {
+   "apple": null,
+   "genre": null
   },
   "lesliejones": {
    "apple": "https://music.apple.com/us/artist/leslie-jones/6772459264",
@@ -1089,6 +1369,14 @@
    "genre": null
   },
   "letterkennylive": {
+   "apple": null,
+   "genre": null
+  },
+  "letttersdeletistthemizar5": {
+   "apple": null,
+   "genre": null
+  },
+  "lilacfortresswglurge": {
    "apple": null,
    "genre": null
   },
@@ -1108,6 +1396,10 @@
    "apple": "https://music.apple.com/us/artist/lola-young/452271760",
    "genre": "Hip-Hop & R&B"
   },
+  "lordjeremywboudinblanc": {
+   "apple": null,
+   "genre": null
+  },
   "loslobos": {
    "apple": "https://music.apple.com/us/artist/los-lobos/147173",
    "genre": "Rock"
@@ -1115,6 +1407,10 @@
   "lostevidence": {
    "apple": "https://music.apple.com/us/artist/lost-evidence/1565740756",
    "genre": "Rock"
+  },
+  "lostgoldentoads": {
+   "apple": null,
+   "genre": null
   },
   "love": {
    "apple": "https://music.apple.com/us/artist/love/432307585",
@@ -1127,6 +1423,10 @@
   "lucianewellscdrelease": {
    "apple": null,
    "genre": null
+  },
+  "lukecallen": {
+   "apple": "https://music.apple.com/us/artist/luke-callen/1301869048",
+   "genre": "Folk & Country"
   },
   "lylestree": {
    "apple": "https://music.apple.com/us/artist/lyles-tree/1616718483",
@@ -1141,6 +1441,10 @@
    "genre": "Rock"
   },
   "maggiesmashups": {
+   "apple": null,
+   "genre": null
+  },
+  "magicnightsmetronome": {
    "apple": null,
    "genre": null
   },
@@ -1161,6 +1465,10 @@
    "genre": "Folk & Country"
   },
   "manudelagoandmaxzt": {
+   "apple": null,
+   "genre": null
+  },
+  "marchconspiracyseries": {
    "apple": null,
    "genre": null
   },
@@ -1196,6 +1504,14 @@
    "apple": "https://music.apple.com/us/artist/martin-zellar/11562766",
    "genre": "Rock"
   },
+  "marycutrufello": {
+   "apple": "https://music.apple.com/us/artist/mary-cutrufello/6975946",
+   "genre": "Folk & Country"
+  },
+  "marycutrufelloband": {
+   "apple": null,
+   "genre": null
+  },
   "maryjam": {
    "apple": "https://music.apple.com/us/artist/mary-jam/1612864459",
    "genre": "Punk"
@@ -1212,6 +1528,18 @@
    "apple": "https://music.apple.com/us/artist/mason-jennings/7376123",
    "genre": "Indie & Alternative"
   },
+  "mattarthurcontraption": {
+   "apple": null,
+   "genre": null
+  },
+  "matthewthomasandwoundedwing": {
+   "apple": "https://music.apple.com/us/artist/matthew-thomas-wounded-wing/1772030320",
+   "genre": "Folk & Country"
+  },
+  "matthewthomasandwoundedwingwqueenjeanne": {
+   "apple": null,
+   "genre": null
+  },
   "mattmcintyretrio": {
    "apple": null,
    "genre": null
@@ -1224,6 +1552,10 @@
    "apple": "https://music.apple.com/us/artist/mc4d/1278959109",
    "genre": "Electronic"
   },
+  "mccawley": {
+   "apple": null,
+   "genre": null
+  },
   "mcpiratepants": {
    "apple": null,
    "genre": null
@@ -1232,6 +1564,10 @@
    "apple": "https://music.apple.com/us/artist/the-menagerie/336301864",
    "genre": "Folk & Country"
   },
+  "metalmonday": {
+   "apple": null,
+   "genre": null
+  },
   "miadorr": {
    "apple": "https://music.apple.com/us/artist/mia-dorr/1499182302",
    "genre": "Jazz & Blues"
@@ -1239,6 +1575,10 @@
   "mickydolenz": {
    "apple": "https://music.apple.com/us/artist/micky-dolenz/23423986",
    "genre": "Pop"
+  },
+  "midnightmovers": {
+   "apple": "https://music.apple.com/us/artist/midnight-movers/206542077",
+   "genre": "Rock"
   },
   "midrift": {
    "apple": "https://music.apple.com/us/artist/midrift/1658454602",
@@ -1252,9 +1592,17 @@
    "apple": "https://music.apple.com/us/artist/mikel-wright-the-wrongs/814702913",
    "genre": "Rock"
   },
+  "mikepootbandwbellapootband": {
+   "apple": null,
+   "genre": null
+  },
   "mikewatt": {
    "apple": "https://music.apple.com/us/artist/mike-watt/417202851",
    "genre": "Rock"
+  },
+  "minersandgardenerswsamryden": {
+   "apple": null,
+   "genre": null
   },
   "missio": {
    "apple": "https://music.apple.com/us/artist/missio/1228281701",
@@ -1268,7 +1616,23 @@
    "apple": "https://music.apple.com/us/artist/mmyykk/1138428761",
    "genre": "Hip-Hop & R&B"
   },
+  "mnguitarsocietymonthlyfreeconcert": {
+   "apple": null,
+   "genre": null
+  },
   "modernchanteuse": {
+   "apple": null,
+   "genre": null
+  },
+  "mollymaher": {
+   "apple": "https://music.apple.com/us/artist/molly-maher/41727849",
+   "genre": "Folk & Country"
+  },
+  "mondayjamrocksthehouse710": {
+   "apple": null,
+   "genre": null
+  },
+  "mondaysmetronome": {
    "apple": null,
    "genre": null
   },
@@ -1279,6 +1643,10 @@
   "mrbrockofmodestmouse": {
    "apple": null,
    "genre": null
+  },
+  "mumblindrewsoldfangledorchestrators": {
+   "apple": "https://music.apple.com/us/artist/mumblin-drews-oldfangled-orchestrators/1563222314",
+   "genre": "Folk & Country"
   },
   "music4martin": {
    "apple": null,
@@ -1304,11 +1672,19 @@
    "apple": "https://music.apple.com/us/artist/nat-alex-wolff/470903139",
    "genre": "Indie & Alternative"
   },
+  "nathanwalkerqueenjeanne": {
+   "apple": null,
+   "genre": null
+  },
   "neighbourandy": {
    "apple": "https://music.apple.com/us/artist/neighbour-andy/1637784775",
    "genre": "Indie & Alternative"
   },
   "newfashionedhonkytonk": {
+   "apple": null,
+   "genre": null
+  },
+  "newhavolinesupremes": {
    "apple": null,
    "genre": null
   },
@@ -1336,6 +1712,18 @@
    "apple": "https://music.apple.com/us/artist/noah-rinker/1629238644",
    "genre": "Folk & Country"
   },
+  "nolanmanclsaxonquintetwany": {
+   "apple": null,
+   "genre": null
+  },
+  "northeastinvitational": {
+   "apple": null,
+   "genre": null
+  },
+  "novajazzorchestra79": {
+   "apple": null,
+   "genre": null
+  },
   "nurd": {
    "apple": "https://music.apple.com/us/artist/nur-d/1401345021",
    "genre": "Hip-Hop & R&B"
@@ -1351,6 +1739,10 @@
   "oneworld": {
    "apple": "https://music.apple.com/us/artist/one-world/481543672",
    "genre": "Electronic"
+  },
+  "openjam": {
+   "apple": null,
+   "genre": null
   },
   "ourhouse": {
    "apple": null,
@@ -1368,12 +1760,20 @@
    "apple": "https://music.apple.com/us/artist/peel-dream-magazine/1412170457",
    "genre": "Indie & Alternative"
   },
+  "pelicantwthebalcony": {
+   "apple": null,
+   "genre": null
+  },
   "peneloperoad": {
    "apple": "https://music.apple.com/us/artist/penelope-road/1742324131",
    "genre": "Indie & Alternative"
   },
   "peterasherandjeremyclyde": {
    "apple": null,
+   "genre": null
+  },
+  "petermeyer": {
+   "apple": "https://music.apple.com/us/artist/peter-meyer/19070238",
    "genre": null
   },
   "peteyornsoloacoustic": {
@@ -1392,6 +1792,10 @@
    "apple": "https://music.apple.com/us/artist/the-pharcyde/2736420",
    "genre": "Hip-Hop & R&B"
   },
+  "philheywood": {
+   "apple": "https://music.apple.com/us/artist/phil-heywood/949479934",
+   "genre": "Folk & Country"
+  },
   "phishininthedeadofwinter": {
    "apple": null,
    "genre": null
@@ -1399,6 +1803,10 @@
   "physics": {
    "apple": "https://music.apple.com/us/artist/physics/13550225",
    "genre": "Electronic"
+  },
+  "piss": {
+   "apple": "https://music.apple.com/us/artist/piss/6796357519",
+   "genre": "Punk"
   },
   "pivotgang": {
    "apple": "https://music.apple.com/us/artist/pivot-gang/977483086",
@@ -1420,6 +1828,10 @@
    "apple": "https://music.apple.com/us/artist/protect/1784582565",
    "genre": "Hip-Hop & R&B"
   },
+  "pyrmafrost": {
+   "apple": "https://music.apple.com/us/artist/pyrmafrost/6817156532",
+   "genre": null
+  },
   "quailp": {
    "apple": "https://music.apple.com/us/artist/quail-p/1447409001",
    "genre": "Hip-Hop & R&B"
@@ -1436,6 +1848,10 @@
    "apple": null,
    "genre": null
   },
+  "railroadisland": {
+   "apple": null,
+   "genre": null
+  },
   "rareamericans": {
    "apple": "https://music.apple.com/us/artist/rare-americans/1401691888",
    "genre": "Indie & Alternative"
@@ -1444,9 +1860,17 @@
    "apple": "https://music.apple.com/us/artist/rasputina/506852",
    "genre": "Indie & Alternative"
   },
+  "rawflowcollectivewtempls": {
+   "apple": null,
+   "genre": null
+  },
   "raylandbaxter": {
    "apple": "https://music.apple.com/us/artist/rayland-baxter/430112023",
    "genre": "Indie & Alternative"
+  },
+  "realchucknorad": {
+   "apple": "https://music.apple.com/us/artist/the-real-chuck-norad/1764109415",
+   "genre": "Rock"
   },
   "realitygays": {
    "apple": null,
@@ -1468,6 +1892,10 @@
    "apple": null,
    "genre": null
   },
+  "redplanet": {
+   "apple": "https://music.apple.com/us/artist/red-planet/14332432",
+   "genre": "Rock"
+  },
   "reeseglover": {
    "apple": "https://music.apple.com/us/artist/reese-glover/1814471559",
    "genre": "Folk & Country"
@@ -1486,6 +1914,10 @@
   },
   "rfactor": {
    "apple": "https://music.apple.com/us/artist/r-factor/1690727306",
+   "genre": null
+  },
+  "rfactorband811": {
+   "apple": null,
    "genre": null
   },
   "richardthompsonandband": {
@@ -1520,6 +1952,14 @@
    "apple": "https://music.apple.com/us/artist/river/1432931497",
    "genre": "Hip-Hop & R&B"
   },
+  "rivercityjazzorchestra79": {
+   "apple": null,
+   "genre": null
+  },
+  "robertwilkinson": {
+   "apple": "https://books.apple.com/us/author/robert-wilkinson/id14492101",
+   "genre": null
+  },
   "rockolive": {
    "apple": null,
    "genre": null
@@ -1528,9 +1968,21 @@
    "apple": null,
    "genre": null
   },
+  "roefamilysingers": {
+   "apple": "https://music.apple.com/us/artist/the-roe-family-singers/304384896",
+   "genre": "Folk & Country"
+  },
   "rollingstoners": {
    "apple": "https://music.apple.com/us/artist/the-rolling-stoners/1460764795",
    "genre": "Hip-Hop & R&B"
+  },
+  "roomsonfire710": {
+   "apple": null,
+   "genre": null
+  },
+  "roxxyhallband710": {
+   "apple": null,
+   "genre": null
   },
   "royalblood": {
    "apple": "https://music.apple.com/us/artist/royal-blood/809772445",
@@ -1560,6 +2012,14 @@
    "apple": "https://music.apple.com/us/artist/sallyforth/1851303844",
    "genre": "Indie & Alternative"
   },
+  "sammiejeancohenwcatfishtroy": {
+   "apple": null,
+   "genre": null
+  },
+  "sandcity": {
+   "apple": "https://music.apple.com/us/artist/sand-city/6817591283",
+   "genre": null
+  },
   "sarahjulia": {
    "apple": "https://music.apple.com/us/artist/sarah-julia/1720969719",
    "genre": "Indie & Alternative"
@@ -1571,6 +2031,14 @@
   "scarletdemore": {
    "apple": "https://music.apple.com/us/artist/scarlet-demore/1476938393",
    "genre": "Rock"
+  },
+  "secondstringerswspecialguests": {
+   "apple": null,
+   "genre": null
+  },
+  "selarunnwnickhensleyandshaneakers": {
+   "apple": null,
+   "genre": null
   },
   "semisonic": {
    "apple": "https://music.apple.com/us/artist/semisonic/61855",
@@ -1591,6 +2059,10 @@
   "sheepdogs": {
    "apple": "https://music.apple.com/us/artist/the-sheepdogs/452501576",
    "genre": "Rock"
+  },
+  "shitdumpster": {
+   "apple": "https://music.apple.com/us/artist/shit-dumpster/1885405951",
+   "genre": null
   },
   "shrimpolympics": {
    "apple": "https://music.apple.com/us/artist/shrimp-olympics/1364249991",
@@ -1636,6 +2108,14 @@
    "apple": "https://music.apple.com/us/artist/slow-crush/1235181300",
    "genre": "Indie & Alternative"
   },
+  "smallcities": {
+   "apple": "https://music.apple.com/us/artist/the-small-cities/278496118",
+   "genre": "Indie & Alternative"
+  },
+  "smilingcowboysshowcase69": {
+   "apple": null,
+   "genre": null
+  },
   "sml": {
    "apple": "https://music.apple.com/us/artist/sml/1746439635",
    "genre": "Jazz & Blues"
@@ -1660,6 +2140,10 @@
    "apple": null,
    "genre": null
   },
+  "soultrouvere": {
+   "apple": null,
+   "genre": null
+  },
   "southall": {
    "apple": "https://music.apple.com/us/artist/southall/1137638249",
    "genre": "Folk & Country"
@@ -1676,8 +2160,16 @@
    "apple": "https://music.apple.com/us/artist/spencer-sutherland/769508624",
    "genre": "Pop"
   },
+  "squirezwbenvogelandthemigration": {
+   "apple": null,
+   "genre": null
+  },
   "starbenders": {
    "apple": "https://music.apple.com/us/artist/starbenders/927466071",
+   "genre": "Rock"
+  },
+  "steadyrange": {
+   "apple": "https://music.apple.com/us/artist/steady-range/1749576004",
    "genre": "Rock"
   },
   "steelpulse": {
@@ -1712,7 +2204,23 @@
    "apple": "https://music.apple.com/us/artist/stomach-book/1551276096",
    "genre": "Indie & Alternative"
   },
+  "stormcoffeewyuyamix": {
+   "apple": null,
+   "genre": null
+  },
+  "stpaulmudsteppers": {
+   "apple": null,
+   "genre": null
+  },
   "stpaulpetersonandthemplsfunkallstars": {
+   "apple": null,
+   "genre": null
+  },
+  "strangerfontana": {
+   "apple": null,
+   "genre": null
+  },
+  "strangerswthedonelanboys": {
    "apple": null,
    "genre": null
   },
@@ -1756,6 +2264,14 @@
    "apple": "https://music.apple.com/us/artist/swirlies/205714775",
    "genre": "Indie & Alternative"
   },
+  "switchyard": {
+   "apple": "https://music.apple.com/us/artist/switchyard/118306088",
+   "genre": "Indie & Alternative"
+  },
+  "tailspinwsimplemotions": {
+   "apple": null,
+   "genre": null
+  },
   "taraclerkintrio": {
    "apple": "https://music.apple.com/us/artist/tara-clerkin-trio/1496979363",
    "genre": "Indie & Alternative"
@@ -1767,6 +2283,10 @@
   "tatebutts": {
    "apple": "https://music.apple.com/us/artist/tate-butts/1846759337",
    "genre": "Pop"
+  },
+  "tba": {
+   "apple": "https://music.apple.com/us/artist/tba/1589246714",
+   "genre": "Electronic"
   },
   "teamdresch": {
    "apple": "https://music.apple.com/us/artist/team-dresch/2818938",
@@ -1784,11 +2304,19 @@
    "apple": "https://music.apple.com/us/artist/temples/906041141",
    "genre": "Indie & Alternative"
   },
+  "tenfold": {
+   "apple": "https://music.apple.com/us/artist/tenfold/6809261581",
+   "genre": null
+  },
   "terrapinflyer": {
    "apple": null,
    "genre": null
   },
   "terrapinstallion": {
+   "apple": null,
+   "genre": null
+  },
+  "tha": {
    "apple": null,
    "genre": null
   },
@@ -1801,6 +2329,10 @@
    "genre": "Indie & Alternative"
   },
   "thegamertour": {
+   "apple": null,
+   "genre": null
+  },
+  "thehighandmightyband811": {
    "apple": null,
    "genre": null
   },
@@ -1820,6 +2352,10 @@
    "apple": "https://music.apple.com/us/artist/this-is-the-kit/163944323",
    "genre": "Folk & Country"
   },
+  "thomassticha": {
+   "apple": "https://music.apple.com/us/artist/thomas-sticha/1724228680",
+   "genre": "Folk & Country"
+  },
   "thosemedleykidsperformfragile": {
    "apple": null,
    "genre": null
@@ -1827,6 +2363,14 @@
   "tiffanyday": {
    "apple": "https://music.apple.com/us/artist/tiffany-day/1125468067",
    "genre": "Pop"
+  },
+  "tigerblue": {
+   "apple": "https://music.apple.com/us/artist/tiger-blue/1262220271",
+   "genre": "Rock"
+  },
+  "tincantelephone": {
+   "apple": "https://music.apple.com/us/artist/tin-can-telephone/1676094161",
+   "genre": "Rock"
   },
   "tipculture": {
    "apple": null,
@@ -1844,6 +2388,10 @@
    "apple": "https://music.apple.com/us/artist/tommy-lefroy/1552366962",
    "genre": "Indie & Alternative"
   },
+  "topiaryblush": {
+   "apple": "https://music.apple.com/us/artist/topiary-blush/1757371340",
+   "genre": "Jazz & Blues"
+  },
   "torikelly": {
    "apple": "https://music.apple.com/us/artist/tori-kelly/437581991",
    "genre": "Pop"
@@ -1856,6 +2404,10 @@
    "apple": "https://music.apple.com/us/artist/tove-lo/570136838",
    "genre": "Indie & Alternative"
   },
+  "trebello": {
+   "apple": "https://music.apple.com/us/artist/trebello/1894525256",
+   "genre": null
+  },
   "treeandcossinglereleaseshow": {
    "apple": null,
    "genre": null
@@ -1863,6 +2415,10 @@
   "trellis": {
    "apple": "https://music.apple.com/us/artist/trellis/1836939518",
    "genre": "Rock"
+  },
+  "trelliswsearchlights": {
+   "apple": null,
+   "genre": null
   },
   "trevermkeithandlillyhiatt": {
    "apple": null,
@@ -1881,6 +2437,10 @@
    "genre": "World & Latin"
   },
   "trubadour": {
+   "apple": null,
+   "genre": null
+  },
+  "tumblingdaisieswjeffreyrobertlarsonduo": {
    "apple": null,
    "genre": null
   },
@@ -1924,6 +2484,14 @@
    "apple": "https://music.apple.com/us/artist/unsouling/1735179305",
    "genre": "Metal"
   },
+  "ursaminor": {
+   "apple": "https://music.apple.com/us/artist/ursa-minor/48615280",
+   "genre": "Indie & Alternative"
+  },
+  "uspop": {
+   "apple": null,
+   "genre": null
+  },
   "vacations": {
    "apple": "https://music.apple.com/us/artist/vacations/350230773",
    "genre": "Indie & Alternative"
@@ -1943,6 +2511,10 @@
   "vansire": {
    "apple": "https://music.apple.com/us/artist/vansire/1039595626",
    "genre": "Indie & Alternative"
+  },
+  "venusyevuwmerrickhenry": {
+   "apple": null,
+   "genre": null
   },
   "verybestofeltonjohnandbillyjoel": {
    "apple": null,
@@ -2004,6 +2576,10 @@
    "apple": "https://music.apple.com/us/artist/wild-pink/999873480",
    "genre": "Indie & Alternative"
   },
+  "willaldrichquartet": {
+   "apple": null,
+   "genre": null
+  },
   "willienelsonsredheadedstranger": {
    "apple": null,
    "genre": null
@@ -2024,11 +2600,51 @@
    "apple": "https://music.apple.com/us/artist/the-wombats/162731772",
    "genre": "Indie & Alternative"
   },
+  "womenfolkpresents": {
+   "apple": null,
+   "genre": null
+  },
+  "womenfolkpresentsandrealynn": {
+   "apple": null,
+   "genre": null
+  },
+  "womenfolkpresentsanniefitzgerald": {
+   "apple": null,
+   "genre": null
+  },
   "womenonthemoon": {
    "apple": null,
    "genre": null
   },
+  "workersplaytimeadamkiesling": {
+   "apple": null,
+   "genre": null
+  },
+  "workersplaytimejeffray": {
+   "apple": null,
+   "genre": null
+  },
+  "workersplaytimemikkelsbirthdayshow": {
+   "apple": null,
+   "genre": null
+  },
+  "workersplaytimestevebrantseg": {
+   "apple": null,
+   "genre": null
+  },
+  "workersplaytimetba": {
+   "apple": null,
+   "genre": null
+  },
+  "workersplaytimetbs": {
+   "apple": null,
+   "genre": null
+  },
   "wremix": {
+   "apple": null,
+   "genre": null
+  },
+  "wvlveswastronomytownandshadowhex": {
    "apple": null,
    "genre": null
   },
@@ -2063,6 +2679,169 @@
  },
  "pages": {},
  "seen": {
+  "331-club|2026-12-28|honkytonkranch": "2026-12-28T18:57:04+00:00",
+  "331-club|2026-12-28|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2026-12-29|decemberconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2026-12-29|workersplaytimeadamkiesling": "2026-12-28T18:57:04+00:00",
+  "331-club|2026-12-30|haroldshousepartyonkfaimumblindrewsoldfangledorchestrators": "2026-12-28T18:57:04+00:00",
+  "331-club|2026-12-30|lenzandfrenz": "2026-12-28T18:57:04+00:00",
+  "331-club|2026-12-31|crimsonboysjawkneeveelazyscorsese": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-01|piss": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-02|chongomurdertroutryantrasterdannymorrison": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-02|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-03|brassmessengers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-03|corpsereviver": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-04|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-04|soultrouvere": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-05|januaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-05|workersplaytimestevebrantseg": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-06|bossopoetrycompany": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-06|haroldshousepartyonkfailukecallen": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-07|northeastinvitational": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-08|camerashunnybearjoanofprofile": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-09|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-09|mikeguntherandthetotalcrapshootchemistrysetmegashling": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-10|drsketchysantiartschool": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-10|emmywoodsandfriends": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-11|getupmondays": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-11|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-12|januaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-12|workersplaytimemikkelsbirthdayshow": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-13|haroldshousepartyonkfaitompevear": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-13|tincantelephone": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-14|dailynorm": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-16|delvilesrobynjamnergillweather": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-16|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-17|elevendegenerates": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-17|robertwilkinson": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-17|switchyard": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-18|andrealynn": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-18|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-19|januaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-19|workersplaytimejeffray": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-20|haroldshousepartyonkfaitonycuchetti": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-20|mattarthurcontraption": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-21|crosspollinationknifeemoj": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-22|letttersdeletistthemizar5": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-23|ditchpigeon": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-23|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-24|beautifulbuffalodreamers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-24|realchucknorad": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-25|honkytonkranch": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-25|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-26|900pmworkersplaytimemikemunson": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-26|januaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-27|haroldshousepartyonkfaigentlemendreadnaught": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-27|lenzandfrenz": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-28|nathanwalkerqueenjeanne": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-29|tigerblue": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-30|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-30|lukecallen": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-31|beckykapellandthefat6": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-31|philheywood": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-01|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-01|soultrouvere": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-02|februaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-02|workersplaytimetbs": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-03|bossopoetrycompany": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-03|haroldshousepartyonkfaiscottiemiller": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-04|northeastinvitational": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-05|boomdaggerembahnsof": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-06|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-06|topiaryblush": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-07|brassmessengers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-07|corpsereviver": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-08|erikbrandtandthefolksingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-08|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-09|februaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-09|workersplaytimetbs": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-10|flyingt": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-10|haroldshousepartyonkfaikizmetrendevouz": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-11|trebello": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-12|tba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-13|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-13|greentopwakinghours": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-14|drsketchysantiartschool": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-14|emmywoodsandfriends": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-15|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-15|womenfolkpresents": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-16|februaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-16|workersplaytimetbs": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-17|courtneyyasmineh": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-17|haroldshousepartyonkfaihilarythavisanddougotto": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-18|crosspollinationknifeemoj": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-19|februarypsychuaryshowcase": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-20|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-20|matthewthomasandwoundedwing": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-21|elevendegenerates": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-21|robertwilkinson": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-21|switchyard": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-22|honkytonkranch": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-22|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-23|februaryconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-23|workersplaytimetbs": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-24|haroldshousepartyonkfaideanoandthedinosaurs": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-24|lenzandfrenz": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-25|sandcity": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-26|coldsweatandfriends": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-27|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-27|hobbled": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-28|realchucknorad": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-02-28|tha": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-01|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-01|soultrouvere": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-02|marchconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-02|workersplaytimetba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-03|bossopoetrycompany": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-03|haroldshousepartyonkfaidavidstoddard": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-04|northeastinvitational": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-05|uspop": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-06|customers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-06|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-07|brassmessengers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-07|corpsereviver": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-08|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-08|strangerfontana": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-09|marchconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-09|workersplaytimetba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-10|haroldshousepartyonkfaitba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-10|marycutrufello": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-11|tba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-12|echosignal": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-13|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-13|fistfulofdatas": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-14|drsketchysantiartschool": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-14|emmywoodsandfriends": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-15|anniefitzgerald": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-15|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-16|marchconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-16|workersplaytimetba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-17|haroldshousepartyonkfaikateybellvilleandthosesobs": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-17|tba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-18|crosspollinationknifeemoj": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-19|shitdumpster": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-20|deepdarklake": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-20|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-21|elevendegenerates": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-21|robertwilkinson": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-21|switchyard": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-22|honkytonkranch": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-22|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-23|marchconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-23|workersplaytimetba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-24|hannahhendrickson": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-24|haroldshousepartyonkfaierinmccawleysharrisonstreetband": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-25|hotgaragestringband": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-26|smallcities": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-27|331clubravenight": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-27|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-28|beautifulbuffalodreamers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-28|realchucknorad": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-29|roefamilysingers": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-30|marchconspiracyseries": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-30|workersplaytimetba": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-31|haroldshousepartyonkfaisarahmorris": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-03-31|lenzandfrenz": "2026-12-28T18:57:04+00:00",
   "7th-st-entry|2026-12-31|internetkidsnewyearsevehyperpopdanceparty": "",
   "7th-st-entry|2026-12-31|kissmea90snewyearseve": "",
   "7th-st-entry|2027-01-02|maryjamkilledbykiwisbunnybloodandmillionpointmillion": "",
@@ -2592,6 +3371,96 @@
   "icehouse|2027-01-20|makingmusic": "",
   "icehouse|2027-01-23|gregvolkeralbumrelease": "",
   "landmark-center|2027-01-03|sundaysatlandmarkminnesotaboychoirconcerts": "",
+  "metronome|2026-12-28|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2026-12-30|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-02|saturdaynightjazzs1episode1": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-03|willaldrichquartet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-04|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-05|redplanet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-06|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-08|4lowpitches": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-09|saturdaynightjazzmetronomes1e2": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-11|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-12|mnguitarsocietymonthlyfreeconcertworldmusicandjazzmasters": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-13|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-15|lostgoldentoads": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-16|saturdaynightjazzs1e3mariannatrench": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-18|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-20|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-22|tenfold": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-23|saturdaynightjazzmetronomes1e4": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-25|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-27|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-28|mnguitarsocietymonthlyfreeconcertswingingjazzduo": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-01|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-02|redplanet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-03|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-08|dsantosmondaysmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-08|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-09|mnguitarsocietymonthlyfreeconcertfingerstyleandjazzmasters": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-10|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-15|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-17|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-22|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-24|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-02-25|mnguitarsocietymonthlyfreeconcertswingingduofromneworleans": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-01|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-02|redplanet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-03|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-08|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-10|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-15|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-17|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-22|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-24|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-26|bencookfeltzamostlysoloretrospective": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-29|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-03-31|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-05|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-06|redplanet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-07|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-12|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-14|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-19|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-21|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-04-26|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-05-03|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-05-04|redplanet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-05-10|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-05-17|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-05-24|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-05-31|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-06-01|redplanet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-06-07|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-06-14|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-06-21|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-06-28|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-07-05|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-07-06|redplanet": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2026-12-28|mondayjamholidayparty710": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2026-12-29|bigwoodsbrassnewyearseveeveshow": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2026-12-30|djmikeycnewyearseveevepartyspecialguestmoniqeblakely712": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2026-12-31|funkyearsevethegoodthebadthefunkylivefromminnesotamusiccafetobringinthenewyeartheonlywayweknowhow9pm1230am": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-01|ichalefestanonuevo2027doorsat7musicat8": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-02|jaybeeandtheroutine912": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-04|mondayjamyouareinvitedtogetonstage710": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-05|bluewaterkingsshowcase79openat7musicat8": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-07|nolimitsthebsidethebestofyesterdayandtoday": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-08|legendaryfreeandeasyband811": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-09|thegoodthebadthefunky811": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-11|mondayjamrocksthehouse710": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-12|novajazzorchestra79": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-13|smilingcowboysshowcase69": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-14|roomsonfire710": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-15|funktionjunctiondanceparty811": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-16|roxxyhallband710": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-17|bachtorockpresentsbachapalooza": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-18|jamnightatmmc710": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-19|rivercityjazzorchestra79": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-20|karoakeblast": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-21|curtissa": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-22|therfactorband811": "2026-12-28T18:57:04+00:00",
+  "mn-music-cafe|2027-01-23|thehighandmightyband811": "2026-12-28T18:57:04+00:00",
   "ordway|2027-01-10|duopleyelrichardegarrandalexandranepomnyashchayapiano": "",
   "ordway|2027-01-23|andrewbradyplaysmozartsbassoonconcerto": "",
   "ordway|2027-02-12|raduratoiplaysenescuandbach": "",
@@ -2721,6 +3590,77 @@
   "turf-club|2027-05-13|zouz": "",
   "underground|2027-01-23|comehelpmaeminneapolis": "",
   "underground|2027-01-30|victoryreunionshow": "",
-  "underground|2027-07-16|rockyleeandgeekedgang": ""
+  "underground|2027-07-16|rockyleeandgeekedgang": "",
+  "white-squirrel|2026-12-28|divisionofmasterswstarflowerandredteddy": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2026-12-28|midnightmovers": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2026-12-29|mindoutoftimeabobdylantribute": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2026-12-29|newhavolinesupremes": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2026-12-30|chriss40th": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2026-12-30|jesseedwardandthedrowners": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2026-12-31|circlecirclewarrowsatdawnthehandsometraveler": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2026-12-31|feverpitch": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-01|minersandgardenerswsamryden": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-01|tailspinwsimplemotionsdirty930": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-02|rawflowcollectivewtemplsstanktheory": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-02|throughthekitchenholewgradienceandshadowlake": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-02|tumblingdaisieswjeffreyrobertlarsonduo": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-03|junepanicwexsuperfloorandpartyofone": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-03|strangerswthedonelanboys": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-03|tba": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-03|ursaminor": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-04|mccawleyhurricaneandottowtonyhoule": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-04|metalmondaygarfwtelekineticoverdrivemicrodeth": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-05|davidbermantribute": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-05|thomassticha": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-06|lilacfortresswglurgematerial": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-06|secondstringerswspecialguests": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-07|aemmywoodscuntryclubwmonica": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-07|selarunnwnickhensleyandshaneakers": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-08|railroadisland": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-08|steadyrange": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-09|falderalswmotherbanjojoesoss": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-09|matthewthomasandwoundedwingwqueenjeannefrancisemiljohnson": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-09|mikepootbandwbellapootband": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-10|frankrandall": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-10|openjam": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-10|squirezwbenvogelandthemigration": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-11|mumblindrewsoldfangledorchestrators": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-11|pyrmafrost": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-12|bite": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-12|dl4": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-13|mollymaher": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-13|rabbitbyowllightwaloneaandpaulchristian": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-14|fuzzymath": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-14|jonbuskerwskiclubcainandco": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-15|nolanmanclsaxonquintetwany": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-15|wvlveswastronomytownandshadowhex": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-16|errlwwitchtreenorthernhammer": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-16|sammiejeancohenwcatfishtroy": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-16|trelliswsearchlights": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-17|divebarorchestrawaurorabaerandrasuchyandthecatladies": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-17|karaoke": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-18|devildodger": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-18|stormcoffeewyuyamixastreetnamedjoy": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-19|basementheros": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-19|newhavolinesupremes": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-20|colediamondswhiskeywednesday": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-20|lordjeremywboudinblancrailroadisland": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-21|countryoke": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-21|joeweckwerthwdeadnorth": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-22|marycutrufelloband": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-22|pelicantwthebalconyboxmaker": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-23|greenvalemanitouwloopth3orylandfilharmonik": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-23|jesseirwinwthehipshakers": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-23|venusyevuwmerrickhenryjusthano": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-24|bennywedgargonzaleznbnandk5": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-24|petermeyer": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-24|stpaulmudsteppers": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-25|flyingtswlochtunemaxineandthemountainmen": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-25|midnightmovers": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-26|alltheaboveweconomicheadwindssleepyeye": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-26|dl4": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-27|familydinnerwdougandsarah": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-27|jaredmccloudwtaylorray": "2026-12-28T18:57:04+00:00",
+  "white-squirrel|2027-01-28|getupmondays": "2026-12-28T18:57:04+00:00"
  }
 }
