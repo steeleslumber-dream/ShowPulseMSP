@@ -295,6 +295,8 @@ CLICK = {"grand-casino-arena": "Concerts", "target-center": "Concerts", "us-bank
 # Venues whose calendar is a public Google Calendar, read through Google's official API
 GOOGLE_CALENDARS = {
     "driftwood": "N2JlNTYzYTQ1ZGY3ZDQ2MGIzZTAyN2Q3YTkwODYyYTNjM2U4NzIwYTEzNjE4Y2VlZTQ2ZjYyZGQ0MzgwODQyMEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t",
+    "merlins-rest": base64.b64encode(b"merlinsrestpubmn@gmail.com").decode(),
+    "bunkers": base64.b64encode(b"js94epu90r2et31aopons1ifm8@group.calendar.google.com").decode(),
     "eagles-34": base64.b64encode(b"aerie34trustee@gmail.com").decode(),
 }
 
