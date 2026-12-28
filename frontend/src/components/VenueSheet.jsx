@@ -1,5 +1,8 @@
 import { useEffect, useRef } from 'react'
 
+// "The Armory" files under A
+const sortName = v => v.name.replace(/^The /, '')
+
 export default function VenueSheet({ venues, selected, onChange, onClose }) {
   const ref = useRef(null)
   // A native modal dialog gives focus trapping and Escape for free.
@@ -15,7 +18,7 @@ export default function VenueSheet({ venues, selected, onChange, onClose }) {
           <button onClick={() => onChange([])} className="min-h-11 px-3 text-sm text-pulse-cyan">Show all</button>
         </div>
         <ul className="overflow-y-auto px-2">
-          {venues.map(v => (
+          {[...venues].sort((a, b) => sortName(a).localeCompare(sortName(b), undefined, { numeric: true })).map(v => (
             <li key={v.id}>
               <label className="flex min-h-12 items-center gap-3 px-2">
                 <input type="checkbox" checked={selected.includes(v.id)} onChange={() => toggle(v.id)} className="size-5 accent-pulse-cyan" />

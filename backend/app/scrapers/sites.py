@@ -299,6 +299,11 @@ GOOGLE_CALENDARS = {
 }
 
 
+# The Eagles calendar is also the club's booking sheet: leave out meetings, games and rentals
+_CLUB_BUSINESS = re.compile(r"meeting|\bmtg\b|darts|karaoke|rental|open house|lunch|banquet|gathering|\bmrti\b|"
+                            r"tiny tuesdays|club open|improv|bowling|production", re.I)
+
+
 def google_events(venue, items: list[dict]) -> list[dict]:
     out = []
     for item in items:
@@ -312,6 +317,9 @@ def google_events(venue, items: list[dict]) -> list[dict]:
             hour = re.match(r"(\d{1,2})(?::(\d\d))?\s*(?:/|\s)\s*(?=\D)", title)
             if hour and 1 <= int(hour[1]) <= 11:
                 clock, title = f"{int(hour[1]) + 12}:{hour[2] or '00'}", title[hour.end():].strip()
+        title = " ".join(title.split())
+        if venue.id == "eagles-34" and _CLUB_BUSINESS.search(title):
+            continue
         if item.get("status") != "cancelled" and "closed" not in title.lower() and title.lower() != "open":
             found = event(venue, title, day, clock)
             if found:
