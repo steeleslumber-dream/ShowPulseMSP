@@ -64,7 +64,7 @@ class SQLiteRepo:
                 sql += f" and {column} in ({','.join('?' * len(values))})"
                 args += values
         with self._conn() as c:
-            return [self._row(r) for r in c.execute(sql + " order by date, time is null, time, title limit 1000", args)]
+            return [self._row(r) for r in c.execute(sql + " order by date, time is null, time, title limit 20000", args)]
 
     def get_post(self, url: str) -> dict | None:
         with self._conn() as c:
@@ -101,7 +101,7 @@ class SupabaseRepo:
             q = q.in_("venue_id", venues)
         if types:
             q = q.in_("event_type", types)
-        return q.order("date").order("time").order("title").limit(1000).execute().data
+        return q.order("date").order("time").order("title").limit(20000).execute().data
 
     def get_post(self, url):
         data = self.db.table("social_posts").select("*").eq("source_url", url).execute().data

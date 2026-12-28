@@ -19,3 +19,11 @@ def test_google_calendar_items():
              {"summary": "CLOSED", "start": {"date": "2027-01-07"}}]
     found = sites.google_events(VENUES_BY_ID["driftwood"], items)
     assert [(e["date"], e["time"]) for e in found] == [("2027-01-05", "20:00")]
+
+
+def test_long_listings_are_not_cut_off(tmp_path):
+    from app.db import SQLiteRepo
+    from app.pipeline import ingest
+    repo = SQLiteRepo(f"{tmp_path}/t.db")
+    ingest(repo, [sites.event(VENUES_BY_ID["driftwood"], f"Band {i}", "2027-01-05") for i in range(1200)], "website")
+    assert len(repo.query("0000", None, [], [])) == 1200
