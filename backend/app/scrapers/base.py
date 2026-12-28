@@ -129,9 +129,8 @@ def _cached(url: str) -> str:
 
 
 def scrape(venue: Venue, render: bool = False, use_llm: bool = True) -> list[dict]:
-    url = sites.FEEDS.get(venue.id, venue.calendar_url)
-    html = fetch(url, render) if render else _cached(url)
-    parse = sites.read if venue.id in sites.READERS or venue.id in sites.FEEDS else parse_jsonld
+    html = fetch(venue.calendar_url, render) if render else _cached(venue.calendar_url)
+    parse = sites.read if venue.id in sites.READERS else parse_jsonld
     events = parse(venue, html)
     for url in sites.next_pages(venue, html):
         try:

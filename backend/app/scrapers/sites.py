@@ -1,14 +1,11 @@
 """Free per-site readers (no LLM). Venues that share a website platform share a reader."""
-import base64
 import re
-from datetime import date, datetime, time, timedelta
-from urllib.parse import quote, urljoin
-from zoneinfo import ZoneInfo
+from datetime import date, timedelta
+from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
-from dateutil.rrule import rrulestr
 
-from ..config import PACIFIC, show_day
+from ..config import show_day
 
 MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 _MONTH_DAY = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(20\d\d))?", re.I)
@@ -146,7 +143,7 @@ def underground(venue, soup):
 
 
 _NOT_MUSIC = re.compile(r"\bvs\.?\s|\bon ice\b|jamboree|monster jam|wrestl|\bwwe\b|tournament|hockey|basketball|"
-                        r"\bexpo\b|fashion|supershow|graduation|convention", re.I)
+                        r"\bexpo\b|fashion|derby|cheer|championship|supershow|graduation|convention", re.I)
 
 
 def event_items(venue, soup):
@@ -203,62 +200,52 @@ def pillar(venue, soup):
         yield event(venue, m[1].replace("-", " ").title(), day, url=a["href"])
 
 
+def armory(venue, soup):
+    for n in soup.select("article.category-events.category-music"):
+        when = text_of(n, ".post_date")
+        show = re.search(r"show at (\d{1,2}):(\d\d)", when, re.I)
+        clock = f"{int(show[1]) % 12 + 12:02d}:{show[2]}" if show else None  # listed times are evenings
+        age = re.search(r"\b(18\+|21\+|All Ages)", when)
+        yield event(venue, text_of(n, "h2.post-title"), parse_date(when), clock, age=age[1] if age else None,
+                    url=_href(n, "a[href*='/events/']"))
+
+
+def crooners(venue, soup):
+    for n in soup.select(".eventbriteEventCard"):
+        yield event(venue, text_of(n, ".eventbriteEventCard__title"), parse_date(text_of(n, ".eventbriteEventCard__date")),
+                    parse_time(text_of(n, ".eventbriteEventCard__time")), text_of(n, ".eventbriteEventCard__price"),
+                    url=_href(n, ".eventbriteEventCard__titleLink"))
+
+
+def state_fair(venue, soup):
+    for n in soup.select(".grandstand_excerpt"):
+        yield event(venue, text_of(n, "h3"), parse_date(text_of(n, "p")), parse_time(text_of(n, "p")),
+                    (re.search(r"\$[\d.]+ - \$[\d.]+", text_of(n, ".prices")) or [None])[0], url=_href(n, "p a"))
+
+
+def ordway(venue, soup):
+    """Concerts and classical only, not Broadway."""
+    for n in soup.select(".event-item"):
+        if not re.search(r"Concert|Classical", text_of(n, ".genre")):
+            continue
+        yield event(venue, text_of(n, "h4.title"), parse_date(text_of(n, ".sub-title")), url=_href(n, "h4.title a"))
+
+
+def bunkers(venue, soup):
+    """A plain text list: "Tue, Dec 29 - Band"."""
+    parts = list(soup.stripped_strings)
+    for i, part in enumerate(parts[:-2]):
+        if re.fullmatch(r"(Mon|Tue|Wed|Thu|Fri|Sat|Sun), [A-Z][a-z]{2} \d{1,2}", part) and parts[i + 1] == "-":
+            if "closed" not in parts[i + 2].lower():
+                yield event(venue, parts[i + 2], parse_date(part))
+
+
 READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": cedar,
            "hook-and-ladder": hook_and_ladder, "icehouse": icehouse, "underground": underground,
            "grand-casino-arena": event_items, "roy-wilkins": event_items, "berlin": berlin,
-           "orpheum": hennepin, "pantages": hennepin, "green-room": green_room, "pillar-forum": pillar}
-
-
-def _ics_time(line: str) -> tuple[datetime, bool]:
-    """A DTSTART-style line as Central wall time, plus whether it has a clock time."""
-    value = line.split(":", 1)[1].strip()
-    if "T" not in value:
-        return datetime.strptime(value[:8], "%Y%m%d"), False
-    found = datetime.strptime(value[:15], "%Y%m%dT%H%M%S")
-    if value.endswith("Z"):
-        found = found.replace(tzinfo=ZoneInfo("UTC")).astimezone(PACIFIC).replace(tzinfo=None)
-    return found, True
-
-
-def google_calendar(venue, text: str, days: int = 180):
-    """Venues that publish a public Google Calendar (Bunker's, Driftwood)."""
-    start = datetime.combine(show_day(), time())
-    end = start + timedelta(days=days)
-    blocks = []
-    for raw in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", re.sub(r"\r?\n[ \t]", "", text), re.S):
-        fields: dict[str, list[str]] = {}
-        for line in raw.strip().splitlines():
-            fields.setdefault(re.split(r"[;:]", line, maxsplit=1)[0], []).append(line.strip())
-        blocks.append(fields)
-    value = lambda f, k: f[k][0].split(":", 1)[1] if k in f else ""
-    moved = {(value(f, "UID"), _ics_time(f["RECURRENCE-ID"][0])[0]) for f in blocks if "RECURRENCE-ID" in f}
-    for f in blocks:
-        if "DTSTART" not in f or value(f, "STATUS") == "CANCELLED":
-            continue
-        first, timed = _ics_time(f["DTSTART"][0])
-        if "RRULE" in f:
-            rule = re.sub(r"(UNTIL=\d{8}(T\d{6})?)Z", r"\1", value(f, "RRULE"))
-            skip = {_ics_time("X:" + v)[0] for line in f.get("EXDATE", []) for v in line.split(":", 1)[1].split(",")}
-            uid = value(f, "UID")
-            when = [d for d in rrulestr(rule, dtstart=first).between(start, end, inc=True)
-                    if d not in skip and (uid, d) not in moved]
-        else:
-            when = [first] if start <= first <= end else []
-        title = value(f, "SUMMARY").replace("\\,", ",").replace("\\;", ";").strip()
-        for d in when:
-            found = event(venue, title, d.date().isoformat(), d.strftime("%H:%M") if timed else None)
-            if found and "closed" not in title.lower():
-                yield found
-
-
-def _feed(calendar_id: str) -> str:
-    return f"https://calendar.google.com/calendar/ical/{quote(calendar_id)}/public/basic.ics"
-
-
-FEEDS = {
-    "bunkers": _feed("js94epu90r2et31aopons1ifm8@group.calendar.google.com"),
-    "driftwood": _feed(base64.b64decode("N2JlNTYzYTQ1ZGY3ZDQ2MGIzZTAyN2Q3YTkwODYyYTNjM2U4NzIwYTEzNjE4Y2VlZTQ2ZjYyZGQ0MzgwODQyMEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t").decode()),
-}
+           "orpheum": hennepin, "pantages": hennepin, "green-room": green_room, "pillar-forum": pillar,
+           "armory": armory, "crooners": crooners, "state-fair-grandstand": state_fair, "ordway": ordway,
+           "bunkers": bunkers}
 
 
 def keep(venue, events: list[dict]) -> list[dict]:
@@ -268,8 +255,6 @@ def keep(venue, events: list[dict]) -> list[dict]:
 
 
 def read(venue, html: str) -> list[dict]:
-    if venue.id in FEEDS:
-        return list(google_calendar(venue, html))
     found = READERS[venue.id](venue, BeautifulSoup(html, "html.parser"))
     return [e for e in found if e]
 
