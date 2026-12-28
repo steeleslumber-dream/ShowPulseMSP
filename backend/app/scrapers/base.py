@@ -119,22 +119,49 @@ def parse_with_llm(venue: Venue, html: str) -> list[dict]:
     return events
 
 
-_PAGES: dict[str, str] = {}  # one run: several venues share one calendar
+def browse(url: str, pick: str | None) -> str:
+    """Use a listing page's own controls: choose a category, then "load more" until it runs out."""
+    fetch(url)  # raises if robots.txt or the server says no
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page(user_agent=USER_AGENT)
+        page.goto(url, wait_until="networkidle", timeout=45000)
+        if pick:
+            page.locator("li", has_text=re.compile(rf"^\s*{pick}\s*$")).first.click(timeout=10000)
+            page.wait_for_timeout(4000)
+        for _ in range(12):
+            more, before = page.locator("#loadMoreEvents"), page.locator(".eventItem").count()
+            if not more.count() or not more.first.is_visible():
+                break
+            more.first.click(timeout=5000)
+            page.wait_for_timeout(3000)
+            if page.locator(".eventItem").count() == before:
+                break
+        html = page.content()
+        browser.close()
+    return html
 
 
-def _cached(url: str) -> str:
-    if url not in _PAGES:
-        _PAGES[url] = fetch(url)
-    return _PAGES[url]
+_PAGES: dict[tuple[str, bool], str] = {}  # one run: several venues share one calendar
+
+
+def _cached(url: str, render: bool = False) -> str:
+    if (url, render) not in _PAGES:
+        _PAGES[url, render] = fetch(url, render)
+    return _PAGES[url, render]
 
 
 def scrape(venue: Venue, render: bool = False, use_llm: bool = True) -> list[dict]:
-    html = fetch(venue.calendar_url, render) if render else _cached(venue.calendar_url)
+    if venue.id in sites.CLICK:
+        html = browse(venue.calendar_url, sites.CLICK[venue.id])
+    else:
+        html = _cached(venue.calendar_url, render)
     parse = sites.read if venue.id in sites.READERS else parse_jsonld
     events = parse(venue, html)
     for url in sites.next_pages(venue, html):
         try:
-            events += parse(venue, _cached(url))
+            events += parse(venue, _cached(url, render))
         except (httpx.HTTPError, PermissionError):
             continue  # keep what the other pages gave
     events = sites.keep(venue, events)

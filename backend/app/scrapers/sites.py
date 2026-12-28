@@ -144,17 +144,19 @@ def underground(venue, soup):
 
 
 _NOT_MUSIC = re.compile(r"\bvs\.?\s|\bon ice\b|jamboree|monster jam|wrestl|\bwwe\b|tournament|hockey|basketball|"
+                        r"rodeo|stunt show|globetrotters|unrivaled|volleyball|disney|dancing with|\bgolf\b|hyrox|\bdraft\b|ncaa|touchdown|warm-up|home \+|\bv\.\s|"
                         r"\bexpo\b|fashion|derby|cheer|championship|supershow|graduation|convention", re.I)
 
 
 def event_items(venue, soup):
-    """Grand Casino Arena, Roy Wilkins Auditorium (same ticketing website)."""
+    """The arenas and Roy Wilkins Auditorium (same website platform)."""
     for n in soup.select(".eventItem"):
         room = text_of(n, ".venue_title")
         title = text_of(n, "h3.title")
         if (venue.id == "roy-wilkins" and "wilkins" not in room.lower()) or "team" in n.get("class", []) or _NOT_MUSIC.search(title):
             continue
-        day = parse_date(text_of(n, ".date .m-date__singleDate, .date .m-date__rangeFirst"))
+        when = text_of(n, ".date .m-date__singleDate, .date .m-date__rangeFirst").replace(" ,", ",")
+        day = parse_date(when)
         yield event(venue, title, day, url=_href(n, "h3.title a"))
 
 
@@ -276,12 +278,17 @@ def music_cafe(venue, soup):
 
 READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": cedar,
            "hook-and-ladder": hook_and_ladder, "icehouse": icehouse, "underground": underground,
-           "grand-casino-arena": event_items, "roy-wilkins": event_items, "berlin": berlin,
+           "grand-casino-arena": event_items, "target-center": event_items,
+           "us-bank-stadium": event_items, "roy-wilkins": event_items, "berlin": berlin,
            "orpheum": hennepin, "pantages": hennepin, "green-room": green_room, "pillar-forum": pillar,
            "crooners": crooners, "state-fair-grandstand": state_fair, "ordway": ordway,
            "bunkers": bunkers,
            "white-squirrel": events_calendar, "metronome": events_calendar, "331-club": club_331,
            "mn-music-cafe": music_cafe}
+
+
+# Listings that need the page's own buttons: the filter to pick (if any) before "load more"
+CLICK = {"grand-casino-arena": "Concerts", "target-center": "Concerts", "us-bank-stadium": None}
 
 
 def keep(venue, events: list[dict]) -> list[dict]:
@@ -307,6 +314,8 @@ def next_pages(venue, html: str) -> list[str]:
         return [f"{venue.calendar_url}list/page/{n}/" for n in range(2, 7)]
     if venue.id == "metronome":
         return [f"{venue.calendar_url}list/page/{n}/" for n in range(2, 7)]
+    if venue.id in ("orpheum", "pantages"):
+        return [f"{venue.calendar_url}&page={n}" for n in (2, 3)]
     if venue.id == "dakota":
         return [f"{venue.calendar_url}{y}-{m:02d}/" for y, m in _months_ahead(3)]
     return []

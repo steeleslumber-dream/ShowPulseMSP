@@ -174,5 +174,13 @@
  {
   "id": "clown-lounge",
   "name": "Clown Lounge (at Turf Club)"
+ },
+ {
+  "id": "target-center",
+  "name": "Target Center"
+ },
+ {
+  "id": "us-bank-stadium",
+  "name": "U.S. Bank Stadium"
  }
 ]
