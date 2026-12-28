@@ -384,6 +384,10 @@
    "apple": "https://music.apple.com/us/artist/call-me-fritz/1759290790",
    "genre": "Rock"
   },
+  "calvinharris": {
+   "apple": "https://music.apple.com/us/artist/calvin-harris/201955086",
+   "genre": "Electronic"
+  },
   "camerashunnybearjoanofprofile": {
    "apple": null,
    "genre": null
@@ -620,6 +624,10 @@
    "apple": "https://music.apple.com/us/artist/deep-dark-lake/1508759674",
    "genre": "Rock"
   },
+  "defleppardandgoogoodolls": {
+   "apple": null,
+   "genre": null
+  },
   "delivery": {
    "apple": "https://music.apple.com/us/artist/delivery/1554809108",
    "genre": "Indie & Alternative"
@@ -735,6 +743,10 @@
   "earthtoeve": {
    "apple": "https://music.apple.com/us/artist/earth-to-eve/1485905098",
    "genre": "Pop"
+  },
+  "eastpointersandlunasa": {
+   "apple": null,
+   "genre": null
   },
   "echosignal": {
    "apple": "https://music.apple.com/us/artist/echo-signal/1470833330",
@@ -1024,6 +1036,10 @@
    "apple": null,
    "genre": null
   },
+  "gretavanfleet": {
+   "apple": "https://music.apple.com/us/artist/greta-van-fleet/646178956",
+   "genre": "Rock"
+  },
   "groovyandethereal": {
    "apple": null,
    "genre": null
@@ -1228,6 +1244,10 @@
    "apple": "https://music.apple.com/us/artist/jess-williamson/501248881",
    "genre": "Indie & Alternative"
   },
+  "jheneaiko": {
+   "apple": "https://music.apple.com/us/artist/jhen%C3%A9-aiko/198431322",
+   "genre": "Hip-Hop & R&B"
+  },
   "jigjam": {
    "apple": "https://music.apple.com/us/artist/jigjam/1330153410",
    "genre": "Folk & Country"
@@ -1264,6 +1284,10 @@
    "apple": "https://music.apple.com/us/artist/josh-meloy/1373834116",
    "genre": "Folk & Country"
   },
+  "josiahqueen": {
+   "apple": "https://music.apple.com/us/artist/josiah-queen/1498117530",
+   "genre": null
+  },
   "jroddywalstonandtheautomaticband": {
    "apple": null,
    "genre": null
@@ -1271,6 +1295,10 @@
   "juanitopascualtrio": {
    "apple": "https://music.apple.com/us/artist/juanito-pascual-trio/6831647240",
    "genre": "Jazz & Blues"
+  },
+  "justinhayward": {
+   "apple": "https://music.apple.com/us/artist/justin-hayward/7266889",
+   "genre": "Rock"
   },
   "kamikehoe": {
    "apple": "https://music.apple.com/us/artist/kami-kehoe/1448056597",
@@ -1288,8 +1316,16 @@
    "apple": "https://music.apple.com/us/artist/kate-yeager/1063011349",
    "genre": "Pop"
   },
+  "kathymattea": {
+   "apple": "https://music.apple.com/us/artist/kathy-mattea/83887",
+   "genre": "Folk & Country"
+  },
   "katiekadan": {
    "apple": "https://music.apple.com/us/artist/katie-kadan/670158762",
+   "genre": "Pop"
+  },
+  "katseye": {
+   "apple": "https://music.apple.com/us/artist/katseye/1754284416",
    "genre": "Pop"
   },
   "kelleysmithandthelaplants": {
@@ -1298,6 +1334,10 @@
   },
   "kelseywaldon": {
    "apple": "https://music.apple.com/us/artist/kelsey-waldon/217536194",
+   "genre": "Folk & Country"
+  },
+  "kennychesney": {
+   "apple": "https://music.apple.com/us/artist/kenny-chesney/205322",
    "genre": "Folk & Country"
   },
   "kindredthefamilysoul": {
@@ -1344,7 +1384,15 @@
    "apple": "https://music.apple.com/us/artist/the-lavender-project/1832627270",
    "genre": "Rock"
   },
+  "legacy": {
+   "apple": "https://music.apple.com/us/artist/legacy/923028359",
+   "genre": "Electronic"
+  },
   "legendaryfreeandeasyband811": {
+   "apple": null,
+   "genre": null
+  },
+  "legendofkorrainconcert": {
    "apple": null,
    "genre": null
   },
@@ -1426,6 +1474,10 @@
   },
   "lukecallen": {
    "apple": "https://music.apple.com/us/artist/luke-callen/1301869048",
+   "genre": "Folk & Country"
+  },
+  "lukecombs": {
+   "apple": "https://music.apple.com/us/artist/luke-combs/815635315",
    "genre": "Folk & Country"
   },
   "lylestree": {
@@ -1696,9 +1748,17 @@
    "apple": null,
    "genre": null
   },
+  "niallhoran": {
+   "apple": "https://music.apple.com/us/artist/niall-horan/471260298",
+   "genre": "Pop"
+  },
   "nicholasdavids6thannual": {
    "apple": null,
    "genre": null
+  },
+  "nickelback": {
+   "apple": "https://music.apple.com/us/artist/nickelback/5280361",
+   "genre": "Rock"
   },
   "nikorubio": {
    "apple": "https://music.apple.com/us/artist/niko-rubio/1301992136",
@@ -1804,6 +1864,10 @@
    "apple": "https://music.apple.com/us/artist/physics/13550225",
    "genre": "Electronic"
   },
+  "pinkmartini": {
+   "apple": "https://music.apple.com/us/artist/pink-martini/57663283",
+   "genre": "Pop"
+  },
   "piss": {
    "apple": "https://music.apple.com/us/artist/piss/6796357519",
    "genre": "Punk"
@@ -1835,6 +1899,10 @@
   "quailp": {
    "apple": "https://music.apple.com/us/artist/quail-p/1447409001",
    "genre": "Hip-Hop & R&B"
+  },
+  "queensofthestoneage": {
+   "apple": "https://music.apple.com/us/artist/queens-of-the-stone-age/857919",
+   "genre": "Rock"
   },
   "radicalblasphemy": {
    "apple": null,
@@ -1955,6 +2023,10 @@
   "rivercityjazzorchestra79": {
    "apple": null,
    "genre": null
+  },
+  "robertcrayband": {
+   "apple": "https://music.apple.com/us/artist/the-robert-cray-band/129597",
+   "genre": "Jazz & Blues"
   },
   "robertwilkinson": {
    "apple": "https://books.apple.com/us/author/robert-wilkinson/id14492101",
@@ -2660,6 +2732,10 @@
    "apple": "https://music.apple.com/us/artist/youth-fountain/1408889394",
    "genre": "Rock"
   },
+  "zachbryan": {
+   "apple": "https://music.apple.com/us/artist/zach-bryan/1436413980",
+   "genre": "Folk & Country"
+  },
   "zachseabaugh": {
    "apple": "https://music.apple.com/us/artist/zach-seabaugh/1040553060",
    "genre": "Folk & Country"
@@ -3315,6 +3391,10 @@
   "fitzgerald|2027-05-20|amberautry": "",
   "fitzgerald|2027-05-21|amberautry": "",
   "fitzgerald|2027-06-13|mickydolenz": "",
+  "grand-casino-arena|2027-03-17|niallhoran": "2026-12-28T19:19:54+00:00",
+  "grand-casino-arena|2027-03-30|nickelback": "2026-12-28T19:19:54+00:00",
+  "grand-casino-arena|2027-04-29|calvinharris": "2026-12-28T19:19:54+00:00",
+  "grand-casino-arena|2027-05-14|queensofthestoneage": "2026-12-28T19:19:54+00:00",
   "green-room|2026-12-29|tomdickandharry": "",
   "green-room|2026-12-31|newyearseveparty": "",
   "green-room|2027-01-02|twinstarrocket": "",
@@ -3467,6 +3547,8 @@
   "ordway|2027-02-19|frankssandboxpremiere": "",
   "ordway|2027-02-23|trioafiorianthonymcgillclarinetfleurbarronmezzosopranoandgloriachienpiano": "",
   "ordway|2027-03-12|mozartslinzsymphony": "",
+  "orpheum|2027-02-16|legendofkorrainconcert": "2026-12-28T19:19:54+00:00",
+  "orpheum|2027-03-03|legacyapinkfloydshowperformedbytheharrywatersband": "2026-12-28T19:19:54+00:00",
   "palace|2027-02-12|gracepotterandthetrespassers": "",
   "palace|2027-02-26|hippocampus": "",
   "palace|2027-02-27|hippocampus": "",
@@ -3484,6 +3566,11 @@
   "palace|2027-05-09|twodoorcinemaclub": "",
   "palace|2027-05-21|angusandjuliastone": "",
   "palace|2027-06-04|drdog": "",
+  "pantages|2027-02-13|pinkmartini": "2026-12-28T19:19:54+00:00",
+  "pantages|2027-02-20|kathymattea": "2026-12-28T19:19:54+00:00",
+  "pantages|2027-02-28|eastpointersandlunasa": "2026-12-28T19:19:54+00:00",
+  "pantages|2027-04-09|robertcrayband": "2026-12-28T19:19:54+00:00",
+  "pantages|2027-05-15|justinhaywardlovelytoseeyou": "2026-12-28T19:19:54+00:00",
   "pillar-forum|2026-12-28|physics": "",
   "pillar-forum|2026-12-29|benvogelthemigration": "",
   "pillar-forum|2026-12-30|anewyearseveeveevening": "",
@@ -3522,6 +3609,11 @@
   "roy-wilkins|2027-02-20|letterkennylive": "",
   "state-fair-grandstand|2027-08-31|baileyzimmerman": "",
   "state-fair-grandstand|2027-09-02|gabrielfluffyiglesiaslive": "",
+  "target-center|2027-01-10|katseye": "2026-12-28T19:19:54+00:00",
+  "target-center|2027-02-15|gretavanfleet": "2026-12-28T19:19:54+00:00",
+  "target-center|2027-03-12|jheneaiko": "2026-12-28T19:19:54+00:00",
+  "target-center|2027-03-27|defleppardandgoogoodolls": "2026-12-28T19:19:54+00:00",
+  "target-center|2027-04-24|josiahqueen": "2026-12-28T19:19:54+00:00",
   "turf-club|2026-12-30|alltomorrowspetty": "",
   "turf-club|2026-12-31|alltomorrowspetty": "",
   "turf-club|2027-01-02|sirpsychocakewalkandamericanidiots": "",
@@ -3591,6 +3683,9 @@
   "underground|2027-01-23|comehelpmaeminneapolis": "",
   "underground|2027-01-30|victoryreunionshow": "",
   "underground|2027-07-16|rockyleeandgeekedgang": "",
+  "us-bank-stadium|2027-04-10|lukecombs": "2026-12-28T19:19:54+00:00",
+  "us-bank-stadium|2027-04-28|zachbryan": "2026-12-28T19:19:54+00:00",
+  "us-bank-stadium|2027-05-22|kennychesney": "2026-12-28T19:19:54+00:00",
   "white-squirrel|2026-12-28|divisionofmasterswstarflowerandredteddy": "2026-12-28T18:57:04+00:00",
   "white-squirrel|2026-12-28|midnightmovers": "2026-12-28T18:57:04+00:00",
   "white-squirrel|2026-12-29|mindoutoftimeabobdylantribute": "2026-12-28T18:57:04+00:00",

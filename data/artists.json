@@ -3815,6 +3815,30 @@
   "artist": "Micky Dolenz",
   "genre": "Pop"
  },
+ "grand-casino-arena|2027-03-17|niallhoran": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/niall-horan/471260298",
+  "artist": "Niall Horan",
+  "genre": "Pop"
+ },
+ "grand-casino-arena|2027-03-30|nickelback": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/nickelback/5280361",
+  "artist": "Nickelback",
+  "genre": "Rock"
+ },
+ "grand-casino-arena|2027-04-29|calvinharris": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/calvin-harris/201955086",
+  "artist": "Calvin Harris",
+  "genre": "Electronic"
+ },
+ "grand-casino-arena|2027-05-14|queensofthestoneage": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/queens-of-the-stone-age/857919",
+  "artist": "Queens of the Stone Age",
+  "genre": "Rock"
+ },
  "green-room|2026-12-29|tomdickandharry": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/tom/58195962",
@@ -4727,6 +4751,18 @@
   "artist": "Mozart’s Linz Symphony",
   "genre": null
  },
+ "orpheum|2027-02-16|legendofkorrainconcert": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": null,
+  "artist": "THE LEGEND OF KORRA in Concert",
+  "genre": null
+ },
+ "orpheum|2027-03-03|legacyapinkfloydshowperformedbytheharrywatersband": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/legacy/923028359",
+  "artist": "LEGACY",
+  "genre": "Electronic"
+ },
  "palace|2027-02-12|gracepotterandthetrespassers": {
   "added": "",
   "apple": null,
@@ -4828,6 +4864,36 @@
   "apple": null,
   "artist": "An Evening",
   "genre": null
+ },
+ "pantages|2027-02-13|pinkmartini": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/pink-martini/57663283",
+  "artist": "Pink Martini",
+  "genre": "Pop"
+ },
+ "pantages|2027-02-20|kathymattea": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/kathy-mattea/83887",
+  "artist": "Kathy Mattea",
+  "genre": "Folk & Country"
+ },
+ "pantages|2027-02-28|eastpointersandlunasa": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": null,
+  "artist": "The East Pointers and Lúnasa",
+  "genre": null
+ },
+ "pantages|2027-04-09|robertcrayband": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/the-robert-cray-band/129597",
+  "artist": "The Robert Cray Band",
+  "genre": "Jazz & Blues"
+ },
+ "pantages|2027-05-15|justinhaywardlovelytoseeyou": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/justin-hayward/7266889",
+  "artist": "Justin Hayward",
+  "genre": "Rock"
  },
  "pillar-forum|2026-12-28|physics": {
   "added": "",
@@ -5045,16 +5111,34 @@
   "artist": "LETTERKENNY LIVE",
   "genre": null
  },
- "state-fair-grandstand|2027-08-31|baileyzimmerman": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/bailey-zimmerman/1551033783",
-  "artist": "Bailey Zimmerman",
-  "genre": "Folk & Country"
+ "target-center|2027-01-10|katseye": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/katseye/1754284416",
+  "artist": "KATSEYE",
+  "genre": "Pop"
  },
- "state-fair-grandstand|2027-09-02|gabrielfluffyiglesiaslive": {
-  "added": "",
+ "target-center|2027-02-15|gretavanfleet": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/greta-van-fleet/646178956",
+  "artist": "Greta Van Fleet",
+  "genre": "Rock"
+ },
+ "target-center|2027-03-12|jheneaiko": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/jhen%C3%A9-aiko/198431322",
+  "artist": "Jhené Aiko",
+  "genre": "Hip-Hop & R&B"
+ },
+ "target-center|2027-03-27|defleppardandgoogoodolls": {
+  "added": "2026-12-28T19:19:54+00:00",
   "apple": null,
-  "artist": "Gabriel \"Fluffy\" Iglesias Live",
+  "artist": "Def Leppard and Goo Goo Dolls",
+  "genre": null
+ },
+ "target-center|2027-04-24|josiahqueen": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/josiah-queen/1498117530",
+  "artist": "Josiah Queen",
   "genre": null
  },
  "turf-club|2026-12-30|alltomorrowspetty": {
@@ -5470,6 +5554,24 @@
   "apple": null,
   "artist": "Rocky Lee & GeekedGanG",
   "genre": null
+ },
+ "us-bank-stadium|2027-04-10|lukecombs": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/luke-combs/815635315",
+  "artist": "Luke Combs",
+  "genre": "Folk & Country"
+ },
+ "us-bank-stadium|2027-04-28|zachbryan": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/zach-bryan/1436413980",
+  "artist": "Zach Bryan",
+  "genre": "Folk & Country"
+ },
+ "us-bank-stadium|2027-05-22|kennychesney": {
+  "added": "2026-12-28T19:19:54+00:00",
+  "apple": "https://music.apple.com/us/artist/kenny-chesney/205322",
+  "artist": "Kenny Chesney",
+  "genre": "Folk & Country"
  },
  "white-squirrel|2026-12-28|divisionofmasterswstarflowerandredteddy": {
   "added": "2026-12-28T18:57:04+00:00",

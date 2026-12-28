@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T18:48:26+00:00",
+ "updated_at": "2026-12-28T19:18:51+00:00",
  "events": [
   {
    "dedup_key": "crooners|2026-12-27|aneveningofintimatejazz",
@@ -2951,6 +2951,22 @@
    "source_url": "https://first-avenue.com/event/2027-01-f1rst-wrestling-presents-wremix/",
    "source_urls": [
     "https://first-avenue.com/event/2027-01-f1rst-wrestling-presents-wremix/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "target-center|2027-01-10|katseye",
+   "venue_id": "target-center",
+   "title": "KATSEYE",
+   "date": "2027-01-10",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.targetcenter.com/events/detail/katseye",
+   "source_urls": [
+    "https://www.targetcenter.com/events/detail/katseye"
    ],
    "is_demo": false
   },
@@ -8643,6 +8659,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "pantages|2027-02-13|pinkmartini",
+   "venue_id": "pantages",
+   "title": "Pink Martini",
+   "date": "2027-02-13",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/pink-martini-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/pink-martini-2027"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "7th-st-entry|2027-02-13|quailp",
    "venue_id": "7th-st-entry",
    "title": "Quail P",
@@ -8851,6 +8883,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "target-center|2027-02-15|gretavanfleet",
+   "venue_id": "target-center",
+   "title": "Greta Van Fleet",
+   "date": "2027-02-15",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.targetcenter.com/events/detail/gretavanfleet",
+   "source_urls": [
+    "https://www.targetcenter.com/events/detail/gretavanfleet"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-02-16|workersplaytimetbs",
    "venue_id": "331-club",
    "title": "Worker’s Playtime TBS",
@@ -8944,6 +8992,22 @@
    "source_url": "https://first-avenue.com/event/2027-02-starbenders/",
    "source_urls": [
     "https://first-avenue.com/event/2027-02-starbenders/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "orpheum|2027-02-16|legendofkorrainconcert",
+   "venue_id": "orpheum",
+   "title": "THE LEGEND OF KORRA in Concert",
+   "date": "2027-02-16",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/the-legend-of-korra-in-concert-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/the-legend-of-korra-in-concert-2027"
    ],
    "is_demo": false
   },
@@ -9524,6 +9588,22 @@
    "source_url": "https://first-avenue.com/event/2027-02-elno/",
    "source_urls": [
     "https://first-avenue.com/event/2027-02-elno/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "pantages|2027-02-20|kathymattea",
+   "venue_id": "pantages",
+   "title": "Kathy Mattea",
+   "date": "2027-02-20",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/kathy-mattea-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/kathy-mattea-2027"
    ],
    "is_demo": false
   },
@@ -10507,6 +10587,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "pantages|2027-02-28|eastpointersandlunasa",
+   "venue_id": "pantages",
+   "title": "The East Pointers and Lúnasa",
+   "date": "2027-02-28",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/the-east-pointers-and-lunasa-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/the-east-pointers-and-lunasa-2027"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "7th-st-entry|2027-02-28|youthfountain",
    "venue_id": "7th-st-entry",
    "title": "Youth Fountain",
@@ -10743,6 +10839,22 @@
    "source_url": "https://www.facebook.com/bossopoetrycompany?mibextid=LQQJ4d",
    "source_urls": [
     "https://www.facebook.com/bossopoetrycompany?mibextid=LQQJ4d"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "orpheum|2027-03-03|legacyapinkfloydshowperformedbytheharrywatersband",
+   "venue_id": "orpheum",
+   "title": "Roger Waters Presents LEGACY - A Pink Floyd Show Performed by the Harry Waters Band",
+   "date": "2027-03-03",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/roger-waters-presents-legacy-a-pink-floyd-show-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/roger-waters-presents-legacy-a-pink-floyd-show-2027"
    ],
    "is_demo": false
   },
@@ -11596,6 +11708,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "target-center|2027-03-12|jheneaiko",
+   "venue_id": "target-center",
+   "title": "Jhené Aiko",
+   "date": "2027-03-12",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.targetcenter.com/events/detail/jhene-aiko",
+   "source_urls": [
+    "https://www.targetcenter.com/events/detail/jhene-aiko"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "ordway|2027-03-12|mozartslinzsymphony",
    "venue_id": "ordway",
    "title": "Mozart’s Linz Symphony with Tabea Zimmermann",
@@ -12170,6 +12298,22 @@
    "source_url": "https://first-avenue.com/event/2027-03-danielle-ponder/",
    "source_urls": [
     "https://first-avenue.com/event/2027-03-danielle-ponder/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "grand-casino-arena|2027-03-17|niallhoran",
+   "venue_id": "grand-casino-arena",
+   "title": "Niall Horan",
+   "date": "2027-03-17",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.grandcasinoarena.com/events/detail/niall-horan-2027",
+   "source_urls": [
+    "https://www.grandcasinoarena.com/events/detail/niall-horan-2027"
    ],
    "is_demo": false
   },
@@ -13007,6 +13151,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "target-center|2027-03-27|defleppardandgoogoodolls",
+   "venue_id": "target-center",
+   "title": "Def Leppard and Goo Goo Dolls",
+   "date": "2027-03-27",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.targetcenter.com/events/detail/defleppardandgoogoodolls",
+   "source_urls": [
+    "https://www.targetcenter.com/events/detail/defleppardandgoogoodolls"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "first-avenue|2027-03-27|goldieboutilier",
    "venue_id": "first-avenue",
    "title": "Goldie Boutilier",
@@ -13259,6 +13419,22 @@
    "source_url": "https://first-avenue.com/event/2027-03-hurray-for-the-riff-raff/",
    "source_urls": [
     "https://first-avenue.com/event/2027-03-hurray-for-the-riff-raff/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "grand-casino-arena|2027-03-30|nickelback",
+   "venue_id": "grand-casino-arena",
+   "title": "Nickelback",
+   "date": "2027-03-30",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.grandcasinoarena.com/events/detail/nickelback-2027",
+   "source_urls": [
+    "https://www.grandcasinoarena.com/events/detail/nickelback-2027"
    ],
    "is_demo": false
   },
@@ -13887,6 +14063,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "pantages|2027-04-09|robertcrayband",
+   "venue_id": "pantages",
+   "title": "The Robert Cray Band",
+   "date": "2027-04-09",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/the-robert-cray-band-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/the-robert-cray-band-2027"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "cedar|2027-04-10|recomposingamerica",
    "venue_id": "cedar",
    "title": "American Composers Forum presents Recomposing America featuring WHITEBOYSUMMER",
@@ -13931,6 +14123,22 @@
    "source_url": "https://first-avenue.com/event/2027-04-lily-seabird/",
    "source_urls": [
     "https://first-avenue.com/event/2027-04-lily-seabird/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "us-bank-stadium|2027-04-10|lukecombs",
+   "venue_id": "us-bank-stadium",
+   "title": "Luke Combs",
+   "date": "2027-04-10",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.usbankstadium.com/events/detail/luke-combs-1",
+   "source_urls": [
+    "https://www.usbankstadium.com/events/detail/luke-combs-1"
    ],
    "is_demo": false
   },
@@ -14591,6 +14799,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "target-center|2027-04-24|josiahqueen",
+   "venue_id": "target-center",
+   "title": "Josiah Queen",
+   "date": "2027-04-24",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.targetcenter.com/events/detail/josiahqueen",
+   "source_urls": [
+    "https://www.targetcenter.com/events/detail/josiahqueen"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "pillar-forum|2027-04-24|trellis",
    "venue_id": "pillar-forum",
    "title": "Trellis",
@@ -14687,6 +14911,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "us-bank-stadium|2027-04-28|zachbryan",
+   "venue_id": "us-bank-stadium",
+   "title": "Zach Bryan",
+   "date": "2027-04-28",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.usbankstadium.com/events/detail/zach-bryan-1",
+   "source_urls": [
+    "https://www.usbankstadium.com/events/detail/zach-bryan-1"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "first-avenue|2027-04-29|bigxthaplug",
    "venue_id": "first-avenue",
    "title": "BigXthaPlug",
@@ -14699,6 +14939,22 @@
    "source_url": "https://first-avenue.com/event/2027-04-bigxthaplug/",
    "source_urls": [
     "https://first-avenue.com/event/2027-04-bigxthaplug/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "grand-casino-arena|2027-04-29|calvinharris",
+   "venue_id": "grand-casino-arena",
+   "title": "Calvin Harris",
+   "date": "2027-04-29",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.grandcasinoarena.com/events/detail/calvin-harris",
+   "source_urls": [
+    "https://www.grandcasinoarena.com/events/detail/calvin-harris"
    ],
    "is_demo": false
   },
@@ -15295,6 +15551,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "grand-casino-arena|2027-05-14|queensofthestoneage",
+   "venue_id": "grand-casino-arena",
+   "title": "Queens of the Stone Age",
+   "date": "2027-05-14",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.grandcasinoarena.com/events/detail/queens-of-the-stone-age",
+   "source_urls": [
+    "https://www.grandcasinoarena.com/events/detail/queens-of-the-stone-age"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "green-room|2027-05-15|discolandabbadaytimeparty",
    "venue_id": "green-room",
    "title": "Discoland: ABBA Daytime Party",
@@ -15339,6 +15611,22 @@
    "source_url": "https://first-avenue.com/event/2027-05-cg5/",
    "source_urls": [
     "https://first-avenue.com/event/2027-05-cg5/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "pantages|2027-05-15|justinhaywardlovelytoseeyou",
+   "venue_id": "pantages",
+   "title": "Justin Hayward - Lovely to See You",
+   "date": "2027-05-15",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://hennepinarts.org/events/justin-hayward-2027",
+   "source_urls": [
+    "https://hennepinarts.org/events/justin-hayward-2027"
    ],
    "is_demo": false
   },
@@ -15435,6 +15723,22 @@
    "source_url": "https://first-avenue.com/event/2027-05-angus-julia-stone/",
    "source_urls": [
     "https://first-avenue.com/event/2027-05-angus-julia-stone/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "us-bank-stadium|2027-05-22|kennychesney",
+   "venue_id": "us-bank-stadium",
+   "title": "Kenny Chesney",
+   "date": "2027-05-22",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.usbankstadium.com/events/detail/kenny-chesney-2027",
+   "source_urls": [
+    "https://www.usbankstadium.com/events/detail/kenny-chesney-2027"
    ],
    "is_demo": false
   },
@@ -15723,38 +16027,6 @@
    "source_url": "https://link.dice.fm/G93d475e274e?pid=6af4c91f",
    "source_urls": [
     "https://link.dice.fm/G93d475e274e?pid=6af4c91f"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "state-fair-grandstand|2027-08-31|baileyzimmerman",
-   "venue_id": "state-fair-grandstand",
-   "title": "Bailey Zimmerman",
-   "date": "2027-08-31",
-   "time": "19:00",
-   "price": "$48 - $91.40",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.mnstatefair.org/grandstand/bailey-zimmerman",
-   "source_urls": [
-    "https://www.mnstatefair.org/grandstand/bailey-zimmerman"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "state-fair-grandstand|2027-09-02|gabrielfluffyiglesiaslive",
-   "venue_id": "state-fair-grandstand",
-   "title": "Gabriel \"Fluffy\" Iglesias Live",
-   "date": "2027-09-02",
-   "time": "19:00",
-   "price": "$37 - $70.90",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.mnstatefair.org/grandstand/gabriel-fluffy-iglesias-live",
-   "source_urls": [
-    "https://www.mnstatefair.org/grandstand/gabriel-fluffy-iglesias-live"
    ],
    "is_demo": false
   }
