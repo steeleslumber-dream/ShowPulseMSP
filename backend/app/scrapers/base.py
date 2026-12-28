@@ -119,17 +119,26 @@ def parse_with_llm(venue: Venue, html: str) -> list[dict]:
     return events
 
 
+_PAGES: dict[str, str] = {}  # one run: several venues share one calendar
+
+
+def _cached(url: str) -> str:
+    if url not in _PAGES:
+        _PAGES[url] = fetch(url)
+    return _PAGES[url]
+
+
 def scrape(venue: Venue, render: bool = False, use_llm: bool = True) -> list[dict]:
-    html = fetch(venue.calendar_url, render)
-    if venue.id in sites.READERS:
-        events = sites.read(venue, html)
-        for url in sites.next_pages(venue, html):
-            try:
-                events += sites.read(venue, fetch(url))
-            except (httpx.HTTPError, PermissionError):
-                break  # keep what the earlier pages gave
-    else:
-        events = parse_jsonld(venue, html)
+    url = sites.FEEDS.get(venue.id, venue.calendar_url)
+    html = fetch(url, render) if render else _cached(url)
+    parse = sites.read if venue.id in sites.READERS or venue.id in sites.FEEDS else parse_jsonld
+    events = parse(venue, html)
+    for url in sites.next_pages(venue, html):
+        try:
+            events += parse(venue, _cached(url))
+        except (httpx.HTTPError, PermissionError):
+            continue  # keep what the other pages gave
+    events = sites.keep(venue, events)
     if not events and use_llm:  # site changed, or no reader: optional paid fallback
         events = parse_with_llm(venue, html)
     return events
