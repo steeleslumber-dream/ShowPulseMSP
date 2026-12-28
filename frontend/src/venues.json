@@ -1,0 +1,178 @@
+[
+ {
+  "id": "armory",
+  "name": "The Armory"
+ },
+ {
+  "id": "orpheum",
+  "name": "Orpheum Theatre"
+ },
+ {
+  "id": "fillmore",
+  "name": "The Fillmore Minneapolis"
+ },
+ {
+  "id": "first-avenue",
+  "name": "First Avenue (Mainroom)"
+ },
+ {
+  "id": "orchestra-hall",
+  "name": "Orchestra Hall"
+ },
+ {
+  "id": "pantages",
+  "name": "Pantages Theatre"
+ },
+ {
+  "id": "cabooze",
+  "name": "The Cabooze"
+ },
+ {
+  "id": "fine-line",
+  "name": "Fine Line"
+ },
+ {
+  "id": "cedar",
+  "name": "The Cedar Cultural Center"
+ },
+ {
+  "id": "varsity",
+  "name": "Varsity Theater"
+ },
+ {
+  "id": "hook-and-ladder",
+  "name": "Hook & Ladder Theater"
+ },
+ {
+  "id": "green-room",
+  "name": "Green Room"
+ },
+ {
+  "id": "dakota",
+  "name": "Dakota Jazz Club"
+ },
+ {
+  "id": "icehouse",
+  "name": "Icehouse"
+ },
+ {
+  "id": "7th-st-entry",
+  "name": "7th St Entry"
+ },
+ {
+  "id": "underground",
+  "name": "Underground Music Venue"
+ },
+ {
+  "id": "331-club",
+  "name": "331 Club"
+ },
+ {
+  "id": "sisyphus",
+  "name": "Sisyphus Brewing"
+ },
+ {
+  "id": "grand-casino-arena",
+  "name": "Grand Casino Arena"
+ },
+ {
+  "id": "state-fair-grandstand",
+  "name": "Minnesota State Fair Grandstand"
+ },
+ {
+  "id": "roy-wilkins",
+  "name": "Roy Wilkins Auditorium"
+ },
+ {
+  "id": "palace",
+  "name": "Palace Theatre"
+ },
+ {
+  "id": "ordway",
+  "name": "Ordway Music Theatre"
+ },
+ {
+  "id": "oshaughnessy",
+  "name": "The O'Shaughnessy"
+ },
+ {
+  "id": "fitzgerald",
+  "name": "Fitzgerald Theater"
+ },
+ {
+  "id": "turf-club",
+  "name": "Turf Club"
+ },
+ {
+  "id": "amsterdam",
+  "name": "Amsterdam Bar & Hall"
+ },
+ {
+  "id": "mn-music-cafe",
+  "name": "Minnesota Music Cafe"
+ },
+ {
+  "id": "white-squirrel",
+  "name": "White Squirrel Bar"
+ },
+ {
+  "id": "metronome",
+  "name": "MetroNOME Brewery"
+ },
+ {
+  "id": "meritage",
+  "name": "Meritage Underground: The Pearl & Salon"
+ },
+ {
+  "id": "landmark-center",
+  "name": "Landmark Center"
+ },
+ {
+  "id": "crooners",
+  "name": "Crooners Supper Club"
+ },
+ {
+  "id": "cloudland",
+  "name": "Cloudland"
+ },
+ {
+  "id": "zhora-darling",
+  "name": "Zhora Darling"
+ },
+ {
+  "id": "pillar-forum",
+  "name": "Pillar Forum"
+ },
+ {
+  "id": "driftwood",
+  "name": "Driftwood Char Bar"
+ },
+ {
+  "id": "memory-lanes",
+  "name": "Memory Lanes"
+ },
+ {
+  "id": "bunkers",
+  "name": "Bunker's Music Bar & Grill"
+ },
+ {
+  "id": "berlin",
+  "name": "Berlin"
+ },
+ {
+  "id": "merlins-rest",
+  "name": "Merlin's Rest Pub"
+ },
+ {
+  "id": "the-loft",
+  "name": "The Loft (at Skyway Theatre)"
+ },
+ {
+  "id": "caydence",
+  "name": "Caydence Records & Coffee"
+ },
+ {
+  "id": "clown-lounge",
+  "name": "Clown Lounge (at Turf Club)"
+ }
+]
