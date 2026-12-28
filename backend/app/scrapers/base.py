@@ -3,10 +3,12 @@
 Order tried: the venue's reader in sites.py, or schema.org JSON-LD (both free) -> LLM reading the page
 text, only if those find nothing and ANTHROPIC_API_KEY is set.
 """
+import base64
 import json
+import os
 import re
-from datetime import datetime
-from urllib.parse import urljoin, urlsplit
+from datetime import datetime, timedelta
+from urllib.parse import quote, urljoin, urlsplit
 from urllib.robotparser import RobotFileParser
 
 import httpx
@@ -153,7 +155,25 @@ def _cached(url: str, render: bool = False) -> str:
     return _PAGES[url, render]
 
 
+def google_calendar(calendar_id: str) -> list[dict]:
+    """The next six months of a public Google Calendar, repeats expanded. Needs a free API key."""
+    key = os.getenv("GOOGLE_API_KEY")
+    if not key:
+        raise PermissionError("GOOGLE_API_KEY is not set")
+    now = datetime.now(PACIFIC)
+    params = {"singleEvents": "true", "orderBy": "startTime", "maxResults": 250,
+              "timeMin": now.replace(hour=0, minute=0, second=0, microsecond=0).isoformat(),
+              "timeMax": (now + timedelta(days=180)).isoformat()}
+    response = httpx.get(f"https://www.googleapis.com/calendar/v3/calendars/{quote(calendar_id)}/events",
+                         params=params, headers={"X-goog-api-key": key, "User-Agent": USER_AGENT}, timeout=30)
+    response.raise_for_status()  # the key travels in a header, so it never appears in error messages
+    return response.json().get("items", [])
+
+
 def scrape(venue: Venue, render: bool = False, use_llm: bool = True) -> list[dict]:
+    if venue.id in sites.GOOGLE_CALENDARS:
+        calendar_id = base64.b64decode(sites.GOOGLE_CALENDARS[venue.id]).decode()
+        return sites.google_events(venue, google_calendar(calendar_id))
     if venue.id in sites.CLICK:
         html = browse(venue.calendar_url, sites.CLICK[venue.id])
     else:

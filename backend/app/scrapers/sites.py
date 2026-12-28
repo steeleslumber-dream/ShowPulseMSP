@@ -291,6 +291,28 @@ READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": 
 CLICK = {"grand-casino-arena": "Concerts", "target-center": "Concerts", "us-bank-stadium": None}
 
 
+# Venues whose calendar is a public Google Calendar, read through Google's official API
+GOOGLE_CALENDARS = {
+    "driftwood": "N2JlNTYzYTQ1ZGY3ZDQ2MGIzZTAyN2Q3YTkwODYyYTNjM2U4NzIwYTEzNjE4Y2VlZTQ2ZjYyZGQ0MzgwODQyMEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t",
+}
+
+
+def google_events(venue, items: list[dict]) -> list[dict]:
+    out = []
+    for item in items:
+        title = (item.get("summary") or "").strip()
+        start = item.get("start", {})
+        day, clock = start.get("date"), None
+        if "dateTime" in start:
+            when = datetime.fromisoformat(start["dateTime"].replace("Z", "+00:00")).astimezone(PACIFIC)
+            day, clock = when.date().isoformat(), when.strftime("%H:%M")
+        if item.get("status") != "cancelled" and "closed" not in title.lower():
+            found = event(venue, title, day, clock)
+            if found:
+                out.append(found)
+    return out
+
+
 def keep(venue, events: list[dict]) -> list[dict]:
     if venue.id == "landmark-center":  # mostly talks and tours; keep the music
         return [e for e in events if re.search(r"concert|music|jazz|choir|chorus|orchestra|quartet|recital|sing", e["title"], re.I)]

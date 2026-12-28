@@ -42,6 +42,7 @@ jobs:
         if: github.event_name != 'push' && !inputs.post_url
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
         run: |
           pip install playwright && playwright install --with-deps chromium
           cd backend && python export.py
