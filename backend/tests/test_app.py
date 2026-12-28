@@ -38,7 +38,7 @@ def client(repo, monkeypatch):
 def test_all_venues_and_aliases():
     assert len(VENUES) == 44
     assert resolve_venue("7th Street Entry").id == "7th-st-entry"
-    assert resolve_venue("Dantes").id == "amsterdam"
+    assert resolve_venue("Bunkers").id == "bunkers"
     assert resolve_venue("Moda Center") is None
 
 

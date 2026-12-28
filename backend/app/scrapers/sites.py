@@ -76,7 +76,7 @@ def etix_cards(venue, soup):
     for n in soup.select(".event__item, .event-wrapper, .event.event--card-style, .event.event--list-style"):
         meta = n.select_one('meta[itemprop="startDate"]')
         clock = None
-        if meta:  # "+00:00" on these pages is really Portland wall time
+        if meta:  # "+00:00" on these pages is really local wall time
             day, clock = meta["content"][:10], meta["content"][11:16]
         else:
             day = parse_date(text_of(n, ".event-date--full") or text_of(n, "h5"))
