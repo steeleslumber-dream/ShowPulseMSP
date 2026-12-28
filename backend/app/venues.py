@@ -1,4 +1,4 @@
-"""The 46 tracked venues. `aliases` map scraper/social spellings onto one id.
+"""The 47 tracked venues. `aliases` map scraper/social spellings onto one id.
 `calendar_url` is where the scraper looks; check each one on first run (see README)."""
 import re
 import unicodedata
@@ -16,6 +16,7 @@ class Venue:
 VENUES: tuple[Venue, ...] = (
     Venue('target-center', 'Target Center', 'https://www.targetcenter.com/events', ()),
     Venue('us-bank-stadium', 'U.S. Bank Stadium', 'https://www.usbankstadium.com/events', ('us bank stadium',)),
+    Venue('eagles-34', 'Eagles 34', 'https://www.eagles34.org/events-entertainment.html', ('eagles', 'eagles club 34')),
     Venue('armory', 'The Armory', 'https://first-avenue.com/shows/', ('armory',)),
     Venue('orpheum', 'Orpheum Theatre', 'https://hennepinarts.org/events?refinementList%5Bgenre%5D%5B0%5D=Concert', ('orpheum theater', 'orpheum')),
     Venue('fillmore', 'The Fillmore Minneapolis', 'https://www.fillmoreminneapolis.com/shows', ('fillmore',)),

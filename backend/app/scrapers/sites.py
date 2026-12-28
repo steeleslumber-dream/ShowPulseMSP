@@ -1,4 +1,5 @@
 """Free per-site readers (no LLM). Venues that share a website platform share a reader."""
+import base64
 import json
 import re
 from datetime import date, datetime, timedelta
@@ -294,6 +295,7 @@ CLICK = {"grand-casino-arena": "Concerts", "target-center": "Concerts", "us-bank
 # Venues whose calendar is a public Google Calendar, read through Google's official API
 GOOGLE_CALENDARS = {
     "driftwood": "N2JlNTYzYTQ1ZGY3ZDQ2MGIzZTAyN2Q3YTkwODYyYTNjM2U4NzIwYTEzNjE4Y2VlZTQ2ZjYyZGQ0MzgwODQyMEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t",
+    "eagles-34": base64.b64encode(b"aerie34trustee@gmail.com").decode(),
 }
 
 
@@ -306,7 +308,11 @@ def google_events(venue, items: list[dict]) -> list[dict]:
         if "dateTime" in start:
             when = datetime.fromisoformat(start["dateTime"].replace("Z", "+00:00")).astimezone(PACIFIC)
             day, clock = when.date().isoformat(), when.strftime("%H:%M")
-        if item.get("status") != "cancelled" and "closed" not in title.lower():
+        if venue.id == "driftwood":  # titles often lead with the hour: "7:00 Trio", "9/Band"
+            hour = re.match(r"(\d{1,2})(?::(\d\d))?\s*(?:/|\s)\s*(?=\D)", title)
+            if hour and 1 <= int(hour[1]) <= 11:
+                clock, title = f"{int(hour[1]) + 12}:{hour[2] or '00'}", title[hour.end():].strip()
+        if item.get("status") != "cancelled" and "closed" not in title.lower() and title.lower() != "open":
             found = event(venue, title, day, clock)
             if found:
                 out.append(found)
