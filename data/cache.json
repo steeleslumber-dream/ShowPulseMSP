@@ -1,0 +1,2726 @@
+{
+ "artists": {
+  "1940ssongbook": {
+   "apple": null,
+   "genre": null
+  },
+  "2hollis": {
+   "apple": "https://music.apple.com/us/artist/2hollis/1535847112",
+   "genre": "Hip-Hop & R&B"
+  },
+  "2ndshowaddedemmasmith": {
+   "apple": null,
+   "genre": null
+  },
+  "70smagicsunshineband": {
+   "apple": null,
+   "genre": null
+  },
+  "abstentions": {
+   "apple": null,
+   "genre": null
+  },
+  "accidentclearinghouse": {
+   "apple": "https://music.apple.com/us/artist/accident-clearinghouse/1650848187",
+   "genre": "Folk & Country"
+  },
+  "acharliebrownchristmas": {
+   "apple": null,
+   "genre": null
+  },
+  "actionduo": {
+   "apple": "https://music.apple.com/us/artist/action-duo/1172655457",
+   "genre": "Pop"
+  },
+  "adambrandt": {
+   "apple": "https://music.apple.com/us/artist/adam-brandt/1502309802",
+   "genre": "Folk & Country"
+  },
+  "admiralfox": {
+   "apple": "https://music.apple.com/us/artist/admiral-fox/1344444149",
+   "genre": "Indie & Alternative"
+  },
+  "adriennunez": {
+   "apple": "https://music.apple.com/us/artist/adrien-nunez/1760749583",
+   "genre": "Folk & Country"
+  },
+  "ahollyjollyholiday": {
+   "apple": null,
+   "genre": null
+  },
+  "aholyplacetobe": {
+   "apple": null,
+   "genre": null
+  },
+  "akirayamaoka": {
+   "apple": "https://music.apple.com/us/artist/akira-yamaoka/262028864",
+   "genre": null
+  },
+  "albertlee": {
+   "apple": "https://music.apple.com/us/artist/albert-lee/479273",
+   "genre": "Rock"
+  },
+  "aleladiane": {
+   "apple": "https://music.apple.com/us/artist/alela-diane/207085468",
+   "genre": "Folk & Country"
+  },
+  "alexcameron": {
+   "apple": "https://music.apple.com/us/artist/alex-cameron/305609747",
+   "genre": "Indie & Alternative"
+  },
+  "alexrossi": {
+   "apple": "https://music.apple.com/us/artist/alex-rossi/1569173827",
+   "genre": "Jazz & Blues"
+  },
+  "alexsampson": {
+   "apple": "https://music.apple.com/us/artist/alex-sampson/1486112083",
+   "genre": "Pop"
+  },
+  "alfiejukes": {
+   "apple": "https://music.apple.com/us/artist/alfie-jukes/1593862264",
+   "genre": "Pop"
+  },
+  "allsweetthings": {
+   "apple": null,
+   "genre": null
+  },
+  "alltomorrowspetty": {
+   "apple": null,
+   "genre": null
+  },
+  "altan": {
+   "apple": "https://music.apple.com/us/artist/altan/652048",
+   "genre": "World & Latin"
+  },
+  "altbloomanddoublecamp": {
+   "apple": null,
+   "genre": null
+  },
+  "amberautry": {
+   "apple": null,
+   "genre": null
+  },
+  "anacousticevening": {
+   "apple": null,
+   "genre": null
+  },
+  "andrewbradyplaysmozartsbassoonconcerto": {
+   "apple": null,
+   "genre": null
+  },
+  "anevening": {
+   "apple": null,
+   "genre": null
+  },
+  "aneveningofintimatejazz": {
+   "apple": null,
+   "genre": null
+  },
+  "aneveningofjamestaylor": {
+   "apple": null,
+   "genre": null
+  },
+  "angusandjuliastone": {
+   "apple": "https://music.apple.com/us/artist/angus-julia-stone/169843517",
+   "genre": "Folk & Country"
+  },
+  "annashoemaker": {
+   "apple": "https://music.apple.com/us/artist/anna-shoemaker/669720017",
+   "genre": "Pop"
+  },
+  "anniehumphrey": {
+   "apple": "https://music.apple.com/us/artist/annie-humphrey/151649599",
+   "genre": "Folk & Country"
+  },
+  "antjeduvekotanddavidberkeley": {
+   "apple": null,
+   "genre": null
+  },
+  "antoniorey": {
+   "apple": "https://music.apple.com/us/artist/antonio-rey/41906970",
+   "genre": "Rock"
+  },
+  "ashe": {
+   "apple": "https://music.apple.com/us/artist/ashe/1234718215",
+   "genre": "Indie & Alternative"
+  },
+  "asinatravalentine": {
+   "apple": null,
+   "genre": null
+  },
+  "atmosphere": {
+   "apple": "https://music.apple.com/us/artist/atmosphere/2556490",
+   "genre": "Hip-Hop & R&B"
+  },
+  "auborybugg": {
+   "apple": "https://music.apple.com/us/artist/aubory-bugg/1679692459",
+   "genre": "Folk & Country"
+  },
+  "audreyq": {
+   "apple": "https://music.apple.com/us/artist/audrey-q/1002091699",
+   "genre": "Pop"
+  },
+  "augustana": {
+   "apple": "https://music.apple.com/us/artist/augustana/62450480",
+   "genre": "Rock"
+  },
+  "aureliovoltaire": {
+   "apple": "https://music.apple.com/us/artist/aurelio-voltaire/2066186",
+   "genre": "Indie & Alternative"
+  },
+  "averybarryevening": {
+   "apple": null,
+   "genre": null
+  },
+  "avishaicohenbigvicious": {
+   "apple": null,
+   "genre": null
+  },
+  "avishaicohentrio": {
+   "apple": null,
+   "genre": null
+  },
+  "babesincanyon": {
+   "apple": "https://music.apple.com/us/artist/babes-in-canyon/1606849819",
+   "genre": "Folk & Country"
+  },
+  "babybugs": {
+   "apple": "https://music.apple.com/us/artist/baby-bugs/1551794879",
+   "genre": "Indie & Alternative"
+  },
+  "babytron": {
+   "apple": "https://music.apple.com/us/artist/babytron/1473692829",
+   "genre": "Hip-Hop & R&B"
+  },
+  "backalley": {
+   "apple": "https://music.apple.com/us/artist/the-back-alley/1679998324",
+   "genre": "Rock"
+  },
+  "backfires": {
+   "apple": "https://music.apple.com/us/artist/the-backfires/1532651819",
+   "genre": "Rock"
+  },
+  "badgirlsclub": {
+   "apple": "https://music.apple.com/us/artist/badgirlsclub/1600979238",
+   "genre": "Punk"
+  },
+  "badplusfarewelltourfinale": {
+   "apple": null,
+   "genre": null
+  },
+  "baileyrp": {
+   "apple": "https://music.apple.com/us/artist/baileyrp/1188213410",
+   "genre": "Pop"
+  },
+  "baileyzimmerman": {
+   "apple": "https://music.apple.com/us/artist/bailey-zimmerman/1551033783",
+   "genre": "Folk & Country"
+  },
+  "barelytrevlive": {
+   "apple": null,
+   "genre": null
+  },
+  "bayaan": {
+   "apple": "https://music.apple.com/us/artist/bayaan/1450934782",
+   "genre": "Pop"
+  },
+  "beachbunny": {
+   "apple": "https://music.apple.com/us/artist/beach-bunny/1147783278",
+   "genre": "Indie & Alternative"
+  },
+  "beirut": {
+   "apple": "https://music.apple.com/us/artist/beirut/139266387",
+   "genre": "Indie & Alternative"
+  },
+  "belfastcowboys": {
+   "apple": "https://music.apple.com/us/artist/the-belfast-cowboys/301282172",
+   "genre": "Rock"
+  },
+  "bennyeverettandthebestintentions": {
+   "apple": null,
+   "genre": null
+  },
+  "benvogelthemigration": {
+   "apple": null,
+   "genre": null
+  },
+  "beyondcreation": {
+   "apple": "https://music.apple.com/us/artist/beyond-creation/431171265",
+   "genre": "Metal"
+  },
+  "big70ssingalong": {
+   "apple": null,
+   "genre": null
+  },
+  "bigrichard": {
+   "apple": "https://music.apple.com/us/artist/big-richard/1609550687",
+   "genre": "Folk & Country"
+  },
+  "bigxthaplug": {
+   "apple": "https://music.apple.com/us/artist/bigxthaplug/1482508209",
+   "genre": "Hip-Hop & R&B"
+  },
+  "bizhiki": {
+   "apple": "https://music.apple.com/us/artist/bizhiki/1740815856",
+   "genre": "Indie & Alternative"
+  },
+  "bomjaversary": {
+   "apple": null,
+   "genre": null
+  },
+  "boosterpack": {
+   "apple": "https://music.apple.com/us/artist/booster-pack/1872865609",
+   "genre": "Rock"
+  },
+  "boredteachers": {
+   "apple": null,
+   "genre": null
+  },
+  "bostaloch": {
+   "apple": "https://music.apple.com/us/artist/bo-staloch/1698048247",
+   "genre": "Folk & Country"
+  },
+  "boythrob": {
+   "apple": "https://music.apple.com/us/artist/boy-throb/1858762551",
+   "genre": "Pop"
+  },
+  "braymores": {
+   "apple": "https://music.apple.com/us/artist/the-braymores/1686649595",
+   "genre": "Indie & Alternative"
+  },
+  "brightyoungthings": {
+   "apple": "https://music.apple.com/us/artist/bright-young-things/1798887223",
+   "genre": "Indie & Alternative"
+  },
+  "brittanydavisandblackthunder": {
+   "apple": null,
+   "genre": null
+  },
+  "brokenbythescream": {
+   "apple": "https://music.apple.com/us/artist/broken-by-the-scream/1358578752",
+   "genre": "Rock"
+  },
+  "brookealexx": {
+   "apple": "https://music.apple.com/us/artist/brooke-alexx/870557676",
+   "genre": "Pop"
+  },
+  "bryanandrews": {
+   "apple": "https://music.apple.com/us/artist/bryan-andrews/263806442",
+   "genre": "Folk & Country"
+  },
+  "brye": {
+   "apple": "https://music.apple.com/us/artist/brye/898404719",
+   "genre": "Indie & Alternative"
+  },
+  "buffalotrafficjam": {
+   "apple": "https://music.apple.com/us/artist/buffalo-traffic-jam/1744636210",
+   "genre": "Folk & Country"
+  },
+  "cactusblossoms": {
+   "apple": "https://music.apple.com/us/artist/the-cactus-blossoms/514753852",
+   "genre": "Folk & Country"
+  },
+  "cafeaccordionorchestra": {
+   "apple": "https://music.apple.com/us/artist/cafe-accordion-orchestra/253977175",
+   "genre": "World & Latin"
+  },
+  "callitoff": {
+   "apple": "https://music.apple.com/us/artist/call-it-off/701459996",
+   "genre": "Rock"
+  },
+  "callmefritz": {
+   "apple": "https://music.apple.com/us/artist/call-me-fritz/1759290790",
+   "genre": "Rock"
+  },
+  "carolinerose": {
+   "apple": "https://music.apple.com/us/artist/caroline-rose/436333749",
+   "genre": "Indie & Alternative"
+  },
+  "carpelhurtadokaviraj": {
+   "apple": null,
+   "genre": null
+  },
+  "carsieblanton": {
+   "apple": "https://music.apple.com/us/artist/carsie-blanton/125056352",
+   "genre": "Folk & Country"
+  },
+  "celebrationofjohncoltranebyredplanet": {
+   "apple": null,
+   "genre": null
+  },
+  "celticboogie": {
+   "apple": null,
+   "genre": null
+  },
+  "chalant": {
+   "apple": "https://music.apple.com/us/artist/chalant/1861316257",
+   "genre": "Electronic"
+  },
+  "chamber": {
+   "apple": "https://music.apple.com/us/artist/chamber/1470425407",
+   "genre": "Metal"
+  },
+  "chapterhouse": {
+   "apple": "https://music.apple.com/us/artist/chapterhouse/173417681",
+   "genre": "Indie & Alternative"
+  },
+  "charliehunterandellafeingold": {
+   "apple": null,
+   "genre": null
+  },
+  "charlieparr": {
+   "apple": "https://music.apple.com/us/artist/charlie-parr/120346141",
+   "genre": "Folk & Country"
+  },
+  "chaseandovation": {
+   "apple": null,
+   "genre": null
+  },
+  "chasingabbey": {
+   "apple": "https://music.apple.com/us/artist/chasing-abbey/1214387163",
+   "genre": "Electronic"
+  },
+  "chastitybrown": {
+   "apple": "https://music.apple.com/us/artist/chastity-brown/318601769",
+   "genre": "Folk & Country"
+  },
+  "cheapalache": {
+   "apple": "https://music.apple.com/us/artist/che-apalache/1262875118",
+   "genre": "Folk & Country"
+  },
+  "cherrypitopenjam": {
+   "apple": null,
+   "genre": null
+  },
+  "chrissipoland": {
+   "apple": "https://music.apple.com/us/artist/chrissi-poland/211544848",
+   "genre": "Pop"
+  },
+  "christmaspostmortem": {
+   "apple": null,
+   "genre": null
+  },
+  "chvrches": {
+   "apple": "https://music.apple.com/us/artist/chvrches/566867492",
+   "genre": "Indie & Alternative"
+  },
+  "clapyourhandssayyeah": {
+   "apple": "https://music.apple.com/us/artist/clap-your-hands-say-yeah/81899300",
+   "genre": "Indie & Alternative"
+  },
+  "clayfultonandthelostforty": {
+   "apple": "https://music.apple.com/us/artist/clay-fulton-the-lost-forty/1558285644",
+   "genre": "Rock"
+  },
+  "cleopatrick": {
+   "apple": "https://music.apple.com/us/artist/cleopatrick/1079055121",
+   "genre": "Indie & Alternative"
+  },
+  "cloehubbard": {
+   "apple": "https://music.apple.com/us/artist/clo%C4%93-hubbard/1491850524",
+   "genre": "Folk & Country"
+  },
+  "clutch": {
+   "apple": "https://music.apple.com/us/artist/clutch/154628",
+   "genre": "Rock"
+  },
+  "cntoclock": {
+   "apple": null,
+   "genre": null
+  },
+  "comehelpmaeminneapolis": {
+   "apple": null,
+   "genre": null
+  },
+  "commonplace": {
+   "apple": "https://music.apple.com/us/artist/the-common-place/631370621",
+   "genre": "Rock"
+  },
+  "cookers": {
+   "apple": "https://music.apple.com/us/artist/the-cookers/395810839",
+   "genre": "Jazz & Blues"
+  },
+  "cornelius": {
+   "apple": "https://music.apple.com/us/artist/cornelius/323179",
+   "genre": "Indie & Alternative"
+  },
+  "corywong": {
+   "apple": "https://music.apple.com/us/artist/cory-wong/1277188895",
+   "genre": "Hip-Hop & R&B"
+  },
+  "critterthing": {
+   "apple": "https://music.apple.com/us/artist/critterthing/1658916436",
+   "genre": "Rock"
+  },
+  "croweboysandgareth": {
+   "apple": null,
+   "genre": null
+  },
+  "cultmember": {
+   "apple": "https://music.apple.com/us/artist/cult-member/1295838518",
+   "genre": "Electronic"
+  },
+  "cursive": {
+   "apple": "https://music.apple.com/us/artist/cursive/150633966",
+   "genre": "Indie & Alternative"
+  },
+  "dakotaandersensingsjohnnyhartman": {
+   "apple": null,
+   "genre": null
+  },
+  "danandpeggyreeder": {
+   "apple": "https://music.apple.com/us/artist/dan-and-peggy-reeder/1572607258",
+   "genre": "Pop"
+  },
+  "dancininthedeadofwinter": {
+   "apple": null,
+   "genre": null
+  },
+  "danielleponder": {
+   "apple": "https://music.apple.com/us/artist/danielle-ponder/1487289675",
+   "genre": "Hip-Hop & R&B"
+  },
+  "danilopereztrio": {
+   "apple": null,
+   "genre": null
+  },
+  "danristromandthebigthrowdown": {
+   "apple": null,
+   "genre": null
+  },
+  "darlingside": {
+   "apple": "https://music.apple.com/us/artist/darlingside/254259212",
+   "genre": "Indie & Alternative"
+  },
+  "deadmanwinter": {
+   "apple": "https://music.apple.com/us/artist/dead-man-winter/362579777",
+   "genre": "Folk & Country"
+  },
+  "deathbyromy": {
+   "apple": "https://music.apple.com/us/artist/deathbyromy/1269402784",
+   "genre": "Indie & Alternative"
+  },
+  "deathfromabove1979": {
+   "apple": "https://music.apple.com/us/artist/death-from-above-1979/31683901",
+   "genre": "Indie & Alternative"
+  },
+  "debbrownandbrianz": {
+   "apple": null,
+   "genre": null
+  },
+  "delivery": {
+   "apple": "https://music.apple.com/us/artist/delivery/1554809108",
+   "genre": "Indie & Alternative"
+  },
+  "demitrirallisband": {
+   "apple": null,
+   "genre": null
+  },
+  "destroyboys": {
+   "apple": "https://music.apple.com/us/artist/destroy-boys/1202438410",
+   "genre": "Rock"
+  },
+  "dinosaurjr": {
+   "apple": "https://music.apple.com/us/artist/dinosaur-jr/509577",
+   "genre": "Indie & Alternative"
+  },
+  "dirtyprojectors": {
+   "apple": "https://music.apple.com/us/artist/dirty-projectors/42056970",
+   "genre": "Indie & Alternative"
+  },
+  "divka": {
+   "apple": "https://music.apple.com/us/artist/divka/1632908275",
+   "genre": "Electronic"
+  },
+  "djangomeetswes": {
+   "apple": null,
+   "genre": null
+  },
+  "docmeetsworld": {
+   "apple": null,
+   "genre": null
+  },
+  "dogpark": {
+   "apple": "https://music.apple.com/us/artist/dogpark/1710263796",
+   "genre": "Indie & Alternative"
+  },
+  "dollarstorecologne": {
+   "apple": "https://music.apple.com/us/artist/dollar-store-cologne/6838291129",
+   "genre": "Indie & Alternative"
+  },
+  "doomgong": {
+   "apple": "https://music.apple.com/us/artist/doom-gong/1640546596",
+   "genre": "Rock"
+  },
+  "drmamboscombo": {
+   "apple": null,
+   "genre": null
+  },
+  "dronenotdrones": {
+   "apple": null,
+   "genre": null
+  },
+  "dug": {
+   "apple": "https://music.apple.com/us/artist/dug/1571650756",
+   "genre": "Folk & Country"
+  },
+  "duocorda": {
+   "apple": null,
+   "genre": null
+  },
+  "duopleyel": {
+   "apple": "https://music.apple.com/us/artist/duo-pleyel/1500448937",
+   "genre": "Classical"
+  },
+  "dylansalferband": {
+   "apple": null,
+   "genre": null
+  },
+  "earlyeveningjazz": {
+   "apple": null,
+   "genre": null
+  },
+  "earth": {
+   "apple": "https://music.apple.com/us/artist/earth/3251807",
+   "genre": "Rock"
+  },
+  "earthtoeve": {
+   "apple": "https://music.apple.com/us/artist/earth-to-eve/1485905098",
+   "genre": "Pop"
+  },
+  "eddieandthegetaway": {
+   "apple": "https://music.apple.com/us/artist/eddie-and-the-getaway/1529710693",
+   "genre": "Folk & Country"
+  },
+  "elder": {
+   "apple": "https://music.apple.com/us/artist/elder/461077602",
+   "genre": "Rock"
+  },
+  "eldestdaughter": {
+   "apple": "https://music.apple.com/us/artist/eldest-daughter/1771974402",
+   "genre": "Indie & Alternative"
+  },
+  "eleganza": {
+   "apple": "https://music.apple.com/us/artist/eleganza/1525401062",
+   "genre": "Rock"
+  },
+  "elijah": {
+   "apple": "https://music.apple.com/us/artist/elijah/1625153459",
+   "genre": "Rock"
+  },
+  "elliebanke": {
+   "apple": "https://music.apple.com/us/artist/ellie-banke/1322824303",
+   "genre": "Pop"
+  },
+  "elno": {
+   "apple": "https://music.apple.com/us/artist/elno/1490468381",
+   "genre": "Electronic"
+  },
+  "emmalinelovesongsbystarlighttour": {
+   "apple": null,
+   "genre": null
+  },
+  "emmasmith": {
+   "apple": "https://music.apple.com/us/artist/emma-smith/1094994137",
+   "genre": "Jazz & Blues"
+  },
+  "ericjohanson": {
+   "apple": "https://music.apple.com/us/artist/eric-johanson/1292082026",
+   "genre": "Jazz & Blues"
+  },
+  "erinlivingstonanddalealexander": {
+   "apple": null,
+   "genre": null
+  },
+  "fabiolamendez": {
+   "apple": "https://music.apple.com/us/artist/fabiola-m%C3%A9ndez/1489791197",
+   "genre": "World & Latin"
+  },
+  "fabulousarmadillos": {
+   "apple": null,
+   "genre": null
+  },
+  "fakenames": {
+   "apple": "https://music.apple.com/us/artist/fake-names/1502542794",
+   "genre": "Indie & Alternative"
+  },
+  "fatedefiant": {
+   "apple": "https://music.apple.com/us/artist/fatedefiant/1836446188",
+   "genre": "Metal"
+  },
+  "felicebrothers": {
+   "apple": "https://music.apple.com/us/artist/the-felice-brothers/208118879",
+   "genre": "Rock"
+  },
+  "fennelily": {
+   "apple": "https://music.apple.com/us/artist/fenne-lily/1104287476",
+   "genre": "Indie & Alternative"
+  },
+  "finick": {
+   "apple": "https://music.apple.com/us/artist/finick/1693894724",
+   "genre": "Folk & Country"
+  },
+  "fionahayes": {
+   "apple": "https://music.apple.com/us/artist/fiona-hayes/1812720375",
+   "genre": "Indie & Alternative"
+  },
+  "firstavenuesbestnewbandsof2026": {
+   "apple": null,
+   "genre": null
+  },
+  "flaminohs": {
+   "apple": "https://music.apple.com/us/artist/flamin-ohs/127834742",
+   "genre": "Rock"
+  },
+  "forager": {
+   "apple": "https://music.apple.com/us/artist/forager/1586687484",
+   "genre": "Hip-Hop & R&B"
+  },
+  "forrestnolan": {
+   "apple": "https://music.apple.com/us/artist/forrest-nolan/1242535527",
+   "genre": "Pop"
+  },
+  "foyvance": {
+   "apple": "https://music.apple.com/us/artist/foy-vance/68235486",
+   "genre": "Folk & Country"
+  },
+  "franckvigroux": {
+   "apple": "https://music.apple.com/us/artist/franck-vigroux/139489784",
+   "genre": "Electronic"
+  },
+  "frankssandboxpremiere": {
+   "apple": null,
+   "genre": null
+  },
+  "freelabel": {
+   "apple": "https://music.apple.com/us/artist/the-free-label/1406225618",
+   "genre": "Pop"
+  },
+  "gabrielfluffyiglesiaslive": {
+   "apple": null,
+   "genre": null
+  },
+  "gabrieljacoby": {
+   "apple": "https://music.apple.com/us/artist/gabriel-jacoby/1610957262",
+   "genre": "Hip-Hop & R&B"
+  },
+  "gadan": {
+   "apple": "https://music.apple.com/us/artist/gadan/1613330852",
+   "genre": "Folk & Country"
+  },
+  "galdiveandrumgold": {
+   "apple": null,
+   "genre": null
+  },
+  "gamesweplay": {
+   "apple": "https://music.apple.com/us/artist/games-we-play/924630114",
+   "genre": "Rock"
+  },
+  "gangofyouths": {
+   "apple": "https://music.apple.com/us/artist/gang-of-youths/687934696",
+   "genre": "Indie & Alternative"
+  },
+  "garygulmans7thhour": {
+   "apple": null,
+   "genre": null
+  },
+  "garylouris": {
+   "apple": "https://music.apple.com/us/artist/gary-louris/1421382",
+   "genre": "Rock"
+  },
+  "gbleighton": {
+   "apple": "https://music.apple.com/us/artist/gb-leighton/41865555",
+   "genre": "Rock"
+  },
+  "georgemaurergroup": {
+   "apple": null,
+   "genre": null
+  },
+  "getdownservices": {
+   "apple": "https://music.apple.com/us/artist/getdown-services/1547195934",
+   "genre": "Indie & Alternative"
+  },
+  "gettheledout": {
+   "apple": null,
+   "genre": null
+  },
+  "ghosted": {
+   "apple": "https://music.apple.com/us/artist/ghosted/1368215469",
+   "genre": "Electronic"
+  },
+  "gilbertosullivan": {
+   "apple": "https://music.apple.com/us/artist/gilbert-osullivan/463410768",
+   "genre": "Pop"
+  },
+  "girlultra": {
+   "apple": "https://music.apple.com/us/artist/girl-ultra/1207957662",
+   "genre": "Indie & Alternative"
+  },
+  "glenrustlesreunionshow": {
+   "apple": null,
+   "genre": null
+  },
+  "gloveandspecialsauce": {
+   "apple": "https://music.apple.com/us/artist/g-love-special-sauce/1891784",
+   "genre": "Rock"
+  },
+  "goldieboutilier": {
+   "apple": "https://music.apple.com/us/artist/goldie-boutilier/1497564703",
+   "genre": "Indie & Alternative"
+  },
+  "goldingsbernsteinstewartorgantrio": {
+   "apple": null,
+   "genre": null
+  },
+  "goodthebadandthefunky": {
+   "apple": null,
+   "genre": null
+  },
+  "goyourownwayafleetwoodmacsingalong": {
+   "apple": null,
+   "genre": null
+  },
+  "gracepotterandthetrespassers": {
+   "apple": null,
+   "genre": null
+  },
+  "grandtheftafterdark": {
+   "apple": null,
+   "genre": null
+  },
+  "grantvague": {
+   "apple": "https://music.apple.com/us/artist/grant-vague/1810782190",
+   "genre": "Indie & Alternative"
+  },
+  "greenskybluegrass": {
+   "apple": "https://music.apple.com/us/artist/greensky-bluegrass/187258500",
+   "genre": "Rock"
+  },
+  "gregvolkeralbumrelease": {
+   "apple": null,
+   "genre": null
+  },
+  "groovyandethereal": {
+   "apple": null,
+   "genre": null
+  },
+  "gurriers": {
+   "apple": "https://music.apple.com/us/artist/gurriers/1582307686",
+   "genre": "Indie & Alternative"
+  },
+  "gusdapperton": {
+   "apple": "https://music.apple.com/us/artist/gus-dapperton/1083049158",
+   "genre": "Indie & Alternative"
+  },
+  "gweniferraymond": {
+   "apple": "https://music.apple.com/us/artist/gwenifer-raymond/1286279249",
+   "genre": "Folk & Country"
+  },
+  "gyedublayambolley": {
+   "apple": "https://music.apple.com/us/artist/gyedu-blay-ambolley/6667937",
+   "genre": null
+  },
+  "haidenhenderson": {
+   "apple": "https://music.apple.com/us/artist/haiden-henderson/1553587317",
+   "genre": "Pop"
+  },
+  "hamiltondeholandatrioplaysjobim": {
+   "apple": null,
+   "genre": null
+  },
+  "hanswilliams": {
+   "apple": "https://music.apple.com/us/artist/hans-williams/1368674949",
+   "genre": "Indie & Alternative"
+  },
+  "happy2year": {
+   "apple": null,
+   "genre": null
+  },
+  "harmonyarcade": {
+   "apple": null,
+   "genre": null
+  },
+  "hazlett": {
+   "apple": "https://music.apple.com/us/artist/hazlett/274443511",
+   "genre": "Folk & Country"
+  },
+  "heartlight": {
+   "apple": "https://music.apple.com/us/artist/heartlight/1774764998",
+   "genre": "Folk & Country"
+  },
+  "hellp": {
+   "apple": "https://music.apple.com/us/artist/the-hellp/1143680187",
+   "genre": "Electronic"
+  },
+  "hermanosgutierrez": {
+   "apple": "https://music.apple.com/us/artist/hermanos-guti%C3%A9rrez/1218012318",
+   "genre": "World & Latin"
+  },
+  "highandmighty": {
+   "apple": "https://music.apple.com/us/artist/the-high-mighty/19624855",
+   "genre": "Hip-Hop & R&B"
+  },
+  "highkings": {
+   "apple": "https://music.apple.com/us/artist/the-high-kings/273311795",
+   "genre": "Folk & Country"
+  },
+  "hipabduction": {
+   "apple": "https://music.apple.com/us/artist/the-hip-abduction/305403930",
+   "genre": "Indie & Alternative"
+  },
+  "hippocampus": {
+   "apple": "https://music.apple.com/us/artist/hippo-campus/920694238",
+   "genre": "Indie & Alternative"
+  },
+  "hipshaker": {
+   "apple": null,
+   "genre": null
+  },
+  "holidayatthedunsmorelodge": {
+   "apple": null,
+   "genre": null
+  },
+  "hollynear": {
+   "apple": "https://music.apple.com/us/artist/holly-near/2762958",
+   "genre": "Folk & Country"
+  },
+  "horseshoesandhandgrenades": {
+   "apple": "https://music.apple.com/us/artist/horseshoes-hand-grenades/540006135",
+   "genre": "Folk & Country"
+  },
+  "hotfreaks": {
+   "apple": "https://music.apple.com/us/artist/hot-freaks/475970550",
+   "genre": "Pop"
+  },
+  "houseofheavy": {
+   "apple": "https://music.apple.com/us/artist/house-of-heavy/299471461",
+   "genre": "Rock"
+  },
+  "hudsonfreeman": {
+   "apple": "https://music.apple.com/us/artist/hudson-freeman/1067869141",
+   "genre": "Indie & Alternative"
+  },
+  "hurrayfortheriffraff": {
+   "apple": "https://music.apple.com/us/artist/hurray-for-the-riff-raff/301631355",
+   "genre": "Indie & Alternative"
+  },
+  "indigenous": {
+   "apple": "https://music.apple.com/us/artist/indigenous/1973734",
+   "genre": "Rock"
+  },
+  "infidels": {
+   "apple": "https://music.apple.com/us/artist/infidels/135070424",
+   "genre": "Rock"
+  },
+  "internationalregaeallstars": {
+   "apple": null,
+   "genre": null
+  },
+  "internationalreggaeallstars": {
+   "apple": null,
+   "genre": null
+  },
+  "ira": {
+   "apple": "https://music.apple.com/us/artist/ira/1720681204",
+   "genre": "Punk"
+  },
+  "irisblue": {
+   "apple": "https://music.apple.com/us/artist/iris-blue/1460219374",
+   "genre": "Indie & Alternative"
+  },
+  "irishtenors": {
+   "apple": "https://music.apple.com/us/artist/the-irish-tenors/62110674",
+   "genre": null
+  },
+  "jackandjack": {
+   "apple": "https://music.apple.com/us/artist/jack-jack/944171951",
+   "genre": "Pop"
+  },
+  "jackiehollander": {
+   "apple": "https://music.apple.com/us/artist/jackie-hollander/1593254397",
+   "genre": "Electronic"
+  },
+  "jackkaysandhisband": {
+   "apple": null,
+   "genre": null
+  },
+  "jakeminch": {
+   "apple": "https://music.apple.com/us/artist/jake-minch/1524217026",
+   "genre": "Folk & Country"
+  },
+  "jamesmarriott": {
+   "apple": "https://music.apple.com/us/artist/james-marriott/458203329",
+   "genre": "Indie & Alternative"
+  },
+  "januaryheatwave": {
+   "apple": null,
+   "genre": null
+  },
+  "jaybeeandtheroutine": {
+   "apple": null,
+   "genre": null
+  },
+  "jeffparkerandthenewbreed": {
+   "apple": null,
+   "genre": null
+  },
+  "jesswilliamson": {
+   "apple": "https://music.apple.com/us/artist/jess-williamson/501248881",
+   "genre": "Indie & Alternative"
+  },
+  "jigjam": {
+   "apple": "https://music.apple.com/us/artist/jigjam/1330153410",
+   "genre": "Folk & Country"
+  },
+  "joepug": {
+   "apple": "https://music.apple.com/us/artist/joe-pug/268675760",
+   "genre": "Rock"
+  },
+  "johnmichaelhowell": {
+   "apple": "https://music.apple.com/us/artist/john-michael-howell/1603499505",
+   "genre": "Pop"
+  },
+  "johnroseboro": {
+   "apple": "https://music.apple.com/us/artist/john-roseboro/1495279031",
+   "genre": "Folk & Country"
+  },
+  "johnsplithoff": {
+   "apple": "https://music.apple.com/us/artist/john-splithoff/715959373",
+   "genre": "Pop"
+  },
+  "jonspencer": {
+   "apple": "https://music.apple.com/us/artist/jon-spencer/4306692",
+   "genre": "Indie & Alternative"
+  },
+  "joshmeloy": {
+   "apple": "https://music.apple.com/us/artist/josh-meloy/1373834116",
+   "genre": "Folk & Country"
+  },
+  "jroddywalstonandtheautomaticband": {
+   "apple": null,
+   "genre": null
+  },
+  "juanitopascualtrio": {
+   "apple": "https://music.apple.com/us/artist/juanito-pascual-trio/6831647240",
+   "genre": "Jazz & Blues"
+  },
+  "kamikehoe": {
+   "apple": "https://music.apple.com/us/artist/kami-kehoe/1448056597",
+   "genre": "Pop"
+  },
+  "kars4skids": {
+   "apple": null,
+   "genre": null
+  },
+  "kateyeager": {
+   "apple": "https://music.apple.com/us/artist/kate-yeager/1063011349",
+   "genre": "Pop"
+  },
+  "katiekadan": {
+   "apple": "https://music.apple.com/us/artist/katie-kadan/670158762",
+   "genre": "Pop"
+  },
+  "kelleysmithandthelaplants": {
+   "apple": null,
+   "genre": null
+  },
+  "kelseywaldon": {
+   "apple": "https://music.apple.com/us/artist/kelsey-waldon/217536194",
+   "genre": "Folk & Country"
+  },
+  "kindredthefamilysoul": {
+   "apple": "https://music.apple.com/us/artist/kindred-the-family-soul/27266401",
+   "genre": "Hip-Hop & R&B"
+  },
+  "kingbuffalo": {
+   "apple": "https://music.apple.com/us/artist/king-buffalo/779559027",
+   "genre": "Rock"
+  },
+  "knifeplay": {
+   "apple": "https://music.apple.com/us/artist/knifeplay/1290468584",
+   "genre": "Rock"
+  },
+  "knoll": {
+   "apple": "https://music.apple.com/us/artist/knoll/1456334942",
+   "genre": "Metal"
+  },
+  "kumo99": {
+   "apple": "https://music.apple.com/us/artist/kumo-99/1509742764",
+   "genre": null
+  },
+  "lambrinigirls": {
+   "apple": "https://music.apple.com/us/artist/lambrini-girls/1541291393",
+   "genre": "Punk"
+  },
+  "laroux": {
+   "apple": "https://music.apple.com/us/artist/la-roux/292533375",
+   "genre": "Pop"
+  },
+  "larrymcdonough": {
+   "apple": "https://music.apple.com/us/artist/larry-mcdonough/7452710",
+   "genre": "Jazz & Blues"
+  },
+  "larryschaefermemorialorchestra": {
+   "apple": null,
+   "genre": null
+  },
+  "lastrevel": {
+   "apple": "https://music.apple.com/us/artist/the-last-revel/821062125",
+   "genre": "Folk & Country"
+  },
+  "lavenderproject": {
+   "apple": "https://music.apple.com/us/artist/the-lavender-project/1832627270",
+   "genre": "Rock"
+  },
+  "lemonheads": {
+   "apple": "https://music.apple.com/us/artist/the-lemonheads/312507",
+   "genre": "Rock"
+  },
+  "lennonstella": {
+   "apple": "https://music.apple.com/us/artist/lennon-stella/360635055",
+   "genre": "Pop"
+  },
+  "lesliejones": {
+   "apple": "https://music.apple.com/us/artist/leslie-jones/6772459264",
+   "genre": null
+  },
+  "leslieperez": {
+   "apple": "https://music.apple.com/us/artist/leslie-perez/1613285954",
+   "genre": null
+  },
+  "letterkennylive": {
+   "apple": null,
+   "genre": null
+  },
+  "lilyseabird": {
+   "apple": "https://music.apple.com/us/artist/lily-seabird/1360832315",
+   "genre": "Rock"
+  },
+  "littlestranger": {
+   "apple": "https://music.apple.com/us/artist/little-stranger/1073784556",
+   "genre": "Indie & Alternative"
+  },
+  "livingbloom": {
+   "apple": null,
+   "genre": null
+  },
+  "lolayoung": {
+   "apple": "https://music.apple.com/us/artist/lola-young/452271760",
+   "genre": "Hip-Hop & R&B"
+  },
+  "loslobos": {
+   "apple": "https://music.apple.com/us/artist/los-lobos/147173",
+   "genre": "Rock"
+  },
+  "lostevidence": {
+   "apple": "https://music.apple.com/us/artist/lost-evidence/1565740756",
+   "genre": "Rock"
+  },
+  "love": {
+   "apple": "https://music.apple.com/us/artist/love/432307585",
+   "genre": "Rock"
+  },
+  "lowcutconnie": {
+   "apple": "https://music.apple.com/us/artist/low-cut-connie/415534011",
+   "genre": "Indie & Alternative"
+  },
+  "lucianewellscdrelease": {
+   "apple": null,
+   "genre": null
+  },
+  "lylestree": {
+   "apple": "https://music.apple.com/us/artist/lyles-tree/1616718483",
+   "genre": "Rock"
+  },
+  "maesimpsonband": {
+   "apple": null,
+   "genre": null
+  },
+  "magentawave": {
+   "apple": "https://music.apple.com/us/artist/magenta-wave/1727651174",
+   "genre": "Rock"
+  },
+  "maggiesmashups": {
+   "apple": null,
+   "genre": null
+  },
+  "magoo": {
+   "apple": "https://music.apple.com/us/artist/magoo/1703500618",
+   "genre": "Folk & Country"
+  },
+  "makingmovies": {
+   "apple": "https://music.apple.com/us/artist/making-movies/277133417",
+   "genre": "World & Latin"
+  },
+  "makingmusic": {
+   "apple": "https://music.apple.com/us/artist/making-music/1582043059",
+   "genre": "Hip-Hop & R&B"
+  },
+  "maninblack": {
+   "apple": "https://music.apple.com/us/artist/the-man-in-black/1002066401",
+   "genre": "Folk & Country"
+  },
+  "manudelagoandmaxzt": {
+   "apple": null,
+   "genre": null
+  },
+  "marcscibilia": {
+   "apple": "https://music.apple.com/us/artist/marc-scibilia/260988047",
+   "genre": "Folk & Country"
+  },
+  "marcusmiller": {
+   "apple": "https://music.apple.com/us/artist/marcus-miller/23450",
+   "genre": "Jazz & Blues"
+  },
+  "marianhill": {
+   "apple": "https://music.apple.com/us/artist/marian-hill/803178977",
+   "genre": "Electronic"
+  },
+  "mariaschneiderorchestra": {
+   "apple": "https://music.apple.com/us/artist/the-maria-schneider-orchestra/499132576",
+   "genre": "Jazz & Blues"
+  },
+  "markfarina": {
+   "apple": "https://music.apple.com/us/artist/mark-farina/2856635",
+   "genre": "Electronic"
+  },
+  "marklettierigroup": {
+   "apple": null,
+   "genre": null
+  },
+  "martinkemberandunitpurplemusicology": {
+   "apple": null,
+   "genre": null
+  },
+  "martinzellar": {
+   "apple": "https://music.apple.com/us/artist/martin-zellar/11562766",
+   "genre": "Rock"
+  },
+  "maryjam": {
+   "apple": "https://music.apple.com/us/artist/mary-jam/1612864459",
+   "genre": "Punk"
+  },
+  "maryocher": {
+   "apple": "https://music.apple.com/us/artist/mary-ocher/414913091",
+   "genre": "Electronic"
+  },
+  "marywallopers": {
+   "apple": "https://music.apple.com/us/artist/the-mary-wallopers/1480009717",
+   "genre": "Indie & Alternative"
+  },
+  "masonjennings": {
+   "apple": "https://music.apple.com/us/artist/mason-jennings/7376123",
+   "genre": "Indie & Alternative"
+  },
+  "mattmcintyretrio": {
+   "apple": null,
+   "genre": null
+  },
+  "maygenandthebirdwatcherandsplash": {
+   "apple": null,
+   "genre": null
+  },
+  "mc4d": {
+   "apple": "https://music.apple.com/us/artist/mc4d/1278959109",
+   "genre": "Electronic"
+  },
+  "mcpiratepants": {
+   "apple": null,
+   "genre": null
+  },
+  "menagerie": {
+   "apple": "https://music.apple.com/us/artist/the-menagerie/336301864",
+   "genre": "Folk & Country"
+  },
+  "miadorr": {
+   "apple": "https://music.apple.com/us/artist/mia-dorr/1499182302",
+   "genre": "Jazz & Blues"
+  },
+  "mickydolenz": {
+   "apple": "https://music.apple.com/us/artist/micky-dolenz/23423986",
+   "genre": "Pop"
+  },
+  "midrift": {
+   "apple": "https://music.apple.com/us/artist/midrift/1658454602",
+   "genre": "Indie & Alternative"
+  },
+  "mike": {
+   "apple": "https://music.apple.com/us/artist/mike/434664923",
+   "genre": "Hip-Hop & R&B"
+  },
+  "mikelwrightandthewrongs": {
+   "apple": "https://music.apple.com/us/artist/mikel-wright-the-wrongs/814702913",
+   "genre": "Rock"
+  },
+  "mikewatt": {
+   "apple": "https://music.apple.com/us/artist/mike-watt/417202851",
+   "genre": "Rock"
+  },
+  "missio": {
+   "apple": "https://music.apple.com/us/artist/missio/1228281701",
+   "genre": "Indie & Alternative"
+  },
+  "mmeaallstatejazzband": {
+   "apple": null,
+   "genre": null
+  },
+  "mmyykk": {
+   "apple": "https://music.apple.com/us/artist/mmyykk/1138428761",
+   "genre": "Hip-Hop & R&B"
+  },
+  "modernchanteuse": {
+   "apple": null,
+   "genre": null
+  },
+  "mozartslinzsymphony": {
+   "apple": null,
+   "genre": null
+  },
+  "mrbrockofmodestmouse": {
+   "apple": null,
+   "genre": null
+  },
+  "music4martin": {
+   "apple": null,
+   "genre": null
+  },
+  "musicofjeffbeck": {
+   "apple": null,
+   "genre": null
+  },
+  "mya": {
+   "apple": "https://music.apple.com/us/artist/m%C3%BDa/108751",
+   "genre": "Hip-Hop & R&B"
+  },
+  "myfunnyvalentine": {
+   "apple": null,
+   "genre": null
+  },
+  "mynewbandbelieve": {
+   "apple": "https://music.apple.com/us/artist/my-new-band-believe/1797832141",
+   "genre": "Indie & Alternative"
+  },
+  "natandalexwolff": {
+   "apple": "https://music.apple.com/us/artist/nat-alex-wolff/470903139",
+   "genre": "Indie & Alternative"
+  },
+  "neighbourandy": {
+   "apple": "https://music.apple.com/us/artist/neighbour-andy/1637784775",
+   "genre": "Indie & Alternative"
+  },
+  "newfashionedhonkytonk": {
+   "apple": null,
+   "genre": null
+  },
+  "newstandardspreenerseveshow": {
+   "apple": null,
+   "genre": null
+  },
+  "newyorkphilharmonicstringquartet": {
+   "apple": null,
+   "genre": null
+  },
+  "nicholasdavids6thannual": {
+   "apple": null,
+   "genre": null
+  },
+  "nikorubio": {
+   "apple": "https://music.apple.com/us/artist/niko-rubio/1301992136",
+   "genre": "Indie & Alternative"
+  },
+  "nirvanagrungexperience": {
+   "apple": null,
+   "genre": null
+  },
+  "noahrinker": {
+   "apple": "https://music.apple.com/us/artist/noah-rinker/1629238644",
+   "genre": "Folk & Country"
+  },
+  "nurd": {
+   "apple": "https://music.apple.com/us/artist/nur-d/1401345021",
+   "genre": "Hip-Hop & R&B"
+  },
+  "oldgodsofappalachia": {
+   "apple": null,
+   "genre": null
+  },
+  "oldmendonewman": {
+   "apple": null,
+   "genre": null
+  },
+  "oneworld": {
+   "apple": "https://music.apple.com/us/artist/one-world/481543672",
+   "genre": "Electronic"
+  },
+  "ourhouse": {
+   "apple": null,
+   "genre": null
+  },
+  "panicinthedeadofwinter": {
+   "apple": null,
+   "genre": null
+  },
+  "paradisemisplacedx": {
+   "apple": "https://music.apple.com/us/artist/paradise-misplacedx/1827399464",
+   "genre": "Electronic"
+  },
+  "peeldreammagazine": {
+   "apple": "https://music.apple.com/us/artist/peel-dream-magazine/1412170457",
+   "genre": "Indie & Alternative"
+  },
+  "peneloperoad": {
+   "apple": "https://music.apple.com/us/artist/penelope-road/1742324131",
+   "genre": "Indie & Alternative"
+  },
+  "peterasherandjeremyclyde": {
+   "apple": null,
+   "genre": null
+  },
+  "peteyornsoloacoustic": {
+   "apple": null,
+   "genre": null
+  },
+  "phantomfears": {
+   "apple": "https://music.apple.com/us/artist/phantom-fears/1696122840",
+   "genre": "Pop"
+  },
+  "phantomoftheopera": {
+   "apple": null,
+   "genre": null
+  },
+  "pharcyde": {
+   "apple": "https://music.apple.com/us/artist/the-pharcyde/2736420",
+   "genre": "Hip-Hop & R&B"
+  },
+  "phishininthedeadofwinter": {
+   "apple": null,
+   "genre": null
+  },
+  "physics": {
+   "apple": "https://music.apple.com/us/artist/physics/13550225",
+   "genre": "Electronic"
+  },
+  "pivotgang": {
+   "apple": "https://music.apple.com/us/artist/pivot-gang/977483086",
+   "genre": "Hip-Hop & R&B"
+  },
+  "pointnorth": {
+   "apple": "https://music.apple.com/us/artist/point-north/1192501281",
+   "genre": "Rock"
+  },
+  "portugaltheman": {
+   "apple": "https://music.apple.com/us/artist/portugal-the-man/167649475",
+   "genre": "Indie & Alternative"
+  },
+  "promiscuous": {
+   "apple": "https://music.apple.com/us/artist/promiscuous/1777913418",
+   "genre": "Electronic"
+  },
+  "protect": {
+   "apple": "https://music.apple.com/us/artist/protect/1784582565",
+   "genre": "Hip-Hop & R&B"
+  },
+  "quailp": {
+   "apple": "https://music.apple.com/us/artist/quail-p/1447409001",
+   "genre": "Hip-Hop & R&B"
+  },
+  "radicalblasphemy": {
+   "apple": null,
+   "genre": null
+  },
+  "radiofreealice": {
+   "apple": "https://music.apple.com/us/artist/radio-free-alice/1509790283",
+   "genre": "Indie & Alternative"
+  },
+  "raduratoiplaysenescuandbach": {
+   "apple": null,
+   "genre": null
+  },
+  "rareamericans": {
+   "apple": "https://music.apple.com/us/artist/rare-americans/1401691888",
+   "genre": "Indie & Alternative"
+  },
+  "rasputina": {
+   "apple": "https://music.apple.com/us/artist/rasputina/506852",
+   "genre": "Indie & Alternative"
+  },
+  "raylandbaxter": {
+   "apple": "https://music.apple.com/us/artist/rayland-baxter/430112023",
+   "genre": "Indie & Alternative"
+  },
+  "realitygays": {
+   "apple": null,
+   "genre": null
+  },
+  "rebeccaaadlandandfriends": {
+   "apple": null,
+   "genre": null
+  },
+  "rebirthbrassband": {
+   "apple": "https://music.apple.com/us/artist/rebirth-brass-band/68440121",
+   "genre": "Jazz & Blues"
+  },
+  "rechall": {
+   "apple": "https://music.apple.com/us/artist/rec-hall/1566147535",
+   "genre": "Indie & Alternative"
+  },
+  "recomposingamerica": {
+   "apple": null,
+   "genre": null
+  },
+  "reeseglover": {
+   "apple": "https://music.apple.com/us/artist/reese-glover/1814471559",
+   "genre": "Folk & Country"
+  },
+  "reminiscing75": {
+   "apple": null,
+   "genre": null
+  },
+  "remiwolf": {
+   "apple": "https://music.apple.com/us/artist/remi-wolf/1223869670",
+   "genre": "Pop"
+  },
+  "rescheduledinatnasorchestra": {
+   "apple": null,
+   "genre": null
+  },
+  "rfactor": {
+   "apple": "https://music.apple.com/us/artist/r-factor/1690727306",
+   "genre": null
+  },
+  "richardthompsonandband": {
+   "apple": null,
+   "genre": null
+  },
+  "rickcarlson": {
+   "apple": "https://music.apple.com/us/artist/rick-carlson/1751556959",
+   "genre": "Rock"
+  },
+  "rickshawbilliesburgerpatrol": {
+   "apple": "https://music.apple.com/us/artist/rickshaw-billies-burger-patrol/1220239925",
+   "genre": "Rock"
+  },
+  "rickymontgomery": {
+   "apple": "https://music.apple.com/us/artist/ricky-montgomery/885635994",
+   "genre": "Indie & Alternative"
+  },
+  "ringingin2027": {
+   "apple": null,
+   "genre": null
+  },
+  "rioromeo": {
+   "apple": "https://music.apple.com/us/artist/rio-romeo/1532384652",
+   "genre": "Pop"
+  },
+  "risingvoices": {
+   "apple": "https://music.apple.com/us/artist/rising-voices/1538253368",
+   "genre": "Pop"
+  },
+  "river": {
+   "apple": "https://music.apple.com/us/artist/river/1432931497",
+   "genre": "Hip-Hop & R&B"
+  },
+  "rockolive": {
+   "apple": null,
+   "genre": null
+  },
+  "rockyleeandgeekedgang": {
+   "apple": null,
+   "genre": null
+  },
+  "rollingstoners": {
+   "apple": "https://music.apple.com/us/artist/the-rolling-stoners/1460764795",
+   "genre": "Hip-Hop & R&B"
+  },
+  "royalblood": {
+   "apple": "https://music.apple.com/us/artist/royal-blood/809772445",
+   "genre": "Indie & Alternative"
+  },
+  "rubyslippers": {
+   "apple": "https://music.apple.com/us/artist/ruby-slippers/97573569",
+   "genre": "Folk & Country"
+  },
+  "rubywaters": {
+   "apple": "https://music.apple.com/us/artist/ruby-waters/1441595388",
+   "genre": "Indie & Alternative"
+  },
+  "runnerandbobby": {
+   "apple": "https://music.apple.com/us/artist/runner-and-bobby/1472934528",
+   "genre": "Indie & Alternative"
+  },
+  "ryanpiconequartetalbumrelease": {
+   "apple": null,
+   "genre": null
+  },
+  "sadurn": {
+   "apple": "https://music.apple.com/us/artist/sadurn/1575798843",
+   "genre": "Indie & Alternative"
+  },
+  "sallyforth": {
+   "apple": "https://music.apple.com/us/artist/sallyforth/1851303844",
+   "genre": "Indie & Alternative"
+  },
+  "sarahjulia": {
+   "apple": "https://music.apple.com/us/artist/sarah-julia/1720969719",
+   "genre": "Indie & Alternative"
+  },
+  "scallioncrew": {
+   "apple": null,
+   "genre": null
+  },
+  "scarletdemore": {
+   "apple": "https://music.apple.com/us/artist/scarlet-demore/1476938393",
+   "genre": "Rock"
+  },
+  "semisonic": {
+   "apple": "https://music.apple.com/us/artist/semisonic/61855",
+   "genre": "Rock"
+  },
+  "shabbyroadorchestra": {
+   "apple": null,
+   "genre": null
+  },
+  "shaheri": {
+   "apple": "https://music.apple.com/us/artist/sh%C4%81heri/1819907415",
+   "genre": "World & Latin"
+  },
+  "shayferjames": {
+   "apple": "https://music.apple.com/us/artist/shayfer-james/294117212",
+   "genre": "Folk & Country"
+  },
+  "sheepdogs": {
+   "apple": "https://music.apple.com/us/artist/the-sheepdogs/452501576",
+   "genre": "Rock"
+  },
+  "shrimpolympics": {
+   "apple": "https://music.apple.com/us/artist/shrimp-olympics/1364249991",
+   "genre": "Rock"
+  },
+  "shuge": {
+   "apple": "https://music.apple.com/us/artist/shuge/1624107406",
+   "genre": "Folk & Country"
+  },
+  "sidewalkdiamonds": {
+   "apple": "https://music.apple.com/us/artist/sidewalk-diamonds/1776485007",
+   "genre": "Rock"
+  },
+  "silentisland": {
+   "apple": "https://music.apple.com/us/artist/silent-island/1460700875",
+   "genre": "Rock"
+  },
+  "silkandsoul": {
+   "apple": null,
+   "genre": null
+  },
+  "silversunpickups": {
+   "apple": "https://music.apple.com/us/artist/silversun-pickups/74752665",
+   "genre": "Indie & Alternative"
+  },
+  "sindhuvee": {
+   "apple": "https://books.apple.com/us/artist/sindhu-vee/1577163326",
+   "genre": null
+  },
+  "singersvoice": {
+   "apple": null,
+   "genre": null
+  },
+  "sirpsycho": {
+   "apple": "https://music.apple.com/us/artist/sir-psycho/1871496334",
+   "genre": "Hip-Hop & R&B"
+  },
+  "slipperypeoplethemusicoftalkingheads": {
+   "apple": null,
+   "genre": null
+  },
+  "slowcrush": {
+   "apple": "https://music.apple.com/us/artist/slow-crush/1235181300",
+   "genre": "Indie & Alternative"
+  },
+  "sml": {
+   "apple": "https://music.apple.com/us/artist/sml/1746439635",
+   "genre": "Jazz & Blues"
+  },
+  "snottynoserezkids": {
+   "apple": "https://music.apple.com/us/artist/snotty-nose-rez-kids/1291112510",
+   "genre": "Hip-Hop & R&B"
+  },
+  "socialcinema": {
+   "apple": "https://music.apple.com/us/artist/social-cinema/1589151130",
+   "genre": "Pop"
+  },
+  "societyofchemistsandheyarlo": {
+   "apple": null,
+   "genre": null
+  },
+  "someshitttycoverband": {
+   "apple": null,
+   "genre": null
+  },
+  "songsofhallandoates": {
+   "apple": null,
+   "genre": null
+  },
+  "southall": {
+   "apple": "https://music.apple.com/us/artist/southall/1137638249",
+   "genre": "Folk & Country"
+  },
+  "southsideaces": {
+   "apple": "https://music.apple.com/us/artist/southside-aces/582883407",
+   "genre": "Jazz & Blues"
+  },
+  "spacebetweenjam": {
+   "apple": null,
+   "genre": null
+  },
+  "spencersutherland": {
+   "apple": "https://music.apple.com/us/artist/spencer-sutherland/769508624",
+   "genre": "Pop"
+  },
+  "starbenders": {
+   "apple": "https://music.apple.com/us/artist/starbenders/927466071",
+   "genre": "Rock"
+  },
+  "steelpulse": {
+   "apple": "https://music.apple.com/us/artist/steel-pulse/77420",
+   "genre": "World & Latin"
+  },
+  "steelydane": {
+   "apple": null,
+   "genre": null
+  },
+  "steepwaterband": {
+   "apple": "https://music.apple.com/us/artist/the-steepwater-band/7432278",
+   "genre": "Rock"
+  },
+  "steveclarkesmusicalbirthdaycelebration": {
+   "apple": null,
+   "genre": null
+  },
+  "stevehofstetter": {
+   "apple": "https://music.apple.com/us/artist/steve-hofstetter/130203571",
+   "genre": null
+  },
+  "steveturre": {
+   "apple": "https://music.apple.com/us/artist/steve-turre/36489",
+   "genre": "Jazz & Blues"
+  },
+  "stingingnettles": {
+   "apple": "https://music.apple.com/us/artist/the-stinging-nettles/6795665662",
+   "genre": null
+  },
+  "stomachbook": {
+   "apple": "https://music.apple.com/us/artist/stomach-book/1551276096",
+   "genre": "Indie & Alternative"
+  },
+  "stpaulpetersonandthemplsfunkallstars": {
+   "apple": null,
+   "genre": null
+  },
+  "strike": {
+   "apple": "https://music.apple.com/us/artist/the-strike/632957415",
+   "genre": "Indie & Alternative"
+  },
+  "stundom": {
+   "apple": "https://music.apple.com/us/artist/stundom/1504257842",
+   "genre": null
+  },
+  "suefoley": {
+   "apple": "https://music.apple.com/us/artist/sue-foley/6753307",
+   "genre": "Jazz & Blues"
+  },
+  "sundaysatlandmark": {
+   "apple": null,
+   "genre": null
+  },
+  "sunkencages": {
+   "apple": "https://music.apple.com/us/artist/sunken-cages/1514250750",
+   "genre": "Electronic"
+  },
+  "surfingfordaisy": {
+   "apple": "https://music.apple.com/us/artist/surfing-for-daisy/1689160758",
+   "genre": "Folk & Country"
+  },
+  "susannahjoffe": {
+   "apple": "https://music.apple.com/us/artist/susannah-joffe/1497474765",
+   "genre": "Pop"
+  },
+  "susanwerner": {
+   "apple": "https://music.apple.com/us/artist/susan-werner/2767330",
+   "genre": "Folk & Country"
+  },
+  "sweetheartsshowonvalentinesday": {
+   "apple": null,
+   "genre": null
+  },
+  "swirlies": {
+   "apple": "https://music.apple.com/us/artist/swirlies/205714775",
+   "genre": "Indie & Alternative"
+  },
+  "taraclerkintrio": {
+   "apple": "https://music.apple.com/us/artist/tara-clerkin-trio/1496979363",
+   "genre": "Indie & Alternative"
+  },
+  "tarekabdelqaderquartet": {
+   "apple": null,
+   "genre": null
+  },
+  "tatebutts": {
+   "apple": "https://music.apple.com/us/artist/tate-butts/1846759337",
+   "genre": "Pop"
+  },
+  "teamdresch": {
+   "apple": "https://music.apple.com/us/artist/team-dresch/2818938",
+   "genre": "Indie & Alternative"
+  },
+  "teenagefanclub": {
+   "apple": "https://music.apple.com/us/artist/teenage-fanclub/1295756",
+   "genre": "Indie & Alternative"
+  },
+  "tempercity": {
+   "apple": "https://music.apple.com/us/artist/temper-city/1872869285",
+   "genre": null
+  },
+  "temples": {
+   "apple": "https://music.apple.com/us/artist/temples/906041141",
+   "genre": "Indie & Alternative"
+  },
+  "terrapinflyer": {
+   "apple": null,
+   "genre": null
+  },
+  "terrapinstallion": {
+   "apple": null,
+   "genre": null
+  },
+  "thao": {
+   "apple": "https://music.apple.com/us/artist/thao/270886385",
+   "genre": "Indie & Alternative"
+  },
+  "that1guy": {
+   "apple": "https://music.apple.com/us/artist/that-1-guy/128645062",
+   "genre": "Indie & Alternative"
+  },
+  "thegamertour": {
+   "apple": null,
+   "genre": null
+  },
+  "theydead": {
+   "apple": "https://music.apple.com/us/artist/they-dead/672753135",
+   "genre": "Indie & Alternative"
+  },
+  "thingstotellyounow": {
+   "apple": null,
+   "genre": null
+  },
+  "thirdgoodbye": {
+   "apple": "https://music.apple.com/us/artist/third-goodbye/1871990628",
+   "genre": null
+  },
+  "thisisthekit": {
+   "apple": "https://music.apple.com/us/artist/this-is-the-kit/163944323",
+   "genre": "Folk & Country"
+  },
+  "thosemedleykidsperformfragile": {
+   "apple": null,
+   "genre": null
+  },
+  "tiffanyday": {
+   "apple": "https://music.apple.com/us/artist/tiffany-day/1125468067",
+   "genre": "Pop"
+  },
+  "tipculture": {
+   "apple": null,
+   "genre": null
+  },
+  "toadstool": {
+   "apple": "https://music.apple.com/us/artist/toadstool/1771355826",
+   "genre": "Rock"
+  },
+  "tom": {
+   "apple": "https://music.apple.com/us/artist/tom/58195962",
+   "genre": "Hip-Hop & R&B"
+  },
+  "tommylefroy": {
+   "apple": "https://music.apple.com/us/artist/tommy-lefroy/1552366962",
+   "genre": "Indie & Alternative"
+  },
+  "torikelly": {
+   "apple": "https://music.apple.com/us/artist/tori-kelly/437581991",
+   "genre": "Pop"
+  },
+  "toronzocannon": {
+   "apple": "https://music.apple.com/us/artist/toronzo-cannon/480416965",
+   "genre": "Jazz & Blues"
+  },
+  "tovelo": {
+   "apple": "https://music.apple.com/us/artist/tove-lo/570136838",
+   "genre": "Indie & Alternative"
+  },
+  "treeandcossinglereleaseshow": {
+   "apple": null,
+   "genre": null
+  },
+  "trellis": {
+   "apple": "https://music.apple.com/us/artist/trellis/1836939518",
+   "genre": "Rock"
+  },
+  "trevermkeithandlillyhiatt": {
+   "apple": null,
+   "genre": null
+  },
+  "trioafiori": {
+   "apple": null,
+   "genre": null
+  },
+  "tristantrincado": {
+   "apple": "https://music.apple.com/us/artist/tristan-trincado/1759058808",
+   "genre": "Folk & Country"
+  },
+  "tropidelic": {
+   "apple": "https://music.apple.com/us/artist/tropidelic/359319340",
+   "genre": "World & Latin"
+  },
+  "trubadour": {
+   "apple": null,
+   "genre": null
+  },
+  "twine": {
+   "apple": "https://music.apple.com/us/artist/twine/886028945",
+   "genre": "Electronic"
+  },
+  "twinlevelevents": {
+   "apple": null,
+   "genre": null
+  },
+  "twinpeaksthereturn": {
+   "apple": null,
+   "genre": null
+  },
+  "twinstarrocket": {
+   "apple": null,
+   "genre": null
+  },
+  "twodoorcinemaclub": {
+   "apple": "https://music.apple.com/us/artist/two-door-cinema-club/291005449",
+   "genre": "Indie & Alternative"
+  },
+  "twrp": {
+   "apple": "https://music.apple.com/us/artist/twrp/410071172",
+   "genre": "Rock"
+  },
+  "tyranddynazty": {
+   "apple": null,
+   "genre": null
+  },
+  "tysegall": {
+   "apple": "https://music.apple.com/us/artist/ty-segall/435800519",
+   "genre": "Indie & Alternative"
+  },
+  "underscores": {
+   "apple": "https://music.apple.com/us/artist/underscores/1204838812",
+   "genre": "Electronic"
+  },
+  "unsouling": {
+   "apple": "https://music.apple.com/us/artist/unsouling/1735179305",
+   "genre": "Metal"
+  },
+  "vacations": {
+   "apple": "https://music.apple.com/us/artist/vacations/350230773",
+   "genre": "Indie & Alternative"
+  },
+  "valenciagrace": {
+   "apple": "https://music.apple.com/us/artist/valencia-grace/1532649578",
+   "genre": "Pop"
+  },
+  "valley": {
+   "apple": "https://music.apple.com/us/artist/valley/1004752984",
+   "genre": "Pop"
+  },
+  "vanandkathynixon": {
+   "apple": null,
+   "genre": null
+  },
+  "vansire": {
+   "apple": "https://music.apple.com/us/artist/vansire/1039595626",
+   "genre": "Indie & Alternative"
+  },
+  "verybestofeltonjohnandbillyjoel": {
+   "apple": null,
+   "genre": null
+  },
+  "victoryreunionshow": {
+   "apple": null,
+   "genre": null
+  },
+  "vijayiyerquartet": {
+   "apple": null,
+   "genre": null
+  },
+  "vincentlima": {
+   "apple": "https://music.apple.com/us/artist/vincent-lima/1435649835",
+   "genre": "Folk & Country"
+  },
+  "vladholiday": {
+   "apple": "https://music.apple.com/us/artist/vlad-holiday/596576577",
+   "genre": "Indie & Alternative"
+  },
+  "waltertrout": {
+   "apple": "https://music.apple.com/us/artist/walter-trout/75178476",
+   "genre": "Jazz & Blues"
+  },
+  "wanderingeye": {
+   "apple": null,
+   "genre": null
+  },
+  "wasiaproject": {
+   "apple": "https://music.apple.com/us/artist/wasia-project/1485150971",
+   "genre": "Indie & Alternative"
+  },
+  "webelongtoeachother": {
+   "apple": null,
+   "genre": null
+  },
+  "wethree": {
+   "apple": "https://music.apple.com/us/artist/we-three/1445465818",
+   "genre": "Pop"
+  },
+  "wheelerwalkerjr": {
+   "apple": "https://music.apple.com/us/artist/wheeler-walker-jr/1031980513",
+   "genre": "Folk & Country"
+  },
+  "whitebuffalo": {
+   "apple": "https://music.apple.com/us/artist/the-white-buffalo/81654323",
+   "genre": "Folk & Country"
+  },
+  "whitney": {
+   "apple": "https://music.apple.com/us/artist/whitney/1076723147",
+   "genre": "Indie & Alternative"
+  },
+  "whitneycummings": {
+   "apple": "https://music.apple.com/us/artist/whitney-cummings/329271633",
+   "genre": null
+  },
+  "wildpink": {
+   "apple": "https://music.apple.com/us/artist/wild-pink/999873480",
+   "genre": "Indie & Alternative"
+  },
+  "willienelsonsredheadedstranger": {
+   "apple": null,
+   "genre": null
+  },
+  "willkjeerquintet": {
+   "apple": null,
+   "genre": null
+  },
+  "wolvesinthethroneroom": {
+   "apple": "https://music.apple.com/us/artist/wolves-in-the-throne-room/146055657",
+   "genre": "Metal"
+  },
+  "womacksisters": {
+   "apple": "https://music.apple.com/us/artist/the-womack-sisters/1196425245",
+   "genre": "Hip-Hop & R&B"
+  },
+  "wombats": {
+   "apple": "https://music.apple.com/us/artist/the-wombats/162731772",
+   "genre": "Indie & Alternative"
+  },
+  "womenonthemoon": {
+   "apple": null,
+   "genre": null
+  },
+  "wremix": {
+   "apple": null,
+   "genre": null
+  },
+  "xana": {
+   "apple": "https://music.apple.com/us/artist/xana/1527936940",
+   "genre": "Pop"
+  },
+  "yokelore": {
+   "apple": "https://music.apple.com/us/artist/yoke-lore/1087079158",
+   "genre": "Indie & Alternative"
+  },
+  "youthfountain": {
+   "apple": "https://music.apple.com/us/artist/youth-fountain/1408889394",
+   "genre": "Rock"
+  },
+  "zachseabaugh": {
+   "apple": "https://music.apple.com/us/artist/zach-seabaugh/1040553060",
+   "genre": "Folk & Country"
+  },
+  "zauk": {
+   "apple": null,
+   "genre": null
+  },
+  "zeppo": {
+   "apple": "https://music.apple.com/us/artist/zeppo/1458466664",
+   "genre": "Hip-Hop & R&B"
+  },
+  "zouz": {
+   "apple": "https://music.apple.com/us/artist/zouz/1447260841",
+   "genre": "Pop"
+  }
+ },
+ "pages": {},
+ "seen": {
+  "7th-st-entry|2026-12-31|internetkidsnewyearsevehyperpopdanceparty": "",
+  "7th-st-entry|2026-12-31|kissmea90snewyearseve": "",
+  "7th-st-entry|2027-01-02|maryjamkilledbykiwisbunnybloodandmillionpointmillion": "",
+  "7th-st-entry|2027-01-07|critterthingadmiralfoxthirddateandonebigquilt": "",
+  "7th-st-entry|2027-01-08|finick": "",
+  "7th-st-entry|2027-01-09|clayfultonandthelostforty": "",
+  "7th-st-entry|2027-01-14|toadstool": "",
+  "7th-st-entry|2027-01-15|eleganza": "",
+  "7th-st-entry|2027-01-16|sallyforth": "",
+  "7th-st-entry|2027-01-17|johnroseboro": "",
+  "7th-st-entry|2027-01-20|thirdgoodbye": "",
+  "7th-st-entry|2027-01-21|jonspencer": "",
+  "7th-st-entry|2027-01-22|@": "",
+  "7th-st-entry|2027-01-23|callmefritz": "",
+  "7th-st-entry|2027-01-27|taraclerkintrio": "",
+  "7th-st-entry|2027-01-28|menagerie": "",
+  "7th-st-entry|2027-01-29|brightyoungthings": "",
+  "7th-st-entry|2027-01-30|sadurn": "",
+  "7th-st-entry|2027-01-31|neighbourandy": "",
+  "7th-st-entry|2027-02-02|girlultra": "",
+  "7th-st-entry|2027-02-03|ericjohanson": "",
+  "7th-st-entry|2027-02-04|scarletdemore": "",
+  "7th-st-entry|2027-02-05|eldestdaughter": "",
+  "7th-st-entry|2027-02-06|fionahayes": "",
+  "7th-st-entry|2027-02-08|baileyrp": "",
+  "7th-st-entry|2027-02-09|beyondcreation": "",
+  "7th-st-entry|2027-02-10|dollarstorecologne": "",
+  "7th-st-entry|2027-02-11|altbloomanddoublecamp": "",
+  "7th-st-entry|2027-02-12|barelytrevlive": "",
+  "7th-st-entry|2027-02-13|quailp": "",
+  "7th-st-entry|2027-02-16|starbenders": "",
+  "7th-st-entry|2027-02-17|zachseabaugh": "",
+  "7th-st-entry|2027-02-18|grantvague": "",
+  "7th-st-entry|2027-02-19|backalley": "",
+  "7th-st-entry|2027-02-20|shaheri": "",
+  "7th-st-entry|2027-02-23|auborybugg": "",
+  "7th-st-entry|2027-02-25|doomgong": "",
+  "7th-st-entry|2027-02-26|fakenames": "",
+  "7th-st-entry|2027-02-27|kateyeager": "",
+  "7th-st-entry|2027-02-28|youthfountain": "",
+  "7th-st-entry|2027-03-04|tristantrincado": "",
+  "7th-st-entry|2027-03-05|hotfreaks": "",
+  "7th-st-entry|2027-03-07|chamber": "",
+  "7th-st-entry|2027-03-08|valenciagrace": "",
+  "7th-st-entry|2027-03-10|annashoemaker": "",
+  "7th-st-entry|2027-03-11|dug": "",
+  "7th-st-entry|2027-03-12|brookealexx": "",
+  "7th-st-entry|2027-03-13|brye": "",
+  "7th-st-entry|2027-03-14|babybugs": "",
+  "7th-st-entry|2027-03-15|callitoff": "",
+  "7th-st-entry|2027-03-20|braymores": "",
+  "7th-st-entry|2027-03-23|forager": "",
+  "7th-st-entry|2027-03-24|nikorubio": "",
+  "7th-st-entry|2027-03-26|radiofreealice": "",
+  "7th-st-entry|2027-03-27|freelabel": "",
+  "7th-st-entry|2027-03-31|jackandjack": "",
+  "7th-st-entry|2027-04-01|backfires": "",
+  "7th-st-entry|2027-04-02|kumo99": "",
+  "7th-st-entry|2027-04-05|sarahjulia": "",
+  "7th-st-entry|2027-04-08|wildpink": "",
+  "7th-st-entry|2027-04-10|lilyseabird": "",
+  "7th-st-entry|2027-04-11|surfingfordaisy": "",
+  "7th-st-entry|2027-04-12|vladholiday": "",
+  "7th-st-entry|2027-04-13|rechall": "",
+  "7th-st-entry|2027-04-14|magentawave": "",
+  "7th-st-entry|2027-04-16|tempercity": "",
+  "7th-st-entry|2027-04-17|markfarina": "",
+  "7th-st-entry|2027-04-18|knifeplay": "",
+  "7th-st-entry|2027-04-23|peeldreammagazine": "",
+  "7th-st-entry|2027-05-02|haidenhenderson": "",
+  "7th-st-entry|2027-05-03|gurriers": "",
+  "7th-st-entry|2027-05-08|babesincanyon": "",
+  "7th-st-entry|2027-06-07|alfiejukes": "",
+  "amsterdam|2027-01-30|jakeminch": "",
+  "amsterdam|2027-02-06|natandalexwolff": "",
+  "amsterdam|2027-02-21|realitygays": "",
+  "amsterdam|2027-02-26|kamikehoe": "",
+  "amsterdam|2027-02-27|rareamericans": "",
+  "amsterdam|2027-03-05|deathbyromy": "",
+  "amsterdam|2027-03-12|yokelore": "",
+  "amsterdam|2027-03-14|forrestnolan": "",
+  "amsterdam|2027-03-21|gamesweplay": "",
+  "amsterdam|2027-03-27|midrift": "",
+  "amsterdam|2027-03-30|vnvnation": "",
+  "amsterdam|2027-04-02|bayaan": "",
+  "amsterdam|2027-04-05|susannahjoffe": "",
+  "amsterdam|2027-04-06|alexsampson": "",
+  "amsterdam|2027-04-13|earthtoeve": "",
+  "amsterdam|2027-04-22|pointnorth": "",
+  "amsterdam|2027-05-07|snottynoserezkids": "",
+  "armory|2027-02-08|2hollis": "",
+  "armory|2027-03-12|remiwolf": "",
+  "berlin|2026-12-28|willkjeerquintet": "",
+  "berlin|2026-12-29|tarekabdelqaderquartet": "",
+  "berlin|2026-12-30|carpelhurtadokavirajballadsmostly": "",
+  "berlin|2026-12-30|cherrypitopenjam": "",
+  "berlin|2026-12-31|newyearsevelaetonolaleyexavierjohnsonryan": "",
+  "berlin|2026-12-31|newyearsevemikepiferandgrady": "",
+  "berlin|2026-12-31|newyearsevestevekennyquintetplaycoltrane": "",
+  "berlin|2027-01-02|earlyeveningjazzpatrickadkinscharliebruberbenehrlich": "",
+  "bunkers|2026-12-29|internationalregaeallstars": "",
+  "bunkers|2026-12-30|jaybeeandtheroutinehappynewyear": "",
+  "bunkers|2026-12-30|twine": "",
+  "bunkers|2027-01-02|highandmighty": "",
+  "bunkers|2027-01-03|drmamboscombo": "",
+  "bunkers|2027-01-05|internationalreggaeallstars": "",
+  "bunkers|2027-01-06|twine": "",
+  "bunkers|2027-01-07|jaybeeandtheroutine": "",
+  "bunkers|2027-01-08|goodthebadandthefunky": "",
+  "bunkers|2027-01-09|alexrossi": "",
+  "bunkers|2027-01-10|drmamboscombo": "",
+  "bunkers|2027-01-12|internationalreggaeallstars": "",
+  "bunkers|2027-01-13|twine": "",
+  "bunkers|2027-01-14|jaybeeandtheroutine": "",
+  "bunkers|2027-01-15|70smagicsunshineband": "",
+  "bunkers|2027-01-16|rfactor": "",
+  "bunkers|2027-01-17|drmamboscombo": "",
+  "bunkers|2027-01-19|internationalreggaeallstars": "",
+  "bunkers|2027-01-20|twine": "",
+  "bunkers|2027-01-21|jaybeeandtheroutine": "",
+  "bunkers|2027-01-22|someshitttycoverband": "",
+  "bunkers|2027-01-23|chaseandovation": "",
+  "bunkers|2027-01-24|drmamboscombo": "",
+  "bunkers|2027-01-26|internationalreggaeallstars": "",
+  "bunkers|2027-01-27|twine": "",
+  "bunkers|2027-01-28|jaybeeandtheroutine": "",
+  "bunkers|2027-01-29|demitrirallisband": "",
+  "bunkers|2027-01-30|mikelwrightandthewrongs": "",
+  "bunkers|2027-01-31|drmamboscombo": "",
+  "bunkers|2027-02-02|internationalreggaeallstars": "",
+  "bunkers|2027-02-03|twine": "",
+  "bunkers|2027-02-04|jaybeeandtheroutine": "",
+  "bunkers|2027-02-05|alexrossi": "",
+  "bunkers|2027-02-06|internationalreggaeallstarstributetobobmarly": "",
+  "bunkers|2027-02-07|drmamboscombo": "",
+  "bunkers|2027-02-09|internationalreggaeallstars": "",
+  "bunkers|2027-02-10|twine": "",
+  "bunkers|2027-02-11|jaybeeandtheroutine": "",
+  "bunkers|2027-02-12|belfastcowboys": "",
+  "bunkers|2027-02-13|danristromandthebigthrowdown": "",
+  "bunkers|2027-02-14|drmamboscombo": "",
+  "bunkers|2027-02-16|internationalreggaeallstars": "",
+  "bunkers|2027-02-17|twine": "",
+  "bunkers|2027-02-18|jaybeeandtheroutine": "",
+  "bunkers|2027-02-19|gbleighton": "",
+  "bunkers|2027-02-20|chaseandovation": "",
+  "bunkers|2027-02-21|drmamboscombo": "",
+  "bunkers|2027-02-23|internationalreggaeallstars": "",
+  "bunkers|2027-02-24|twine": "",
+  "cabooze|2026-12-31|ultimatenewyearseveparty": "",
+  "cabooze|2027-01-01|firstdance": "",
+  "cabooze|2027-01-02|rockolive": "",
+  "cabooze|2027-01-29|bomjaversarybomja007denimafterdarkii": "",
+  "cabooze|2027-03-05|terrapinflyer": "",
+  "cabooze|2027-03-27|nirvanagrungexperience": "",
+  "cedar|2027-01-08|kelleysmithandthelaplants": "",
+  "cedar|2027-01-16|antjeduvekotanddavidberkeley": "",
+  "cedar|2027-01-22|aleladiane": "",
+  "cedar|2027-01-23|onawintersnight": "",
+  "cedar|2027-01-24|colinhay": "",
+  "cedar|2027-01-25|colinhay": "",
+  "cedar|2027-02-02|cellogayageum": "",
+  "cedar|2027-02-03|jeffparkerandthenewbreed": "",
+  "cedar|2027-02-04|alash": "",
+  "cedar|2027-02-05|dronenotdrones": "",
+  "cedar|2027-02-13|gadan": "",
+  "cedar|2027-02-19|cedarcommissionsnight1christianrasmussenniloufarshirimadajamison": "",
+  "cedar|2027-02-20|cedarcommissionsnight2willowwatersseannaondamicrossclowser": "",
+  "cedar|2027-02-25|maygenandthebirdwatcherandsplash": "",
+  "cedar|2027-02-26|charliehunterandellafeingold": "",
+  "cedar|2027-02-27|anniehumphrey": "",
+  "cedar|2027-03-10|stundom": "",
+  "cedar|2027-03-13|danandpeggyreeder": "",
+  "cedar|2027-03-19|susanwerner": "",
+  "cedar|2027-03-20|sunkencagesancienttothedigital": "",
+  "cedar|2027-03-23|franckvigroux": "",
+  "cedar|2027-03-24|jigjam": "",
+  "cedar|2027-03-25|ghostedorenambarchijohanberthlingandandreaswerliin": "",
+  "cedar|2027-03-26|manudelagoandmaxzt": "",
+  "cedar|2027-04-01|sml": "",
+  "cedar|2027-04-04|yasuakishimizuandmiekoshimizu": "",
+  "cedar|2027-04-07|avishaicohenbigvicious": "",
+  "cedar|2027-04-08|cheapalache": "",
+  "cedar|2027-04-10|recomposingamerica": "",
+  "cedar|2027-04-11|cedarandcelticjunctionartscenterpresentgnoss": "",
+  "cedar|2027-04-12|shayferjamesdistresscallandromedatour2027": "",
+  "cedar|2027-04-14|maryocher": "",
+  "cedar|2027-04-15|dirtyprojectors": "",
+  "cedar|2027-04-16|mynewbandbelieve": "",
+  "cedar|2027-04-18|felicebrothers": "",
+  "cedar|2027-04-24|makingmovies": "",
+  "cedar|2027-04-25|hollynear": "",
+  "cedar|2027-04-27|vasen": "",
+  "cedar|2027-04-30|gyedublayambolley": "",
+  "cedar|2027-05-01|carsieblanton": "",
+  "cedar|2027-05-06|garnetrogers": "",
+  "cedar|2027-05-13|divka": "",
+  "cedar|2027-05-23|darlingside": "",
+  "crooners|2026-12-27|acharliebrownchristmas": "",
+  "crooners|2026-12-27|ahollyjollyholiday": "",
+  "crooners|2026-12-27|aneveningofintimatejazz": "",
+  "crooners|2026-12-28|erinlivingstonanddalealexander": "",
+  "crooners|2026-12-28|swinginthenewyearstarringgarylarueandhisratpackband": "",
+  "crooners|2026-12-29|aholidaytributetogordongoodwin": "",
+  "crooners|2026-12-29|debbrownandbrianz": "",
+  "crooners|2026-12-29|letsduetstarringjenmarenandandrewfleser": "",
+  "crooners|2026-12-30|holidayatthedunsmorelodge": "",
+  "crooners|2026-12-30|larrymcdonough": "",
+  "crooners|2026-12-30|newyearseveeve": "",
+  "crooners|2026-12-30|rickcarlson": "",
+  "crooners|2026-12-31|holidayatthedunsmorelodge": "",
+  "crooners|2026-12-31|ringingin2027": "",
+  "crooners|2027-01-02|1940ssongbookmaudhixsonandrickcarlson": "",
+  "crooners|2027-01-02|christmaspostmortem": "",
+  "crooners|2027-01-03|oldmendonewman": "",
+  "crooners|2027-01-07|aneveningofjamestaylor": "",
+  "crooners|2027-01-08|riverthemusicofcarolekingjonimitchellandcarlysimon": "",
+  "crooners|2027-01-09|celticboogie": "",
+  "crooners|2027-01-09|musicofjeffbeckericclaptonandjimmypage": "",
+  "crooners|2027-01-10|steveclarkesmusicalbirthdaycelebration": "",
+  "crooners|2027-01-11|singersvoicedanchouinard": "",
+  "crooners|2027-01-13|silkandsoulthesongsofbozscaggs": "",
+  "crooners|2027-01-15|dakotaandersensingsjohnnyhartman": "",
+  "crooners|2027-01-15|onenightonlyeltonjohntribute": "",
+  "crooners|2027-01-16|acousticguitartrailblazerbillymclaughlinandspecialguestnathanwilson": "",
+  "crooners|2027-01-16|anacousticevening": "",
+  "crooners|2027-01-16|vanandkathynixon": "",
+  "crooners|2027-01-17|djangomeetswes": "",
+  "crooners|2027-01-17|miadorr": "",
+  "crooners|2027-01-17|music4martinsongsoffreedomloveandlight": "",
+  "crooners|2027-01-18|clubdaymondaycabaret": "",
+  "crooners|2027-01-20|2ndshowaddedemmasmith": "",
+  "crooners|2027-01-20|emmasmith": "",
+  "crooners|2027-01-21|lucianewellscdrelease": "",
+  "crooners|2027-01-22|modernchanteusesarabareillesingridmichaelsonandreginaspektor": "",
+  "crooners|2027-01-23|willienelsonsredheadedstranger": "",
+  "crooners|2027-01-24|verybestofeltonjohnandbillyjoel": "",
+  "crooners|2027-01-27|isthatafactthemastersofimprovisationtaketotheairwaves": "",
+  "crooners|2027-01-27|womenonthemoon": "",
+  "crooners|2027-01-28|cafeaccordionorchestra": "",
+  "crooners|2027-01-29|leslieperez": "",
+  "crooners|2027-01-30|rebeccaaadlandandfriends": "",
+  "crooners|2027-01-31|songsofhallandoates": "",
+  "crooners|2027-02-01|indigenous": "",
+  "crooners|2027-02-03|paulharperquartetplaysthemusicofwayneshorter": "",
+  "crooners|2027-02-04|groovyandethereal": "",
+  "crooners|2027-02-06|reminiscing7579": "",
+  "crooners|2027-02-07|duocorda": "",
+  "crooners|2027-02-10|nicholasdavids6thannualsongsoflovenloss": "",
+  "crooners|2027-02-11|averybarryeveningthebelovedsongsofbarrymanilow": "",
+  "crooners|2027-02-11|thingstotellyounow": "",
+  "crooners|2027-02-12|myfunnyvalentine": "",
+  "crooners|2027-02-12|phantomoftheopera": "",
+  "crooners|2027-02-14|lovelaughsandotherdisasters": "",
+  "crooners|2027-02-14|sweetheartsshowonvalentinesday": "",
+  "crooners|2027-02-19|miadorr": "",
+  "crooners|2027-02-20|harmonyarcadelivefromthegreenwayepreleaseshow": "",
+  "crooners|2027-02-20|martinzellar": "",
+  "crooners|2027-02-21|big70ssingalong": "",
+  "crooners|2027-02-28|celebrationofjohncoltranebyredplanet": "",
+  "crooners|2027-03-11|heartlightamusicaltributetothelifeandlyricsofneildiamond": "",
+  "crooners|2027-03-14|inatnasorchestrathemusicofasukakakitaniandjcsanford": "",
+  "crooners|2027-03-15|emmalinelovesongsbystarlighttour": "",
+  "crooners|2027-03-27|maggiesmashups": "",
+  "crooners|2027-04-11|maggiesmashups": "",
+  "crooners|2027-04-16|katiekadanandloganmetz": "",
+  "dakota|2026-12-27|badplusfarewelltourfinale": "",
+  "dakota|2026-12-28|badplusfarewelltourfinale": "",
+  "dakota|2026-12-29|newstandardspreenerseveshow": "",
+  "dakota|2026-12-30|newstandardspreenerseveshow": "",
+  "dakota|2026-12-31|newyearseve": "",
+  "dakota|2026-12-31|newyearseveatquinlanroom": "",
+  "dakota|2027-01-01|newyearsday": "",
+  "dakota|2027-01-02|kindredthefamilysoul": "",
+  "dakota|2027-01-03|steveturre": "",
+  "dakota|2027-01-05|brittanydavisandblackthunder": "",
+  "dakota|2027-01-06|ourhousetributetocrosbystillsnashandyoung": "",
+  "dakota|2027-01-07|southsideacesanightinneworleans": "",
+  "dakota|2027-01-08|earthwindandfire": "",
+  "dakota|2027-01-09|shabbyroadorchestra": "",
+  "dakota|2027-01-10|bizhiki": "",
+  "dakota|2027-01-11|georgemaurergroup": "",
+  "dakota|2027-01-12|toronzocannon": "",
+  "dakota|2027-01-13|oneworldthebestofstingandthepolice": "",
+  "dakota|2027-01-14|thosemedleykidsperformfragile": "",
+  "dakota|2027-01-15|belfastcowboys": "",
+  "dakota|2027-01-16|stpaulpetersonandthemplsfunkallstars": "",
+  "dakota|2027-01-17|larryschaefermemorialorchestra": "",
+  "dakota|2027-01-18|rebirthbrassband": "",
+  "dakota|2027-01-19|peterasherandjeremyclyde": "",
+  "dakota|2027-01-20|peterasherandjeremyclyde": "",
+  "dakota|2027-01-21|infidelsabobdylantribute": "",
+  "dakota|2027-01-23|rollingstoners": "",
+  "dakota|2027-01-24|societyofchemistsandheyarlo": "",
+  "dakota|2027-01-26|goldingsbernsteinstewartorgantrio": "",
+  "dakota|2027-01-27|fabiolamendez": "",
+  "dakota|2027-01-28|cookers20thanniversarytour": "",
+  "dakota|2027-01-29|garylourissolo": "",
+  "dakota|2027-01-30|maesimpsonband": "",
+  "dakota|2027-02-01|hamiltondeholandatrioplaysjobim": "",
+  "dakota|2027-02-02|marklettierigroup": "",
+  "dakota|2027-02-03|mariaschneiderorchestra": "",
+  "dakota|2027-02-04|mariaschneiderorchestra": "",
+  "dakota|2027-02-05|pharcyde": "",
+  "dakota|2027-02-06|chastitybrown": "",
+  "dakota|2027-02-07|chastitybrown": "",
+  "dakota|2027-02-08|albertlee": "",
+  "dakota|2027-02-09|juanitopascualtrioaflamencocelebrationofjimihendrix": "",
+  "dakota|2027-02-12|allsweetthingsacelebrationofblacklove": "",
+  "dakota|2027-02-13|steelydane": "",
+  "dakota|2027-02-14|asinatravalentineandrewwaleschandhisorchestra": "",
+  "dakota|2027-02-16|lowcutconnie": "",
+  "dakota|2027-02-18|mmeaallstatejazzband": "",
+  "dakota|2027-02-19|masonjennings": "",
+  "dakota|2027-02-20|masonjennings": "",
+  "dakota|2027-02-23|mmyykk": "",
+  "dakota|2027-02-24|actionduodavidbinneyandlouiscole": "",
+  "dakota|2027-02-26|dylansalferband": "",
+  "dakota|2027-02-27|nurd": "",
+  "dakota|2027-02-28|marcusmiller": "",
+  "dakota|2027-03-01|altan": "",
+  "dakota|2027-03-02|fabulousarmadillostakinittothelimitaneaglestribute": "",
+  "dakota|2027-03-03|fabulousarmadillostakinittothelimitaneaglestribute": "",
+  "dakota|2027-03-04|loslobos": "",
+  "dakota|2027-03-05|loslobos": "",
+  "dakota|2027-03-06|loslobos": "",
+  "dakota|2027-03-08|suefoleyoneguitarwoman": "",
+  "dakota|2027-03-12|bigrichard": "",
+  "dakota|2027-03-14|antoniorey": "",
+  "dakota|2027-03-15|chrissipoland": "",
+  "dakota|2027-03-16|gilbertosullivan": "",
+  "dakota|2027-03-17|vijayiyerquartet": "",
+  "dakota|2027-03-22|avishaicohentrio": "",
+  "dakota|2027-03-23|newyorkphilharmonicstringquartet": "",
+  "dakota|2027-03-24|waltertrout": "",
+  "dakota|2027-03-29|danilopereztriopanamonk": "",
+  "fine-line|2026-12-31|finaldrophouseandtechnonyeparty": "",
+  "fine-line|2027-01-09|drakenightadjaymandodedicationexperience": "",
+  "fine-line|2027-01-15|missio": "",
+  "fine-line|2027-01-16|crimewaveagothpostpunkanddarkwaveparty": "",
+  "fine-line|2027-01-18|wolvesinthethroneroom": "",
+  "fine-line|2027-01-22|gleenight": "",
+  "fine-line|2027-01-23|jesswilliamson": "",
+  "fine-line|2027-01-29|trlparty": "",
+  "fine-line|2027-01-30|grandtheftafterdark": "",
+  "fine-line|2027-01-31|babytron": "",
+  "fine-line|2027-02-02|raylandbaxter": "",
+  "fine-line|2027-02-03|hipabduction": "",
+  "fine-line|2027-02-05|slipperypeoplethemusicoftalkingheads": "",
+  "fine-line|2027-02-06|dancinginthemoonlightayachtrockparty": "",
+  "fine-line|2027-02-10|laroux": "",
+  "fine-line|2027-02-12|marianhill": "",
+  "fine-line|2027-02-13|valley": "",
+  "fine-line|2027-02-14|hanswilliams": "",
+  "fine-line|2027-02-17|littlestranger": "",
+  "fine-line|2027-02-18|peteyornsoloacoustic": "",
+  "fine-line|2027-02-19|jamesmarriott": "",
+  "fine-line|2027-02-20|bostaloch": "",
+  "fine-line|2027-02-21|dogpark": "",
+  "fine-line|2027-02-25|tatebutts": "",
+  "fine-line|2027-02-26|emonite": "",
+  "fine-line|2027-02-27|vansire": "",
+  "fine-line|2027-02-28|peneloperoad": "",
+  "fine-line|2027-03-02|gabrieljacoby": "",
+  "fine-line|2027-03-04|adriennunez": "",
+  "fine-line|2027-03-05|lennonstella": "",
+  "fine-line|2027-03-06|croweboysandgareth": "",
+  "fine-line|2027-03-07|noahrinker": "",
+  "fine-line|2027-03-09|jackkaysandhisband": "",
+  "fine-line|2027-03-11|tropidelic": "",
+  "fine-line|2027-03-12|wasiaproject": "",
+  "fine-line|2027-03-13|carolinerose": "",
+  "fine-line|2027-03-17|danielleponder": "",
+  "fine-line|2027-03-18|tyranddynazty": "",
+  "fine-line|2027-03-19|deathfromabove1979": "",
+  "fine-line|2027-03-24|marywallopers": "",
+  "fine-line|2027-03-25|teenagefanclub": "",
+  "fine-line|2027-03-28|gangofyouths": "",
+  "fine-line|2027-03-30|hurrayfortheriffraff": "",
+  "fine-line|2027-03-31|rubywaters": "",
+  "fine-line|2027-04-01|vincentlima": "",
+  "fine-line|2027-04-04|stomachbook": "",
+  "fine-line|2027-04-05|cornelius": "",
+  "fine-line|2027-04-06|chasingabbey": "",
+  "fine-line|2027-04-07|destroyboys": "",
+  "fine-line|2027-04-08|teamdresch": "",
+  "fine-line|2027-04-15|elder": "",
+  "fine-line|2027-04-16|gusdapperton": "",
+  "fine-line|2027-04-18|spencersutherland": "",
+  "fine-line|2027-04-21|faun": "",
+  "fine-line|2027-04-22|johnsplithoff": "",
+  "fine-line|2027-04-24|jroddywalstonandtheautomaticband": "",
+  "fine-line|2027-04-29|rioromeo": "",
+  "fine-line|2027-04-30|southall": "",
+  "fine-line|2027-05-01|twrp": "",
+  "fine-line|2027-05-03|getdownservices": "",
+  "fine-line|2027-05-04|kingbuffalo": "",
+  "fine-line|2027-05-08|brokenbythescream": "",
+  "fine-line|2027-05-15|gamertour": "",
+  "fine-line|2027-05-18|cleopatrick": "",
+  "fine-line|2027-06-10|xana": "",
+  "first-avenue|2026-12-31|backtothefuturenewyearseve": "",
+  "first-avenue|2027-01-08|anextraspecialtributetodollyparton": "",
+  "first-avenue|2027-01-09|gloveandspecialsauce": "",
+  "first-avenue|2027-01-10|wremix": "",
+  "first-avenue|2027-01-14|portugaltheman": "",
+  "first-avenue|2027-01-15|lastrevel": "",
+  "first-avenue|2027-01-16|dumbnathanfielderrave": "",
+  "first-avenue|2027-01-23|firstavenuesbestnewbandsof2026": "",
+  "first-avenue|2027-01-29|cantfeelmyface2010sdanceparty": "",
+  "first-avenue|2027-01-30|womacksisters": "",
+  "first-avenue|2027-02-05|heateddancepartytheultimaterivalrynight": "",
+  "first-avenue|2027-02-06|joshmeloy": "",
+  "first-avenue|2027-02-07|atmosphere": "",
+  "first-avenue|2027-02-12|sweetheartoftherodeothebirthofamericana": "",
+  "first-avenue|2027-02-13|perreo360": "",
+  "first-avenue|2027-02-19|buffalotrafficjam": "",
+  "first-avenue|2027-02-27|hotinherre2000sdanceparty": "",
+  "first-avenue|2027-03-04|dinosaurjr": "",
+  "first-avenue|2027-03-05|underscores": "",
+  "first-avenue|2027-03-07|vacations": "",
+  "first-avenue|2027-03-10|boythrob": "",
+  "first-avenue|2027-03-11|michaelshannonandjasonnarducyandfriendsplayremsdocument": "",
+  "first-avenue|2027-03-12|strike": "",
+  "first-avenue|2027-03-14|mya": "",
+  "first-avenue|2027-03-17|silversunpickups": "",
+  "first-avenue|2027-03-27|goldieboutilier": "",
+  "first-avenue|2027-04-01|tiffanyday": "",
+  "first-avenue|2027-04-03|lambrinigirls": "",
+  "first-avenue|2027-04-08|wheelerwalkerjr": "",
+  "first-avenue|2027-04-13|royalblood": "",
+  "first-avenue|2027-04-16|steelpulse": "",
+  "first-avenue|2027-04-17|whitebuffalo": "",
+  "first-avenue|2027-04-28|rickymontgomery": "",
+  "first-avenue|2027-04-29|bigxthaplug": "",
+  "first-avenue|2027-05-04|beachbunny": "",
+  "first-avenue|2027-05-05|wombats": "",
+  "first-avenue|2027-05-07|corywong": "",
+  "first-avenue|2027-05-08|corywong": "",
+  "first-avenue|2027-05-11|hellp": "",
+  "first-avenue|2027-05-14|hazlett": "",
+  "first-avenue|2027-05-15|yolatengo": "",
+  "first-avenue|2027-05-19|johnmichaelhowell": "",
+  "first-avenue|2027-06-01|tysegall": "",
+  "first-avenue|2027-06-27|whitney": "",
+  "fitzgerald|2027-01-16|happybirthdayjanisthefinalcelebrationatributetothelifeandmusicofjanisjoplin": "",
+  "fitzgerald|2027-01-23|22ndannualthelastwaltztribute": "",
+  "fitzgerald|2027-01-30|zauk": "",
+  "fitzgerald|2027-01-31|girlsnightthemusical": "",
+  "fitzgerald|2027-02-02|richardthompsonandband": "",
+  "fitzgerald|2027-02-11|docmeetsworld": "",
+  "fitzgerald|2027-02-19|whitneycummings": "",
+  "fitzgerald|2027-02-20|lesliejones": "",
+  "fitzgerald|2027-02-25|highkings": "",
+  "fitzgerald|2027-03-06|rubyslippersawizardofozballet": "",
+  "fitzgerald|2027-03-07|rubyslippersawizardofozballet": "",
+  "fitzgerald|2027-03-09|irishtenors": "",
+  "fitzgerald|2027-03-12|brothersallmanac10thanniversaryandsteelingdan25thanniversary": "",
+  "fitzgerald|2027-03-13|maninblackatributetojohnnycash": "",
+  "fitzgerald|2027-03-20|boredteachers": "",
+  "fitzgerald|2027-03-23|mrbrockofmodestmouse": "",
+  "fitzgerald|2027-03-25|julianlagequartet": "",
+  "fitzgerald|2027-03-26|akirayamaoka": "",
+  "fitzgerald|2027-03-29|welcometonightvale": "",
+  "fitzgerald|2027-04-09|garygulmans7thhour": "",
+  "fitzgerald|2027-04-15|foyvance": "",
+  "fitzgerald|2027-04-17|stevehofstetter": "",
+  "fitzgerald|2027-05-01|torikelly": "",
+  "fitzgerald|2027-05-08|sindhuvee": "",
+  "fitzgerald|2027-05-13|oldgodsofappalachia": "",
+  "fitzgerald|2027-05-20|amberautry": "",
+  "fitzgerald|2027-05-21|amberautry": "",
+  "fitzgerald|2027-06-13|mickydolenz": "",
+  "green-room|2026-12-29|tomdickandharry": "",
+  "green-room|2026-12-31|newyearseveparty": "",
+  "green-room|2027-01-02|twinstarrocket": "",
+  "green-room|2027-01-05|newbandnight45": "",
+  "green-room|2027-01-07|snapzlivebandopenmic": "",
+  "green-room|2027-01-08|badgirlsclub": "",
+  "green-room|2027-01-09|cntoclock": "",
+  "green-room|2027-01-14|snapzlivebandopenmic": "",
+  "green-room|2027-01-16|notthatinnocent": "",
+  "green-room|2027-01-19|newbandnight46": "",
+  "green-room|2027-01-21|snapzlivebandopenmic": "",
+  "green-room|2027-01-22|promiscuous": "",
+  "green-room|2027-01-23|chalant": "",
+  "green-room|2027-01-25|cultmember": "",
+  "green-room|2027-01-28|snapzlivebandopenmic": "",
+  "green-room|2027-01-30|chromeo": "",
+  "green-room|2027-02-04|snapzlivebandopenmic": "",
+  "green-room|2027-02-06|jackiehollander": "",
+  "green-room|2027-02-11|snapzlivebandopenmic": "",
+  "green-room|2027-02-17|protect": "",
+  "green-room|2027-02-18|snapzlivebandopenmic": "",
+  "green-room|2027-02-25|snapzlivebandopenmic": "",
+  "green-room|2027-03-26|mc4d": "",
+  "green-room|2027-04-23|slowcrush": "",
+  "green-room|2027-05-05|mike": "",
+  "green-room|2027-05-15|discolandabbadaytimeparty": "",
+  "green-room|2027-06-02|martinkemberandunitpurplemusicology": "",
+  "hook-and-ladder|2027-01-01|y2gayanexclusivelysapphicnyeparty": "",
+  "hook-and-ladder|2027-01-06|groovytuesdaydanceparty": "",
+  "hook-and-ladder|2027-01-15|risingvoicesfeetandbonessongsforwinternightsbrethrenbonessixfeetdeep": "",
+  "hook-and-ladder|2027-01-16|aholyplacetobeacousticbowie": "",
+  "hook-and-ladder|2027-01-23|phishininthedeadofwinter": "",
+  "hook-and-ladder|2027-01-24|ryanpiconequartetalbumrelease": "",
+  "hook-and-ladder|2027-01-24|stingingnettles": "",
+  "hook-and-ladder|2027-01-27|spacebetweenjam": "",
+  "hook-and-ladder|2027-02-03|groovytuesdaydanceparty": "",
+  "hook-and-ladder|2027-02-13|aureliovoltaire": "",
+  "hook-and-ladder|2027-02-20|hipshaker": "",
+  "hook-and-ladder|2027-02-21|dancininthedeadofwinter": "",
+  "hook-and-ladder|2027-02-21|elliebanke": "",
+  "hook-and-ladder|2027-02-28|winterjazzfestabenefitforthe2027twincitiesjazzfestival": "",
+  "hook-and-ladder|2027-03-03|groovytuesdaydanceparty": "",
+  "hook-and-ladder|2027-03-06|steepwaterband": "",
+  "hook-and-ladder|2027-03-27|panicinthedeadofwinter": "",
+  "hook-and-ladder|2027-04-03|wanderingeye": "",
+  "hook-and-ladder|2027-04-06|groovytuesdaydanceparty": "",
+  "hook-and-ladder|2027-04-17|hipshaker": "",
+  "icehouse|2027-01-02|treeandcossinglereleaseshowjoinedbywillowwatersandwitness": "",
+  "icehouse|2027-01-05|webelongtoeachothersarahmorris": "",
+  "icehouse|2027-01-06|mattmcintyretrio": "",
+  "icehouse|2027-01-12|webelongtoeachothersarahmorris": "",
+  "icehouse|2027-01-14|audreyq": "",
+  "icehouse|2027-01-19|webelongtoeachothersarahmorris": "",
+  "icehouse|2027-01-20|makingmusic": "",
+  "icehouse|2027-01-23|gregvolkeralbumrelease": "",
+  "landmark-center|2027-01-03|sundaysatlandmarkminnesotaboychoirconcerts": "",
+  "ordway|2027-01-10|duopleyelrichardegarrandalexandranepomnyashchayapiano": "",
+  "ordway|2027-01-23|andrewbradyplaysmozartsbassoonconcerto": "",
+  "ordway|2027-02-12|raduratoiplaysenescuandbach": "",
+  "ordway|2027-02-19|frankssandboxpremiere": "",
+  "ordway|2027-02-23|trioafiorianthonymcgillclarinetfleurbarronmezzosopranoandgloriachienpiano": "",
+  "ordway|2027-03-12|mozartslinzsymphony": "",
+  "palace|2027-02-12|gracepotterandthetrespassers": "",
+  "palace|2027-02-26|hippocampus": "",
+  "palace|2027-02-27|hippocampus": "",
+  "palace|2027-03-05|ashe": "",
+  "palace|2027-03-07|clutch": "",
+  "palace|2027-03-12|greenskybluegrass": "",
+  "palace|2027-03-13|semisonic": "",
+  "palace|2027-03-26|chvrches": "",
+  "palace|2027-03-27|chvrches": "",
+  "palace|2027-04-04|gettheledout": "",
+  "palace|2027-04-11|beirut": "",
+  "palace|2027-04-23|lolayoung": "",
+  "palace|2027-04-30|tovelo": "",
+  "palace|2027-05-05|hermanosgutierrez": "",
+  "palace|2027-05-09|twodoorcinemaclub": "",
+  "palace|2027-05-21|angusandjuliastone": "",
+  "palace|2027-06-04|drdog": "",
+  "pillar-forum|2026-12-28|physics": "",
+  "pillar-forum|2026-12-29|benvogelthemigration": "",
+  "pillar-forum|2026-12-30|anewyearseveeveevening": "",
+  "pillar-forum|2026-12-31|twinpeaksthereturn": "",
+  "pillar-forum|2027-01-01|elijah": "",
+  "pillar-forum|2027-01-02|happy2year": "",
+  "pillar-forum|2027-01-05|ira": "",
+  "pillar-forum|2027-01-06|tipculture": "",
+  "pillar-forum|2027-01-07|livingbloom": "",
+  "pillar-forum|2027-01-08|scallioncrew": "",
+  "pillar-forum|2027-01-09|twinlevelevents": "",
+  "pillar-forum|2027-01-10|abstentions": "",
+  "pillar-forum|2027-01-13|theydead": "",
+  "pillar-forum|2027-01-14|irisblue": "",
+  "pillar-forum|2027-01-15|lylestree": "",
+  "pillar-forum|2027-01-16|shuge": "",
+  "pillar-forum|2027-01-17|januaryheatwave": "",
+  "pillar-forum|2027-01-19|radicalblasphemy": "",
+  "pillar-forum|2027-01-20|boosterpack": "",
+  "pillar-forum|2027-01-23|commonplace": "",
+  "pillar-forum|2027-01-27|trubadour": "",
+  "pillar-forum|2027-01-28|silentisland": "",
+  "pillar-forum|2027-01-30|lavenderproject": "",
+  "pillar-forum|2027-02-04|sidewalkdiamonds": "",
+  "pillar-forum|2027-02-06|mcpiratepants": "",
+  "pillar-forum|2027-02-11|admiralfox": "",
+  "pillar-forum|2027-02-12|unsouling": "",
+  "pillar-forum|2027-02-13|critterthing": "",
+  "pillar-forum|2027-02-20|lostevidence": "",
+  "pillar-forum|2027-02-26|paradisemisplacedx": "",
+  "pillar-forum|2027-03-05|fatedefiant": "",
+  "pillar-forum|2027-03-20|fionahayes": "",
+  "pillar-forum|2027-03-30|socialcinema": "",
+  "pillar-forum|2027-04-23|runnerandbobby": "",
+  "pillar-forum|2027-04-24|trellis": "",
+  "roy-wilkins|2027-02-20|letterkennylive": "",
+  "state-fair-grandstand|2027-08-31|baileyzimmerman": "",
+  "state-fair-grandstand|2027-09-02|gabrielfluffyiglesiaslive": "",
+  "turf-club|2026-12-30|alltomorrowspetty": "",
+  "turf-club|2026-12-31|alltomorrowspetty": "",
+  "turf-club|2027-01-02|sirpsychocakewalkandamericanidiots": "",
+  "turf-club|2027-01-03|charlieparr": "",
+  "turf-club|2027-01-04|cactusblossoms": "",
+  "turf-club|2027-01-07|newfashionedhonkytonk": "",
+  "turf-club|2027-01-08|glenrustlesreunionshow": "",
+  "turf-club|2027-01-09|kars4skidstrompelemondeand747s": "",
+  "turf-club|2027-01-10|charlieparr": "",
+  "turf-club|2027-01-11|cactusblossoms": "",
+  "turf-club|2027-01-14|shrimpolympics": "",
+  "turf-club|2027-01-15|adambrandt": "",
+  "turf-club|2027-01-16|swirlies": "",
+  "turf-club|2027-01-17|charlieparr": "",
+  "turf-club|2027-01-18|cactusblossoms": "",
+  "turf-club|2027-01-21|deadmanwinter": "",
+  "turf-club|2027-01-22|houseofheavynumetal": "",
+  "turf-club|2027-01-23|bennyeverettandthebestintentions": "",
+  "turf-club|2027-01-24|charlieparr": "",
+  "turf-club|2027-01-25|cactusblossoms": "",
+  "turf-club|2027-01-28|terrapinstallion": "",
+  "turf-club|2027-01-29|reeseglover": "",
+  "turf-club|2027-01-30|phantomfearsatributetorush": "",
+  "turf-club|2027-01-31|charlieparr": "",
+  "turf-club|2027-02-04|goyourownwayafleetwoodmacsingalong": "",
+  "turf-club|2027-02-05|atributetogillianwelch": "",
+  "turf-club|2027-02-06|joepug": "",
+  "turf-club|2027-02-06|markjosephandtheamericansoulthebaddestmanalbumrelease": "",
+  "turf-club|2027-02-09|danceyourbrassoffmardigrascelebration": "",
+  "turf-club|2027-02-10|cloehubbard": "",
+  "turf-club|2027-02-12|accidentclearinghouse": "",
+  "turf-club|2027-02-13|horseshoesandhandgrenades": "",
+  "turf-club|2027-02-16|galdiveandrumgold": "",
+  "turf-club|2027-02-17|sheepdogs": "",
+  "turf-club|2027-02-18|that1guy": "",
+  "turf-club|2027-02-19|folknightoutanindiefolkdjnight": "",
+  "turf-club|2027-02-20|elno": "",
+  "turf-club|2027-02-25|flaminohs": "",
+  "turf-club|2027-02-26|zeppo": "",
+  "turf-club|2027-02-27|kelseywaldon": "",
+  "turf-club|2027-02-28|knoll": "",
+  "turf-club|2027-03-09|thao": "",
+  "turf-club|2027-03-11|tommylefroy": "",
+  "turf-club|2027-03-14|trevermkeithandlillyhiatt": "",
+  "turf-club|2027-03-15|pivotgang": "",
+  "turf-club|2027-03-17|lemonheads": "",
+  "turf-club|2027-03-21|alexcameron": "",
+  "turf-club|2027-03-27|magoo": "",
+  "turf-club|2027-03-28|chapterhouse": "",
+  "turf-club|2027-03-30|rickshawbilliesburgerpatrol": "",
+  "turf-club|2027-04-04|thisisthekit": "",
+  "turf-club|2027-04-06|fennelily": "",
+  "turf-club|2027-04-07|rasputina": "",
+  "turf-club|2027-04-08|delivery": "",
+  "turf-club|2027-04-09|gweniferraymond": "",
+  "turf-club|2027-04-10|augustana": "",
+  "turf-club|2027-04-14|cursive": "",
+  "turf-club|2027-04-22|bryanandrews": "",
+  "turf-club|2027-04-24|wethree": "",
+  "turf-club|2027-05-01|eddieandthegetaway": "",
+  "turf-club|2027-05-05|marcscibilia": "",
+  "turf-club|2027-05-06|temples": "",
+  "turf-club|2027-05-07|clapyourhandssayyeah": "",
+  "turf-club|2027-05-09|mikewatt": "",
+  "turf-club|2027-05-12|hudsonfreeman": "",
+  "turf-club|2027-05-13|zouz": "",
+  "underground|2027-01-23|comehelpmaeminneapolis": "",
+  "underground|2027-01-30|victoryreunionshow": "",
+  "underground|2027-07-16|rockyleeandgeekedgang": ""
+ }
+}
