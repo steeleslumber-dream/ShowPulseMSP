@@ -306,6 +306,9 @@ _CLUB_BUSINESS = re.compile(r"meeting|\bmtg\b|darts|karaoke|rental|open house|lu
                             r"tiny tuesdays|club open|improv|bowling|production", re.I)
 
 
+_PUB_NIGHTS = re.compile(r"brunch|quiz|kilt night|tasting|pie week|pub opens|rest day", re.I)
+
+
 def google_events(venue, items: list[dict]) -> list[dict]:
     out = []
     for item in items:
@@ -321,6 +324,8 @@ def google_events(venue, items: list[dict]) -> list[dict]:
                 clock, title = f"{int(hour[1]) + 12}:{hour[2] or '00'}", title[hour.end():].strip()
         title = " ".join(title.split())
         if venue.id == "eagles-34" and _CLUB_BUSINESS.search(title):
+            continue
+        if venue.id == "merlins-rest" and _PUB_NIGHTS.search(title):
             continue
         if item.get("status") != "cancelled" and "closed" not in title.lower() and title.lower() != "open":
             found = event(venue, title, day, clock)
