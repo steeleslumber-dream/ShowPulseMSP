@@ -1,6 +1,6 @@
 # MSP Show Pulse
 
-Music shows at 48 Minneapolis and St. Paul venues. FastAPI + SQLite/Supabase, React + Tailwind.
+Music shows at 49 Minneapolis and St. Paul venues. FastAPI + SQLite/Supabase, React + Tailwind.
 
 ## Free hosting: GitHub Pages
 Actions scrapes daily and Pages serves the result. No server or database.
@@ -76,3 +76,5 @@ live project. Upserts there are not transactional, so run one ingest job at a ti
 ## Deploy
 `docker build -t showpulse . && docker run -p 8000:8000 --env-file .env -v showpulse:/data -e DATABASE_PATH=/data/showpulse.db showpulse`
 Use an HTTPS host before pointing a webhook at it.
+
+Mystic Lake, the Fillmore, Varsity, Orchestra Hall and The Loft come from the [JamBase](https://www.jambase.com) Data API (secret `JAMBASE_API_KEY`).

@@ -50,7 +50,7 @@ function Card({ e, saved, onSave }) {
       {meta && <p className="text-sm text-zinc-500">{meta}</p>}
       <div className="mt-1 flex items-center justify-between gap-3">
         <span className={`text-base font-bold ${e.price ? 'text-pulse-cyan' : 'text-zinc-500'}`}>{e.price || 'Price not listed'}</span>
-        {e.source_url && <a href={e.source_url} {...outside} className="flex min-h-11 items-center rounded-full border border-white/20 px-4 text-sm font-semibold">Show info ↗</a>}
+        {e.source_url && <a href={e.source_url} {...outside} rel={e.source === 'jambase' ? 'nofollow noopener noreferrer' : outside.rel} className="flex min-h-11 items-center rounded-full border border-white/20 px-4 text-sm font-semibold">Show info ↗</a>}
       </div>
       <div className="mt-2 flex gap-2">
         <button onClick={onShare} className={action}>{copied ? 'Copied ✓' : 'Share'}</button>

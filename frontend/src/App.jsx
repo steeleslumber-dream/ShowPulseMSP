@@ -136,6 +136,11 @@ export default function App() {
             Updated {new Date(data.updatedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}. Check the venue before you go.
           </p>
         )}
+        {data?.events.some(e => e.source === 'jambase') && (
+          <p className="mt-2 text-center text-xs text-zinc-400">
+            <a href="https://www.jambase.com" target="_blank" rel="nofollow noopener noreferrer" className="inline-block min-h-11 py-3 underline">Powered by JamBase</a>
+          </p>
+        )}
       </main>
 
       {sheet && <VenueSheet venues={venues} selected={selected} onChange={setSelected} onClose={closeSheet} />}

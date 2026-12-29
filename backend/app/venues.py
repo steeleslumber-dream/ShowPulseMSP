@@ -1,4 +1,4 @@
-"""The 48 tracked venues. `aliases` map scraper/social spellings onto one id.
+"""The 49 tracked venues. `aliases` map scraper/social spellings onto one id.
 `calendar_url` is where the scraper looks; check each one on first run (see README)."""
 import re
 import unicodedata
@@ -14,6 +14,7 @@ class Venue:
 
 
 VENUES: tuple[Venue, ...] = (
+    Venue('mystic-lake', 'Mystic Lake Amphitheater', 'https://www.mysticlakeamp.com/shows', ('mystic lake',)),
     Venue('ledge-amp', 'The Ledge Amphitheater', 'https://www.theledgeamp.com/ledgeevents', ('the ledge', 'ledge amphitheater')),
     Venue('target-center', 'Target Center', 'https://www.targetcenter.com/events', ()),
     Venue('us-bank-stadium', 'U.S. Bank Stadium', 'https://www.usbankstadium.com/events', ('us bank stadium',)),

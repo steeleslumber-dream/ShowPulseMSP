@@ -70,8 +70,10 @@ jobs:
       - name: Build site
         env:
           VITE_STATIC: "1"
+          JAMBASE_API_KEY: ${{ secrets.JAMBASE_API_KEY }}
         run: |
           mkdir -p frontend/public/data && cp data/events.json frontend/public/data/ && { cp data/artists.json frontend/public/data/ 2>/dev/null || true; }
+          (cd backend && python jambase.py ../frontend/public/data/events.json)
           cd frontend && npm ci && npm run build
 
       - uses: actions/upload-pages-artifact@v4
