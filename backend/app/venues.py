@@ -1,4 +1,4 @@
-"""The 49 tracked venues. `aliases` map scraper/social spellings onto one id.
+"""The 50 tracked venues. `aliases` map scraper/social spellings onto one id.
 `calendar_url` is where the scraper looks; check each one on first run (see README)."""
 import re
 import unicodedata
@@ -60,6 +60,7 @@ VENUES: tuple[Venue, ...] = (
     Venue('bunkers', "Bunker's Music Bar & Grill", 'https://www.bunkersmusic.com/calendar', ('bunkers',)),
     Venue('berlin', 'Berlin', 'https://www.berlinmpls.com/', ('berlin mpls',)),
     Venue('merlins-rest', "Merlin's Rest Pub", 'https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events', ('merlins rest',)),
+    Venue('skyway-theatre', 'Skyway Theatre', 'https://skywaytheatre.com/', ('skyway theater', 'skyway')),
     Venue('the-loft', 'The Loft (at Skyway Theatre)', 'https://skywaytheatre.com/', ('the loft',)),
     Venue('caydence', 'Caydence Records & Coffee', 'https://www.caydencemn.com/events', ('caydence',)),
     Venue('clown-lounge', 'Clown Lounge (at Turf Club)', 'https://first-avenue.com/shows/', ('clown lounge',)),

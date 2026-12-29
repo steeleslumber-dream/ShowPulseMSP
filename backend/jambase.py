@@ -24,7 +24,12 @@ VENUE_IDS = {  # JamBase venue id -> ours
     "jambase:329352": "orchestra-hall",
     "jambase:7673465": "the-loft",
     "jambase:7574966": "ledge-amp",
+    "jambase:70074": "skyway-theatre",
+    "jambase:390001": "skyway-theatre",   # Studio B
+    "jambase:9106638": "skyway-theatre",  # The Lyric
+    "jambase:389966": "skyway-theatre",   # The Belmore / New Skyway Lounge
 }
+ROOMS = {"jambase:390001": "Studio B", "jambase:9106638": "The Lyric", "jambase:389966": "The Belmore"}
 MAX_PAGES = 4       # hard cap on calls per run
 KEEP_IN_RESERVE = 100  # stop well short of the monthly allowance: extra calls cost money
 GENRES = {"blues": "Jazz & Blues", "jazz": "Jazz & Blues", "bluegrass": "Folk & Country",
@@ -44,6 +49,8 @@ def to_row(e: dict) -> dict | None:
     title = e.get("x-customTitle") or str(e.get("name") or "").removesuffix(f" at {place.get('name')}")
     if not title:
         return None
+    if room := ROOMS.get(place.get("identifier")):
+        title = f"{title} ({room})"
     offers = e.get("offers") or []
     primary = [o for o in offers if o.get("category") == "ticketingLinkPrimary"] or offers
     url = next((o["url"] for o in primary if o.get("url")), None) or e.get("url")  # used exactly as returned
