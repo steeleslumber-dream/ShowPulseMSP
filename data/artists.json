@@ -857,6 +857,12 @@
   "artist": "Drinkin’ Spelling Bee",
   "genre": null
  },
+ "331-club|2027-03-21|elevendegenerates": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "eleven degenerates",
+  "genre": null
+ },
  "331-club|2027-03-21|robertwilkinson": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": "https://books.apple.com/us/author/robert-wilkinson/id14492101",
@@ -868,6 +874,108 @@
   "apple": "https://music.apple.com/us/artist/switchyard/118306088",
   "artist": "Switchyard",
   "genre": "Indie & Alternative"
+ },
+ "331-club|2027-03-22|honkytonkranch": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "HonkyTonk Ranch",
+  "genre": null
+ },
+ "331-club|2027-03-22|roefamilysingers": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/the-roe-family-singers/304384896",
+  "artist": "Roe Family Singers",
+  "genre": "Folk & Country"
+ },
+ "331-club|2027-03-23|marchconspiracyseries": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "March Conspiracy Series",
+  "genre": null
+ },
+ "331-club|2027-03-23|workersplaytimetba": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Worker’s Playtime TBA",
+  "genre": null
+ },
+ "331-club|2027-03-24|hannahhendrickson": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Hannah Hendrickson",
+  "genre": null
+ },
+ "331-club|2027-03-24|haroldshousepartyonkfaierinmccawleysharrisonstreetband": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "331-club|2027-03-25|hotgaragestringband": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Hot Garage Stringband",
+  "genre": null
+ },
+ "331-club|2027-03-26|smallcities": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/the-small-cities/278496118",
+  "artist": "The Small Cities",
+  "genre": "Indie & Alternative"
+ },
+ "331-club|2027-03-27|331clubravenight": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "331-club|2027-03-27|drinkinspellingbee": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Drinkin’ Spelling Bee",
+  "genre": null
+ },
+ "331-club|2027-03-28|beautifulbuffalodreamers": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "The Beautiful Buffalo Dreamers",
+  "genre": null
+ },
+ "331-club|2027-03-28|realchucknorad": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/the-real-chuck-norad/1764109415",
+  "artist": "The Real Chuck NORAD",
+  "genre": "Rock"
+ },
+ "331-club|2027-03-29|roefamilysingers": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": "https://music.apple.com/us/artist/the-roe-family-singers/304384896",
+  "artist": "Roe Family Singers",
+  "genre": "Folk & Country"
+ },
+ "331-club|2027-03-30|marchconspiracyseries": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "March Conspiracy Series",
+  "genre": null
+ },
+ "331-club|2027-03-30|workersplaytimetba": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Worker’s Playtime TBA",
+  "genre": null
+ },
+ "331-club|2027-03-31|haroldshousepartyonkfaisarahmorris": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "331-club|2027-03-31|lenzandfrenz": {
+  "added": "2026-12-28T18:57:04+00:00",
+  "apple": null,
+  "artist": "Lenz and Frenz",
+  "genre": null
  },
  "7th-st-entry|2026-12-31|internetkidsnewyearsevehyperpopdanceparty": {
   "added": "",
@@ -2627,24 +2735,6 @@
   "artist": "Darlingside",
   "genre": "Indie & Alternative"
  },
- "crooners|2026-12-27|acharliebrownchristmas": {
-  "added": "",
-  "apple": null,
-  "artist": "A Charlie Brown Christmas",
-  "genre": "Jazz & Blues"
- },
- "crooners|2026-12-27|ahollyjollyholiday": {
-  "added": "",
-  "apple": null,
-  "artist": "A Holly Jolly Holiday",
-  "genre": null
- },
- "crooners|2026-12-27|aneveningofintimatejazz": {
-  "added": "",
-  "apple": null,
-  "artist": "An Evening of Intimate Jazz",
-  "genre": "Jazz & Blues"
- },
  "crooners|2026-12-28|erinlivingstonanddalealexander": {
   "added": "",
   "apple": null,
@@ -2723,6 +2813,18 @@
   "artist": "CHRISTMAS POST-MORTEM",
   "genre": null
  },
+ "crooners|2027-01-02|katiegeartyandfrankmerchlewitz": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": "Katie Gearty and Frank Merchlewitz",
+  "genre": null
+ },
+ "crooners|2027-01-03|dorothydoringandtedgodbout": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": "Dorothy Doring and Ted Godbout",
+  "genre": null
+ },
  "crooners|2027-01-03|oldmendonewman": {
   "added": "",
   "apple": null,
@@ -2733,6 +2835,18 @@
   "added": "",
   "apple": null,
   "artist": "An Evening of James Taylor",
+  "genre": "Jazz & Blues"
+ },
+ "crooners|2027-01-07|colleenrayeandtedgodbout": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": "Colleen Raye and Ted Godbout",
+  "genre": null
+ },
+ "crooners|2027-01-08|cindischeffler": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/cindi-scheffler/198195773",
+  "artist": "Cindi Scheffler",
   "genre": "Jazz & Blues"
  },
  "crooners|2027-01-08|riverthemusicofcarolekingjonimitchellandcarlysimon": {
@@ -2752,6 +2866,12 @@
   "apple": null,
   "artist": "The Music of Jeff Beck",
   "genre": null
+ },
+ "crooners|2027-01-10|scottiemiller": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/scottie-miller/346967184",
+  "artist": "Scottie Miller",
+  "genre": "Pop"
  },
  "crooners|2027-01-10|steveclarkesmusicalbirthdaycelebration": {
   "added": "",
@@ -2939,6 +3059,12 @@
   "artist": "A Very Barry Evening",
   "genre": null
  },
+ "crooners|2027-02-11|katiegeartyandfrankmerchlewitz": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": "Katie Gearty and Frank Merchlewitz",
+  "genre": null
+ },
  "crooners|2027-02-11|thingstotellyounow": {
   "added": "",
   "apple": null,
@@ -2993,6 +3119,12 @@
   "artist": "THE BIG 70’S SINGALONG",
   "genre": "Jazz & Blues"
  },
+ "crooners|2027-02-21|dorothydoringandtedgodbout": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": "Dorothy Doring and Ted Godbout",
+  "genre": null
+ },
  "crooners|2027-02-28|celebrationofjohncoltranebyredplanet": {
   "added": "",
   "apple": null,
@@ -3034,12 +3166,6 @@
   "apple": "https://music.apple.com/us/artist/katie-kadan/670158762",
   "artist": "Katie Kadan",
   "genre": "Jazz & Blues"
- },
- "dakota|2026-12-27|badplusfarewelltourfinale": {
-  "added": "",
-  "apple": null,
-  "artist": "The Bad Plus Farewell Tour Finale",
-  "genre": null
  },
  "dakota|2026-12-28|badplusfarewelltourfinale": {
   "added": "",
@@ -4577,6 +4703,12 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
+ "eagles-34|2027-01-03|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "eagles-34|2027-01-06|riversiderockets": {
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
@@ -4601,11 +4733,17 @@
   "artist": "The Neighborz Band",
   "genre": null
  },
- "eagles-34|2027-01-13|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
+ "eagles-34|2027-01-10|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-01-13|badcompanions": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/the-bad-companions/499600550",
+  "artist": "Bad Companions",
+  "genre": "Rock"
  },
  "eagles-34|2027-01-16|annaharrisshowshadwalddetailscoming": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4619,17 +4757,17 @@
   "artist": "Tailspin",
   "genre": "Punk"
  },
+ "eagles-34|2027-01-17|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "eagles-34|2027-01-20|folkpunkandfriends": {
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
   "artist": "Folk Punk and friends",
   "genre": "Punk"
- },
- "eagles-34|2027-01-20|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
-  "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
  },
  "eagles-34|2027-01-20|mondayclub": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4637,10 +4775,10 @@
   "artist": "Monday Club",
   "genre": "Electronic"
  },
- "eagles-34|2027-01-22|missshannonsockhop4thfridays": {
-  "added": "2026-12-28T20:09:52+00:00",
+ "eagles-34|2027-01-22|missshannonsockhop": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon sock hop 4th fridays",
+  "artist": "Miss Shannon sock hop",
   "genre": null
  },
  "eagles-34|2027-01-23|lostevidencemillennialfalcon8pmlostevidence9pmwitchsyndicate10pmnectarous11pmpayoutmidnight": {
@@ -4661,11 +4799,17 @@
   "artist": "TC Ramblers",
   "genre": null
  },
- "eagles-34|2027-01-27|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
+ "eagles-34|2027-01-24|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-01-27|kindafondawanda": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/kinda-fonda-wanda/1614921712",
+  "artist": "Kinda Fonda Wanda",
+  "genre": "Folk & Country"
  },
  "eagles-34|2027-01-29|wilsonparcepreleasesbow": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4685,11 +4829,17 @@
   "artist": "Down the Road",
   "genre": "Rock"
  },
- "eagles-34|2027-02-03|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
+ "eagles-34|2027-01-31|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-02-03|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-02-06|klezmeronice": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4709,11 +4859,17 @@
   "artist": "Riverside Outlaws",
   "genre": null
  },
- "eagles-34|2027-02-10|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
+ "eagles-34|2027-02-07|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-02-10|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-02-13|cajuncrawfishhotdishmardigrascelebration": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4739,17 +4895,23 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
+ "eagles-34|2027-02-14|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "eagles-34|2027-02-17|folkpunkandfriends": {
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
   "artist": "Folk Punk and Friends",
   "genre": "Punk"
  },
- "eagles-34|2027-02-17|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
-  "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+ "eagles-34|2027-02-17|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-02-19|midsoheartlandindierock": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4775,11 +4937,17 @@
   "artist": "T C Ramblers",
   "genre": null
  },
- "eagles-34|2027-02-24|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
+ "eagles-34|2027-02-21|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-02-24|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-02-25|americanarootsseriessylviaivyspiritensemblechicago": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4805,11 +4973,17 @@
   "artist": "Johnny No Cash",
   "genre": null
  },
- "eagles-34|2027-03-03|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
+ "eagles-34|2027-02-28|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-03-03|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-03-04|waydynamictouringfromaustralia": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4829,17 +5003,23 @@
   "artist": "The Country Doctors Band",
   "genre": "Folk & Country"
  },
+ "eagles-34|2027-03-07|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "eagles-34|2027-03-10|aubreyjaneharlowsophiehiroko": {
   "added": "2026-12-28T20:09:52+00:00",
   "apple": "https://music.apple.com/us/artist/aubrey-jane/1523776749",
   "artist": "Aubrey Jane",
   "genre": "Indie & Alternative"
  },
- "eagles-34|2027-03-10|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
-  "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+ "eagles-34|2027-03-10|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-03-13|newriversideramblers": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4859,17 +5039,23 @@
   "artist": "The Neighborz Band",
   "genre": null
  },
+ "eagles-34|2027-03-14|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
  "eagles-34|2027-03-17|folkpunkandfriends": {
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
   "artist": "Folk Punk and Friends",
   "genre": "Punk"
  },
- "eagles-34|2027-03-17|missshannonpresents": {
-  "added": "2026-12-28T20:09:52+00:00",
-  "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+ "eagles-34|2027-03-17|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-03-20|northernhammer": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4883,11 +5069,17 @@
   "artist": "Tailspin",
   "genre": "Punk"
  },
- "eagles-34|2027-03-24|missshannonpresents": {
-  "added": "2026-12-28T20:15:19+00:00",
+ "eagles-34|2027-03-21|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-03-24|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-03-26|northernruinpunkfestival2027day1": {
   "added": "2026-12-28T20:15:19+00:00",
@@ -4913,11 +5105,17 @@
   "artist": "Johnny no Cash",
   "genre": null
  },
- "eagles-34|2027-03-31|missshannonpresents": {
-  "added": "2026-12-28T20:15:19+00:00",
+ "eagles-34|2027-03-28|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-03-31|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-04-04|countrydoctorsband": {
   "added": "2026-12-28T20:15:19+00:00",
@@ -4925,11 +5123,17 @@
   "artist": "The Country Doctors Band",
   "genre": "Folk & Country"
  },
- "eagles-34|2027-04-07|missshannonpresents": {
-  "added": "2026-12-28T20:15:19+00:00",
+ "eagles-34|2027-04-04|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-04-07|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-04-11|bluecanyon": {
   "added": "2026-12-28T20:15:19+00:00",
@@ -4937,11 +5141,17 @@
   "artist": "Blue Canyon",
   "genre": null
  },
- "eagles-34|2027-04-14|missshannonpresents": {
-  "added": "2026-12-28T20:15:19+00:00",
+ "eagles-34|2027-04-11|twincitiescountrydancers": {
+  "added": "2026-12-29T14:18:10+00:00",
   "apple": null,
-  "artist": "Miss Shannon presents",
-  "genre": null
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "eagles-34|2027-04-14|tbd": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/tbd/1536774124",
+  "artist": "TBD",
+  "genre": "Hip-Hop & R&B"
  },
  "eagles-34|2027-04-17|morpheusfundraiser": {
   "added": "2026-12-28T20:15:19+00:00",
@@ -5241,12 +5451,6 @@
   "added": "",
   "apple": null,
   "artist": "Jack Kays And His Band",
-  "genre": null
- },
- "fine-line|2027-03-10|jayskiandthedawn": {
-  "added": "2026-12-28T20:15:19+00:00",
-  "apple": null,
-  "artist": "Jayski and the Dawn",
   "genre": null
  },
  "fine-line|2027-03-11|tropidelic": {
@@ -6587,6 +6791,12 @@
   "artist": "Magic Nights @ MetroNOME",
   "genre": null
  },
+ "metronome|2027-01-14|legendsofjazzpiano": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": "Legends of Jazz Piano",
+  "genre": "Jazz & Blues"
+ },
  "metronome|2027-01-15|lostgoldentoads": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -6683,6 +6893,12 @@
   "artist": "Magic Nights @ MetroNOME",
   "genre": null
  },
+ "metronome|2027-02-11|loveanddefiancept2": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": null,
+  "artist": "Love & Defiance Pt",
+  "genre": "Jazz & Blues"
+ },
  "metronome|2027-02-15|mondaysmetronomefreecommunityconcerts": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -6742,6 +6958,12 @@
   "apple": null,
   "artist": "Magic Nights @ MetroNOME",
   "genre": null
+ },
+ "metronome|2027-03-11|timechangesacompleteperformanceoftimeoutbydavebrubeck": {
+  "added": "2026-12-29T14:18:10+00:00",
+  "apple": "https://music.apple.com/us/artist/time-changes/1585064581",
+  "artist": "Time Changes",
+  "genre": "Jazz & Blues"
  },
  "metronome|2027-03-15|mondaysmetronomefreecommunityconcerts": {
   "added": "2026-12-28T18:57:04+00:00",

@@ -1,71 +1,6 @@
 {
- "updated_at": "2026-12-28T20:14:18+00:00",
+ "updated_at": "2026-12-29T14:17:29+00:00",
  "events": [
-  {
-   "dedup_key": "crooners|2026-12-27|aneveningofintimatejazz",
-   "venue_id": "crooners",
-   "title": "An Evening of Intimate Jazz with Linda Peterson and Jason Peterson (Maggie's Piano Lounge)",
-   "date": "2026-12-27",
-   "time": "17:00",
-   "price": "Free",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/an-evening-of-intimate-jazz-with-linda-peterson-2/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/an-evening-of-intimate-jazz-with-linda-peterson-2/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-27|ahollyjollyholiday",
-   "venue_id": "crooners",
-   "title": "A Holly Jolly Holiday with the Minnesota Boychoir (Main Stage Showroom)",
-   "date": "2026-12-27",
-   "time": "18:00",
-   "price": "$25.00 - $35.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/a-holly-jolly-holiday-with-the-minnesota-boychoir/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/a-holly-jolly-holiday-with-the-minnesota-boychoir/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-27|acharliebrownchristmas",
-   "venue_id": "crooners",
-   "title": "A Charlie Brown Christmas with the Blue Ox Trio (Dunsmore Jazz Room)",
-   "date": "2026-12-27",
-   "time": "19:00",
-   "price": "$25.00 - $35.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/a-charlie-brown-christmas-with-the-blue-ox-trio/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/a-charlie-brown-christmas-with-the-blue-ox-trio/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dakota|2026-12-27|badplusfarewelltourfinale",
-   "venue_id": "dakota",
-   "title": "The Bad Plus Farewell Tour Finale",
-   "date": "2026-12-27",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.dakotacooks.com/event/the-bad-plus-dec2026/2026-12-27/2/",
-   "source_urls": [
-    "https://www.dakotacooks.com/event/the-bad-plus-dec2026/2026-12-27/1/",
-    "https://www.dakotacooks.com/event/the-bad-plus-dec2026/2026-12-27/2/"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "crooners|2026-12-28|erinlivingstonanddalealexander",
    "venue_id": "crooners",
@@ -1354,6 +1289,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-01-02|katiegeartyandfrankmerchlewitz",
+   "venue_id": "crooners",
+   "title": "Katie Gearty and Frank Merchlewitz (Maggie's Piano Lounge)",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/katie-gearty-and-frank-merchlewitz-2/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/katie-gearty-and-frank-merchlewitz-2/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "white-squirrel|2027-01-02|tumblingdaisieswjeffreyrobertlarsonduo",
    "venue_id": "white-squirrel",
    "title": "Tumbling Daisies w. Jeffrey Robert Larson Duo",
@@ -1770,6 +1721,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-01-03|dorothydoringandtedgodbout",
+   "venue_id": "crooners",
+   "title": "Dorothy Doring and Ted Godbout (Maggie's Piano Lounge)",
+   "date": "2027-01-03",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/dorothy-doring-and-ted-godbout-3/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/dorothy-doring-and-ted-godbout-3/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crooners|2027-01-03|oldmendonewman",
    "venue_id": "crooners",
    "title": "Old Men Do Newman (Dunsmore Jazz Room)",
@@ -1821,6 +1788,22 @@
    "dedup_key": "eagles-34|2027-01-03|emmyspartyforeunoia",
    "venue_id": "eagles-34",
    "title": "Emmys Party for Eunoia",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-01-03|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
    "date": "2027-01-03",
    "time": "18:30",
    "price": null,
@@ -2474,6 +2457,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-01-07|colleenrayeandtedgodbout",
+   "venue_id": "crooners",
+   "title": "Colleen Raye and Ted Godbout (Maggie's Piano Lounge)",
+   "date": "2027-01-07",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/colleen-raye-and-ted-godbout-4/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/colleen-raye-and-ted-godbout-4/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "white-squirrel|2027-01-07|aemmywoodscuntryclubwmonica",
    "venue_id": "white-squirrel",
    "title": "A Emmy Woods Cuntry Club w. Monica",
@@ -2678,6 +2677,22 @@
    "source_url": "https://first-avenue.com/event/2027-01-new-fashioned-honky-tonk/",
    "source_urls": [
     "https://first-avenue.com/event/2027-01-new-fashioned-honky-tonk/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "crooners|2027-01-08|cindischeffler",
+   "venue_id": "crooners",
+   "title": "Cindi Scheffler (Maggie's Piano Lounge)",
+   "date": "2027-01-08",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/cindi-scheffler-13/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/cindi-scheffler-13/"
    ],
    "is_demo": false
   },
@@ -3339,6 +3354,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-01-10|scottiemiller",
+   "venue_id": "crooners",
+   "title": "Scottie Miller (Maggie's Piano Lounge)",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/scottie-miller-17/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/scottie-miller-17/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-01-10|phineandfriends",
    "venue_id": "driftwood",
    "title": "PHINE & FRIENDS",
@@ -3367,6 +3398,22 @@
    "source_url": "https://whitesquirrelbar.com/event/the-squirez/",
    "source_urls": [
     "https://whitesquirrelbar.com/event/the-squirez/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-01-10|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-01-10",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
    ],
    "is_demo": false
   },
@@ -3899,9 +3946,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-01-13|missshannonpresents",
+   "dedup_key": "eagles-34|2027-01-13|badcompanions",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents Bad Companions",
    "date": "2027-01-13",
    "time": "19:00",
    "price": null,
@@ -4039,6 +4086,22 @@
    "source_url": "https://whitesquirrelbar.com/event/fuzzy-math-3/",
    "source_urls": [
     "https://whitesquirrelbar.com/event/fuzzy-math-3/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-01-14|legendsofjazzpiano",
+   "venue_id": "metronome",
+   "title": "32nd Street Jazz present Legends of Jazz Piano (minus the piano!)",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/32nd-street-jazz-present-legends-of-jazz-piano-minus-the-piano/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/32nd-street-jazz-present-legends-of-jazz-piano-minus-the-piano/"
    ],
    "is_demo": false
   },
@@ -5020,6 +5083,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-01-17|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-01-17",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "dakota|2027-01-17|larryschaefermemorialorchestra",
    "venue_id": "dakota",
    "title": "Martin Dosh Presents: The Larry Schaefer Memorial Orchestra",
@@ -5645,22 +5724,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-01-20|missshannonpresents",
-   "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
-   "date": "2027-01-20",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.eagles34.org/events-entertainment.html",
-   "source_urls": [
-    "https://www.eagles34.org/events-entertainment.html"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "eagles-34|2027-01-20|mondayclub",
    "venue_id": "eagles-34",
    "title": "Miss Shannon presents Monday Club",
@@ -6045,9 +6108,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-01-22|missshannonsockhop4thfridays",
+   "dedup_key": "eagles-34|2027-01-22|missshannonsockhop",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon sock hop 4th fridays",
+   "title": "Miss Shannon sock hop feat. J-Mo & Jaylighters",
    "date": "2027-01-22",
    "time": "19:00",
    "price": null,
@@ -6814,6 +6877,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-01-24|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-01-24",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "dakota|2027-01-24|societyofchemistsandheyarlo",
    "venue_id": "dakota",
    "title": "Society of Chemists & HEYARLO",
@@ -7262,9 +7341,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-01-27|missshannonpresents",
+   "dedup_key": "eagles-34|2027-01-27|kindafondawanda",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents Kinda Fonda Wanda",
    "date": "2027-01-27",
    "time": "19:00",
    "price": null,
@@ -8127,6 +8206,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-01-31|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-01-31",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-01-31|beckykapellandthefat6",
    "venue_id": "331-club",
    "title": "Becky Kapell and The Fat 6",
@@ -8575,9 +8670,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-02-03|missshannonpresents",
+   "dedup_key": "eagles-34|2027-02-03|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-02-03",
    "time": "19:00",
    "price": null,
@@ -9394,6 +9489,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-02-07|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-02-07",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-02-07|brassmessengers",
    "venue_id": "331-club",
    "title": "Brass Messengers",
@@ -9778,9 +9889,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-02-10|missshannonpresents",
+   "dedup_key": "eagles-34|2027-02-10|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-02-10",
    "time": "19:00",
    "price": null,
@@ -9874,6 +9985,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-02-11|katiegeartyandfrankmerchlewitz",
+   "venue_id": "crooners",
+   "title": "Katie Gearty and Frank Merchlewitz (Maggie's Piano Lounge)",
+   "date": "2027-02-11",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/katie-gearty-and-frank-merchlewitz-3/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/katie-gearty-and-frank-merchlewitz-3/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crooners|2027-02-11|thingstotellyounow",
    "venue_id": "crooners",
    "title": "Things to tell you now: with Lux String Quartet & Kristina Rodel Sorum (Dunsmore Jazz Room)",
@@ -9886,6 +10013,22 @@
    "source_url": "https://www.croonersmn.com/events/things-to-tell-you-now-with-lux-string-quartet-kristina-rodel-sorum/",
    "source_urls": [
     "https://www.croonersmn.com/events/things-to-tell-you-now-with-lux-string-quartet-kristina-rodel-sorum/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-02-11|loveanddefiancept2",
+   "venue_id": "metronome",
+   "title": "32nd Street Jazz present Love & Defiance Pt, 2",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/32nd-street-jazz-present-love-defiance-pt-2/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/32nd-street-jazz-present-love-defiance-pt-2/"
    ],
    "is_demo": false
   },
@@ -10611,6 +10754,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-02-14|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-02-14",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "dakota|2027-02-14|asinatravalentineandrewwaleschandhisorchestra",
    "venue_id": "dakota",
    "title": "A Sinatra Valentine: Andrew Walesch & His Orchestra",
@@ -10948,9 +11107,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-02-17|missshannonpresents",
+   "dedup_key": "eagles-34|2027-02-17|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-02-17",
    "time": "19:00",
    "price": null,
@@ -11800,6 +11959,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-02-21|dorothydoringandtedgodbout",
+   "venue_id": "crooners",
+   "title": "Dorothy Doring and Ted Godbout (Maggie's Piano Lounge)",
+   "date": "2027-02-21",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/dorothy-doring-and-ted-godbout-4/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/dorothy-doring-and-ted-godbout-4/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-02-21|phineandfriends",
    "venue_id": "driftwood",
    "title": "PHINE & FRIENDS",
@@ -11828,6 +12003,22 @@
    "source_url": "https://www.croonersmn.com/events/the-big-70s-singalong-15/",
    "source_urls": [
     "https://www.croonersmn.com/events/the-big-70s-singalong-15/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-02-21|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-02-21",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
    ],
    "is_demo": false
   },
@@ -12168,9 +12359,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-02-24|missshannonpresents",
+   "dedup_key": "eagles-34|2027-02-24|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-02-24",
    "time": "19:00",
    "price": null,
@@ -12938,6 +13129,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-02-28|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-02-28",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-02-28|realchucknorad",
    "venue_id": "331-club",
    "title": "The Real Chuck NORAD",
@@ -13307,9 +13514,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-03-03|missshannonpresents",
+   "dedup_key": "eagles-34|2027-03-03|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-03-03",
    "time": "19:00",
    "price": null,
@@ -13932,6 +14139,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-03-07|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-03-07",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-03-07|brassmessengers",
    "venue_id": "331-club",
    "title": "Brass Messengers",
@@ -14300,9 +14523,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-03-10|missshannonpresents",
+   "dedup_key": "eagles-34|2027-03-10|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-03-10",
    "time": "19:00",
    "price": null,
@@ -14396,18 +14619,18 @@
    "is_demo": false
   },
   {
-   "dedup_key": "fine-line|2027-03-10|jayskiandthedawn",
-   "venue_id": "fine-line",
-   "title": "Jayski and the Dawn featuring Jay Lane",
-   "date": "2027-03-10",
-   "time": null,
+   "dedup_key": "metronome|2027-03-11|timechangesacompleteperformanceoftimeoutbydavebrubeck",
+   "venue_id": "metronome",
+   "title": "32nd Street Jazz presents Time Changes – a complete performance of Time Out by Dave Brubeck",
+   "date": "2027-03-11",
+   "time": "19:00",
    "price": null,
    "age_limit": null,
    "event_type": "music",
    "source": "website",
-   "source_url": "https://first-avenue.com/event/jayski-and-the-dawn-featuring-jay-lane/",
+   "source_url": "https://metronomebrewery.com/live-music/32nd-street-jazz-presents-time-changes-a-complete-performance-of-time-out-by-dave-brubeck/",
    "source_urls": [
-    "https://first-avenue.com/event/jayski-and-the-dawn-featuring-jay-lane/"
+    "https://metronomebrewery.com/live-music/32nd-street-jazz-presents-time-changes-a-complete-performance-of-time-out-by-dave-brubeck/"
    ],
    "is_demo": false
   },
@@ -15052,6 +15275,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-03-14|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-03-14",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crooners|2027-03-14|inatnasorchestrathemusicofasukakakitaniandjcsanford",
    "venue_id": "crooners",
    "title": "*RESCHEDULED* Inatnas Orchestra: The Music of Asuka Kakitani and JC Sanford (Main Stage Showroom)",
@@ -15453,9 +15692,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-03-17|missshannonpresents",
+   "dedup_key": "eagles-34|2027-03-17|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-03-17",
    "time": "19:00",
    "price": null,
@@ -16030,6 +16269,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-03-21|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-03-21",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-03-21|switchyard",
    "venue_id": "331-club",
    "title": "Switchyard",
@@ -16078,6 +16333,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-03-21|elevendegenerates",
+   "venue_id": "331-club",
+   "title": "eleven degenerates",
+   "date": "2027-03-21",
+   "time": "22:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://331club.com/",
+   "source_urls": [
+    "https://331club.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "turf-club|2027-03-21|alexcameron",
    "venue_id": "turf-club",
    "title": "Alex Cameron",
@@ -16110,6 +16381,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-03-22|honkytonkranch",
+   "venue_id": "331-club",
+   "title": "HonkyTonk Ranch",
+   "date": "2027-03-22",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/profile.php?id=100094683949311&mibextid=LQQJ4d",
+   "source_urls": [
+    "https://www.facebook.com/profile.php?id=100094683949311&mibextid=LQQJ4d"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "dakota|2027-03-22|avishaicohentrio",
    "venue_id": "dakota",
    "title": "Avishai Cohen Trio",
@@ -16138,6 +16425,38 @@
    "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-03-22/",
    "source_urls": [
     "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-03-22/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-22|roefamilysingers",
+   "venue_id": "331-club",
+   "title": "Roe Family Singers",
+   "date": "2027-03-22",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/roefamilysingers/?fref=ts",
+   "source_urls": [
+    "https://www.facebook.com/roefamilysingers/?fref=ts"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-23|workersplaytimetba",
+   "venue_id": "331-club",
+   "title": "Worker’s Playtime TBA",
+   "date": "2027-03-23",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://331club.com/",
+   "source_urls": [
+    "https://331club.com/"
    ],
    "is_demo": false
   },
@@ -16206,6 +16525,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-03-23|marchconspiracyseries",
+   "venue_id": "331-club",
+   "title": "March Conspiracy Series featuring Mumblin’ Drew’s Oldfangled Orchestrators",
+   "date": "2027-03-23",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://mumblindrew.com",
+   "source_urls": [
+    "https://mumblindrew.com"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "7th-st-entry|2027-03-23|forager",
    "venue_id": "7th-st-entry",
    "title": "FORAGER",
@@ -16254,9 +16589,25 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-03-24|missshannonpresents",
+   "dedup_key": "331-club|2027-03-24|haroldshousepartyonkfaierinmccawleysharrisonstreetband",
+   "venue_id": "331-club",
+   "title": "Harold’s House Party on KFAI Erin McCawley’s Harrison Street Band",
+   "date": "2027-03-24",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/profile.php?id=100063582730118",
+   "source_urls": [
+    "https://www.facebook.com/profile.php?id=100063582730118"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-24|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-03-24",
    "time": "19:00",
    "price": null,
@@ -16299,6 +16650,22 @@
    "source_urls": [
     "https://www.dakotacooks.com/series/walter-trout/2027-03-24/1/",
     "https://www.dakotacooks.com/series/walter-trout/2027-03-24/2/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-24|hannahhendrickson",
+   "venue_id": "331-club",
+   "title": "Hannah Hendrickson",
+   "date": "2027-03-24",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.instagram.com/cutrufello.mary?gwpx=eTFqY3M4b3Z0MmRs",
+   "source_urls": [
+    "https://www.instagram.com/cutrufello.mary?gwpx=eTFqY3M4b3Z0MmRs"
    ],
    "is_demo": false
   },
@@ -16363,6 +16730,22 @@
    "source_url": "https://www.thecedar.org/events/ghosted",
    "source_urls": [
     "https://www.thecedar.org/events/ghosted"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-25|hotgaragestringband",
+   "venue_id": "331-club",
+   "title": "Hot Garage Stringband",
+   "date": "2027-03-25",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.instagram.com/hotgaragestringband?dmpr=ZXBjcm9xd3NsbTUx",
+   "source_urls": [
+    "https://www.instagram.com/hotgaragestringband?dmpr=ZXBjcm9xd3NsbTUx"
    ],
    "is_demo": false
   },
@@ -16511,6 +16894,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-03-26|smallcities",
+   "venue_id": "331-club",
+   "title": "The Small Cities",
+   "date": "2027-03-26",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/share/1A9kP1HA12/?mibextid=wwXIfr",
+   "source_urls": [
+    "https://www.facebook.com/share/1A9kP1HA12/?mibextid=wwXIfr"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "fitzgerald|2027-03-26|akirayamaoka",
    "venue_id": "fitzgerald",
    "title": "Akira Yamaoka",
@@ -16623,6 +17022,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-03-27|drinkinspellingbee",
+   "venue_id": "331-club",
+   "title": "Drinkin’ Spelling Bee",
+   "date": "2027-03-27",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://331club.com/",
+   "source_urls": [
+    "https://331club.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-03-27|machineryhill",
    "venue_id": "driftwood",
    "title": "Machinery Hill",
@@ -16683,6 +17098,22 @@
    "source_url": "https://www.bunkersmusic.com/calendar",
    "source_urls": [
     "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-27|331clubravenight",
+   "venue_id": "331-club",
+   "title": "331 Club Rave Night",
+   "date": "2027-03-27",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://331club.com/",
+   "source_urls": [
+    "https://331club.com/"
    ],
    "is_demo": false
   },
@@ -16815,6 +17246,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-03-28|beautifulbuffalodreamers",
+   "venue_id": "331-club",
+   "title": "The Beautiful Buffalo Dreamers",
+   "date": "2027-03-28",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.instagram.com/thebeautifulbuffalodreamers?gwpx=OW0xMHlodXVhZHA5",
+   "source_urls": [
+    "https://www.instagram.com/thebeautifulbuffalodreamers?gwpx=OW0xMHlodXVhZHA5"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-03-28|phineandfriends",
    "venue_id": "driftwood",
    "title": "Phine & Friends",
@@ -16827,6 +17274,38 @@
    "source_url": "https://www.driftwoodcharbar.com/",
    "source_urls": [
     "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-28|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-03-28",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-28|realchucknorad",
+   "venue_id": "331-club",
+   "title": "The Real Chuck NORAD",
+   "date": "2027-03-28",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.instagram.com/the_real_chuck_norad?igsh=MWM1amt4bnVyYmh4Zw==",
+   "source_urls": [
+    "https://www.instagram.com/the_real_chuck_norad?igsh=MWM1amt4bnVyYmh4Zw=="
    ],
    "is_demo": false
   },
@@ -16927,6 +17406,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-03-29|roefamilysingers",
+   "venue_id": "331-club",
+   "title": "Roe Family Singers",
+   "date": "2027-03-29",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/roefamilysingers/?fref=ts",
+   "source_urls": [
+    "https://www.facebook.com/roefamilysingers/?fref=ts"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "fitzgerald|2027-03-29|welcometonightvale",
    "venue_id": "fitzgerald",
    "title": "Welcome to Night Vale",
@@ -16939,6 +17434,22 @@
    "source_url": "https://first-avenue.com/event/2027-03-welcome-to-night-vale/",
    "source_urls": [
     "https://first-avenue.com/event/2027-03-welcome-to-night-vale/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-30|workersplaytimetba",
+   "venue_id": "331-club",
+   "title": "Worker’s Playtime TBA",
+   "date": "2027-03-30",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://331club.com/",
+   "source_urls": [
+    "https://331club.com/"
    ],
    "is_demo": false
   },
@@ -16971,6 +17482,22 @@
    "source_url": "https://www.bunkersmusic.com/calendar",
    "source_urls": [
     "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-30|marchconspiracyseries",
+   "venue_id": "331-club",
+   "title": "March Conspiracy Series featuring Mumblin’ Drew’s Oldfangled Orchestrators",
+   "date": "2027-03-30",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://mumblindrew.com",
+   "source_urls": [
+    "https://mumblindrew.com"
    ],
    "is_demo": false
   },
@@ -17071,9 +17598,25 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-03-31|missshannonpresents",
+   "dedup_key": "331-club|2027-03-31|haroldshousepartyonkfaisarahmorris",
+   "venue_id": "331-club",
+   "title": "Harold’s House Party on KFAI Sarah Morris",
+   "date": "2027-03-31",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/profile.php?id=100063582730118",
+   "source_urls": [
+    "https://www.facebook.com/profile.php?id=100063582730118"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-03-31|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-03-31",
    "time": "19:00",
    "price": null,
@@ -17083,6 +17626,22 @@
    "source_url": "https://www.eagles34.org/events-entertainment.html",
    "source_urls": [
     "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "331-club|2027-03-31|lenzandfrenz",
+   "venue_id": "331-club",
+   "title": "Lenz and Frenz (Certain members of Pert Near Sandstone, Farmhouse Band, San Souci Quartet, Row of Ducks)",
+   "date": "2027-03-31",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571",
+   "source_urls": [
+    "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
    ],
    "is_demo": false
   },
@@ -17391,6 +17950,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-04-04|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-04-04",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "cedar|2027-04-04|yasuakishimizuandmiekoshimizu",
    "venue_id": "cedar",
    "title": "An Evening with Yasuaki Shimizu and Mieko Shimizu",
@@ -17695,9 +18270,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-04-07|missshannonpresents",
+   "dedup_key": "eagles-34|2027-04-07|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-04-07",
    "time": "19:00",
    "price": null,
@@ -18143,6 +18718,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-04-11|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-04-11",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "cedar|2027-04-11|cedarandcelticjunctionartscenterpresentgnoss",
    "venue_id": "cedar",
    "title": "The Cedar and Celtic Junction Arts Center present An Evening with Gnoss",
@@ -18367,9 +18958,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-04-14|missshannonpresents",
+   "dedup_key": "eagles-34|2027-04-14|tbd",
    "venue_id": "eagles-34",
-   "title": "Miss Shannon presents",
+   "title": "Miss Shannon presents TBD",
    "date": "2027-04-14",
    "time": "19:00",
    "price": null,
