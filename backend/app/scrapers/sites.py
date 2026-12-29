@@ -277,6 +277,30 @@ def music_cafe(venue, soup):
                 yield event(venue, title, infer_date(int(m[1]), int(m[2]), int(m[3])))
 
 
+def wix_events(venue, soup):
+    """Wix Events keeps its list as JSON in the page; dates are UTC. Undated items are skipped."""
+    tag = soup.find("script", id="wix-warmup-data")
+    stack, out = [json.loads(tag.string)] if tag and tag.string else [], []
+    while stack:
+        node = stack.pop()
+        if isinstance(node, list):
+            stack.extend(node)
+        if not isinstance(node, dict):
+            continue
+        config = (node.get("scheduling") or {}).get("config") if isinstance(node.get("scheduling"), dict) else None
+        if not config:
+            stack.extend(node.values())
+            continue
+        if config.get("scheduleTbd") or not config.get("startDate"):
+            continue
+        start = datetime.fromisoformat(config["startDate"].replace("Z", "+00:00")).astimezone(PACIFIC)
+        if start.date() < show_day():
+            continue
+        url = f"https://www.theledgeamp.com/event-details/{node['slug']}" if node.get("slug") else None
+        out.append(event(venue, node.get("title"), start.date().isoformat(), start.strftime("%H:%M"), url=url))
+    return [e for e in out if e]
+
+
 READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": cedar,
            "hook-and-ladder": hook_and_ladder, "icehouse": icehouse, "underground": underground,
            "grand-casino-arena": event_items, "target-center": event_items,
@@ -285,7 +309,7 @@ READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": 
            "crooners": crooners, "state-fair-grandstand": state_fair, "ordway": ordway,
            "bunkers": bunkers,
            "white-squirrel": events_calendar, "metronome": events_calendar, "331-club": club_331,
-           "mn-music-cafe": music_cafe}
+           "mn-music-cafe": music_cafe, "ledge-amp": wix_events}
 
 
 # Listings that need the page's own buttons: the filter to pick (if any) before "load more"

@@ -27,3 +27,11 @@ def test_long_listings_are_not_cut_off(tmp_path):
     repo = SQLiteRepo(f"{tmp_path}/t.db")
     ingest(repo, [sites.event(VENUES_BY_ID["driftwood"], f"Band {i}", "2027-01-05") for i in range(1200)], "website")
     assert len(repo.query("0000", None, [], [])) == 1200
+
+
+def test_wix_events_skip_undated():
+    html = """<script id="wix-warmup-data">{"a":{"events":[
+      {"title":"Summer Band","slug":"summer-band","scheduling":{"config":{"startDate":"2027-07-11T00:00:00Z"}}},
+      {"title":"Gift Card","scheduling":{"config":{"scheduleTbd":true}}}]}}</script>"""
+    found = sites.read(VENUES_BY_ID["ledge-amp"], html)
+    assert [(e["title"], e["date"], e["time"]) for e in found] == [("Summer Band", "2027-07-10", "19:00")]
