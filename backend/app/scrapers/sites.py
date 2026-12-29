@@ -277,6 +277,26 @@ def music_cafe(venue, soup):
                 yield event(venue, title, infer_date(int(m[1]), int(m[2]), int(m[3])))
 
 
+WIX_PAGES = {"ledge-amp": "https://www.theledgeamp.com/event-details/",
+             "mortimers": "https://www.mortimerscalendar.com/event-details-registration/"}
+_NOT_A_SHOW = re.compile(r"\b(trivia|comedy|bingo)\b", re.I)
+
+
+def opendate(venue, soup):
+    """Opendate venue pages: one card per show with a date line and a "Doors - Show" line."""
+    out = []
+    for a in soup.select('a.public-listing-text[href*="/e/"]'):
+        lines = [p.get_text(" ", strip=True) for p in a.find_parent(class_="card-body").select("p.public-listing-date")]
+        if not lines:
+            continue
+        date = datetime.strptime(lines[0], "%B %d, %Y").date()
+        clock = re.search(r"Show:\s*(\d{1,2}:\d{2}\s*[AP]M)", " ".join(lines))
+        time = datetime.strptime(clock[1].replace(" ", ""), "%I:%M%p").strftime("%H:%M") if clock else None
+        if date >= show_day():
+            out.append(event(venue, a.get_text(" ", strip=True), date.isoformat(), time, url=a["href"].split("?")[0]))
+    return [e for e in out if e]
+
+
 def wix_events(venue, soup):
     """Wix Events keeps its list as JSON in the page; dates are UTC. Undated items are skipped."""
     tag = soup.find("script", id="wix-warmup-data")
@@ -296,7 +316,9 @@ def wix_events(venue, soup):
         start = datetime.fromisoformat(config["startDate"].replace("Z", "+00:00")).astimezone(PACIFIC)
         if start.date() < show_day():
             continue
-        url = f"https://www.theledgeamp.com/event-details/{node['slug']}" if node.get("slug") else None
+        url = WIX_PAGES[venue.id] + node["slug"] if node.get("slug") else None
+        if venue.id == "mortimers" and _NOT_A_SHOW.search(node.get("title") or ""):
+            continue
         out.append(event(venue, node.get("title"), start.date().isoformat(), start.strftime("%H:%M"), url=url))
     return [e for e in out if e]
 
@@ -309,7 +331,7 @@ READERS = {**{v: first_avenue for v in FIRST_AVE}, "cabooze": cabooze, "cedar": 
            "crooners": crooners, "state-fair-grandstand": state_fair, "ordway": ordway,
            "bunkers": bunkers,
            "white-squirrel": events_calendar, "metronome": events_calendar, "331-club": club_331,
-           "mn-music-cafe": music_cafe, "ledge-amp": wix_events}
+           "mn-music-cafe": music_cafe, "ledge-amp": wix_events, "mortimers": wix_events, "uptown-vfw": opendate}
 
 
 # Listings that need the page's own buttons: the filter to pick (if any) before "load more"

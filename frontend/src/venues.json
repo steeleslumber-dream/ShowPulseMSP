@@ -198,5 +198,13 @@
  {
   "id": "skyway-theatre",
   "name": "Skyway Theatre"
+ },
+ {
+  "id": "mortimers",
+  "name": "Mortimer's"
+ },
+ {
+  "id": "uptown-vfw",
+  "name": "Uptown VFW"
  }
 ]

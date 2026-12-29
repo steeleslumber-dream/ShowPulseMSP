@@ -1,4 +1,4 @@
-"""The 50 tracked venues. `aliases` map scraper/social spellings onto one id.
+"""The 52 tracked venues. `aliases` map scraper/social spellings onto one id.
 `calendar_url` is where the scraper looks; check each one on first run (see README)."""
 import re
 import unicodedata
@@ -14,6 +14,8 @@ class Venue:
 
 
 VENUES: tuple[Venue, ...] = (
+    Venue('mortimers', "Mortimer's", 'https://www.mortimerscalendar.com/', ('mortimers',)),
+    Venue('uptown-vfw', 'Uptown VFW', 'https://app.opendate.io/c/uptown-vfw-681', ('james ballentine vfw', 'vfw post 246')),
     Venue('mystic-lake', 'Mystic Lake Amphitheater', 'https://www.mysticlakeamp.com/shows', ('mystic lake',)),
     Venue('ledge-amp', 'The Ledge Amphitheater', 'https://www.theledgeamp.com/ledgeevents', ('the ledge', 'ledge amphitheater')),
     Venue('target-center', 'Target Center', 'https://www.targetcenter.com/events', ()),

@@ -35,3 +35,13 @@ def test_wix_events_skip_undated():
       {"title":"Gift Card","scheduling":{"config":{"scheduleTbd":true}}}]}}</script>"""
     found = sites.read(VENUES_BY_ID["ledge-amp"], html)
     assert [(e["title"], e["date"], e["time"]) for e in found] == [("Summer Band", "2027-07-10", "19:00")]
+
+
+def test_opendate_cards_and_mortimers_skips_trivia():
+    card = """<div class="card-body"><p><a class="public-listing-text" href="https://app.opendate.io/e/x-1?t=1"><strong>The Band</strong></a></p>
+      <p class="public-listing-date">January 15, 2099</p><p class="public-listing-date">Doors: 7:00 PM - Show: 8:30 PM</p></div>"""
+    [e] = sites.read(VENUES_BY_ID["uptown-vfw"], card)
+    assert (e["title"], e["date"], e["time"], e["source_url"]) == ("The Band", "2099-01-15", "20:30", "https://app.opendate.io/e/x-1")
+    wix = """<script id="wix-warmup-data">[{"title":"TUESDAY TRIVIA MAFIA","scheduling":{"config":{"startDate":"2099-07-11T00:00:00Z"}}},
+      {"title":"DJ Night","slug":"dj","scheduling":{"config":{"startDate":"2099-07-12T00:00:00Z"}}}]</script>"""
+    assert [e["title"] for e in sites.read(VENUES_BY_ID["mortimers"], wix)] == ["DJ Night"]

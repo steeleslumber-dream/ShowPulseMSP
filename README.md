@@ -1,6 +1,6 @@
 # MSP Show Pulse
 
-Music shows at 50 Minneapolis and St. Paul venues. FastAPI + SQLite/Supabase, React + Tailwind.
+Music shows at 52 Minneapolis and St. Paul venues. FastAPI + SQLite/Supabase, React + Tailwind.
 
 ## Free hosting: GitHub Pages
 Actions scrapes daily and Pages serves the result. No server or database.
