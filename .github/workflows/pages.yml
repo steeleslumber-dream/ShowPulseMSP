@@ -65,6 +65,9 @@ jobs:
           git add data
           git diff --cached --quiet || { git commit -m "Update shows" && git pull --rebase && git push; }
 
+      - name: Calendar check (temporary)
+        run: python tools/check.py
+
       - uses: actions/setup-node@v7
         with: { node-version: 24 }
       - name: Build site
