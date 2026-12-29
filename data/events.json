@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T14:17:29+00:00",
+ "updated_at": "2026-12-29T19:49:01+00:00",
  "events": [
   {
    "dedup_key": "crooners|2026-12-28|erinlivingstonanddalealexander",
@@ -581,6 +581,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mortimers|2026-12-30|djsnuggles",
+   "venue_id": "mortimers",
+   "title": "DJ SNUGGLES",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/dj-snuggles",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/dj-snuggles"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "dakota|2026-12-30|newstandardspreenerseveshow",
    "venue_id": "dakota",
    "title": "The New Standards Preener’s Eve Show",
@@ -903,6 +919,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mortimers|2026-12-31|assortment",
+   "venue_id": "mortimers",
+   "title": "THE ASSORTMENT W/ DJ MICHAEL GREY NYE",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/the-assortment-w-dj-michael-grey-nye",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/the-assortment-w-dj-michael-grey-nye"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "berlin|2026-12-31|newyearsevemikepiferandgrady",
    "venue_id": "berlin",
    "title": "NEW YEAR’S EVE | Mike Pifer & Grady (Not Grady)",
@@ -1193,6 +1225,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mortimers|2027-01-01|blckbinpxrti",
+   "venue_id": "mortimers",
+   "title": "BLCK BIN PXRTI w/ YUNG SCARFACE WILL ROBINSON CONZEMIUS PRESTON HODEK SPENCER LAMOTT DUROW",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/blck-bin-pxrti-w-yung-scarface-will-robinson-conzemius-preston-hodek-spencer-lamott-durow",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/blck-bin-pxrti-w-yung-scarface-will-robinson-conzemius-preston-hodek-spencer-lamott-durow"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "cabooze|2027-01-01|firstdance",
    "venue_id": "cabooze",
    "title": "FIRST DANCE",
@@ -1449,6 +1497,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "berlin|2027-01-02|goldharriswozniakjohnson",
+   "venue_id": "berlin",
+   "title": "Gold · Harris · Wozniak · Johnson",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.berlinmpls.com/calendar/gold-harris-wozniak-johnson",
+   "source_urls": [
+    "https://www.berlinmpls.com/calendar/gold-harris-wozniak-johnson"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "merlins-rest|2027-01-02|lochtune",
    "venue_id": "merlins-rest",
    "title": "Lochtune",
@@ -1525,6 +1589,22 @@
    "source_url": "https://www.bunkersmusic.com/calendar",
    "source_urls": [
     "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-02|alexisrose",
+   "venue_id": "mortimers",
+   "title": "ALEXIS ROSE + MICHAEL GREY",
+   "date": "2027-01-02",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/alexis-rose-michael-grey",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/alexis-rose-michael-grey"
    ],
    "is_demo": false
   },
@@ -1897,9 +1977,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "white-squirrel|2027-01-03|ursaminor",
+   "dedup_key": "white-squirrel|2027-01-03|ursaminorwmoonshinehollow",
    "venue_id": "white-squirrel",
-   "title": "Ursa Minor",
+   "title": "Ursa Minor w. Moonshine Hollow",
    "date": "2027-01-03",
    "time": "21:00",
    "price": null,
@@ -2021,6 +2101,22 @@
    "source_url": "https://www.facebook.com/roefamilysingers/?fref=ts",
    "source_urls": [
     "https://www.facebook.com/roefamilysingers/?fref=ts"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-04|autotunekaraoke",
+   "venue_id": "mortimers",
+   "title": "Autotune Karaoke",
+   "date": "2027-01-04",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-04-21-00",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-04-21-00"
    ],
    "is_demo": false
   },
@@ -2709,6 +2805,22 @@
    "source_url": "https://whitesquirrelbar.com/event/railroad-island-2/",
    "source_urls": [
     "https://whitesquirrelbar.com/event/railroad-island-2/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-01-08|alecmadsen",
+   "venue_id": "eagles-34",
+   "title": "Alec Madsen",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
    ],
    "is_demo": false
   },
@@ -3690,6 +3802,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mortimers|2027-01-11|autotunekaraoke",
+   "venue_id": "mortimers",
+   "title": "Autotune Karaoke",
+   "date": "2027-01-11",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-11-21-00",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-11-21-00"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "white-squirrel|2027-01-11|pyrmafrost",
    "venue_id": "white-squirrel",
    "title": "Pyrmafrost",
@@ -4410,6 +4538,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "uptown-vfw|2027-01-15|caribbeannight",
+   "venue_id": "uptown-vfw",
+   "title": "Caribbean Night",
+   "date": "2027-01-15",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/caribbean-night-january-15-2027-822859",
+   "source_urls": [
+    "https://app.opendate.io/e/caribbean-night-january-15-2027-822859"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-01-15|comebacks",
    "venue_id": "driftwood",
    "title": "The Comebacks",
@@ -4694,6 +4838,22 @@
    "source_url": "https://331club.com/",
    "source_urls": [
     "https://331club.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "uptown-vfw|2027-01-16|gatheringdarknessiv",
+   "venue_id": "uptown-vfw",
+   "title": "Gathering Darkness IV",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/gathering-darkness-iv-january-16-2027-815613",
+   "source_urls": [
+    "https://app.opendate.io/e/gathering-darkness-iv-january-16-2027-815613"
    ],
    "is_demo": false
   },
@@ -5367,6 +5527,22 @@
    "source_url": "https://www.facebook.com/roefamilysingers/?fref=ts",
    "source_urls": [
     "https://www.facebook.com/roefamilysingers/?fref=ts"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-18|autotunekaraoke",
+   "venue_id": "mortimers",
+   "title": "Autotune Karaoke",
+   "date": "2027-01-18",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-18-21-00",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-18-21-00"
    ],
    "is_demo": false
   },
@@ -7101,6 +7277,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mortimers|2027-01-25|autotunekaraoke",
+   "venue_id": "mortimers",
+   "title": "Autotune Karaoke",
+   "date": "2027-01-25",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-25-21-00",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-01-25-21-00"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "white-squirrel|2027-01-25|flyingtswlochtunemaxineandthemountainmen",
    "venue_id": "white-squirrel",
    "title": "The Flying T’s w. Lochtune, Maxine & the Mountain Men",
@@ -7501,6 +7693,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-01-28|barlowsneosoulnight",
+   "venue_id": "crooners",
+   "title": "Barlow’s Neo Soul Night (Dunsmore Jazz Room)",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "price": "$25.00 - $35.00",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/barlows-neo-soul-night/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/barlows-neo-soul-night/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "metronome|2027-01-28|mnguitarsocietymonthlyfreeconcertswingingjazzduo",
    "venue_id": "metronome",
    "title": "MN Guitar Society Monthly FREE Concert – Swinging Jazz Duo!",
@@ -7661,6 +7869,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "white-squirrel|2027-01-29|newriverboatramblers",
+   "venue_id": "white-squirrel",
+   "title": "The New Riverboat Ramblers",
+   "date": "2027-01-29",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://whitesquirrelbar.com/event/the-new-riverboat-ramblers-2/",
+   "source_urls": [
+    "https://whitesquirrelbar.com/event/the-new-riverboat-ramblers-2/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-01-29|snowremovalblues",
    "venue_id": "driftwood",
    "title": "Snow Removal Blues",
@@ -7689,6 +7913,22 @@
    "source_url": "https://www.eagles34.org/events-entertainment.html",
    "source_urls": [
     "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "uptown-vfw|2027-01-29|4onthefloorsunflowerfoxandthechickenleggoldensatellite",
+   "venue_id": "uptown-vfw",
+   "title": "The 4onthefloor - Sunflower Fox and the Chicken Leg - Golden Satellite",
+   "date": "2027-01-29",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/the-4onthefloor-sunflower-fox-and-the-chicken-leg-golden-satellite-january-29-2027-815619",
+   "source_urls": [
+    "https://app.opendate.io/e/the-4onthefloor-sunflower-fox-and-the-chicken-leg-golden-satellite-january-29-2027-815619"
    ],
    "is_demo": false
   },
@@ -7726,6 +7966,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mortimers|2027-01-29|harlow",
+   "venue_id": "mortimers",
+   "title": "Harlow + Lily Blue + Emily How + Mignonette",
+   "date": "2027-01-29",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/harlow-lily-blue-emily-how-mignonette",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/harlow-lily-blue-emily-how-mignonette"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-01-29|meatraffleska",
    "venue_id": "driftwood",
    "title": "MeatRaffle Ska",
@@ -7738,6 +7994,22 @@
    "source_url": "https://www.driftwoodcharbar.com/",
    "source_urls": [
     "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "white-squirrel|2027-01-29|hazyphasewseminargrandholler",
+   "venue_id": "white-squirrel",
+   "title": "The Hazy Phase w. Seminar, Grand Holler",
+   "date": "2027-01-29",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://whitesquirrelbar.com/event/the-hazy-phase/",
+   "source_urls": [
+    "https://whitesquirrelbar.com/event/the-hazy-phase/"
    ],
    "is_demo": false
   },
@@ -7962,6 +8234,22 @@
    "source_url": "https://www.driftwoodcharbar.com/",
    "source_urls": [
     "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "crooners|2027-01-30|saturdaynightfunkandsoulrevue",
+   "venue_id": "crooners",
+   "title": "Urban Classic Presents The Saturday Night Funk and Soul Revue (Main Stage Showroom)",
+   "date": "2027-01-30",
+   "time": "19:30",
+   "price": "$45.00 - $55.00",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/urban-classic-presents-the-saturday-night-funk-and-soul-revue/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/urban-classic-presents-the-saturday-night-funk-and-soul-revue/"
    ],
    "is_demo": false
   },
@@ -8442,6 +8730,22 @@
    "source_url": "https://www.facebook.com/roefamilysingers/?fref=ts",
    "source_urls": [
     "https://www.facebook.com/roefamilysingers/?fref=ts"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-02-01|autotunekaraoke",
+   "venue_id": "mortimers",
+   "title": "Autotune Karaoke",
+   "date": "2027-02-01",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-02-01-21-00",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-02-01-21-00"
    ],
    "is_demo": false
   },
@@ -8972,6 +9276,22 @@
    "source_url": "https://www.driftwoodcharbar.com/",
    "source_urls": [
     "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "uptown-vfw|2027-02-05|demandandsupplyakediatherapperandtwain",
+   "venue_id": "uptown-vfw",
+   "title": "DEMAND & SUPPLY :: Akedia TheRapper and TWAIN with  XO, Streech, Chuicy Baby, Sounds by SDOT, Hosted by Choc",
+   "date": "2027-02-05",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/demand-supply-akedia-therapper-and-twain-with-xo-streech-chuicy-baby-sounds-by-sdot-hosted-by-choc-february-05-2027-785746",
+   "source_urls": [
+    "https://app.opendate.io/e/demand-supply-akedia-therapper-and-twain-with-xo-streech-chuicy-baby-sounds-by-sdot-hosted-by-choc-february-05-2027-785746"
    ],
    "is_demo": false
   },
@@ -11235,6 +11555,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-02-18|fredastairesongbook",
+   "venue_id": "crooners",
+   "title": "The Fred Astaire Songbook (Dunsmore Jazz Room)",
+   "date": "2027-02-18",
+   "time": "18:00",
+   "price": "$30.00 - $40.00",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/the-fred-astaire-songbook/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/the-fred-astaire-songbook/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "green-room|2027-02-18|snapzlivebandopenmic",
    "venue_id": "green-room",
    "title": "Snapz Live Band Open Mic",
@@ -11408,6 +11744,22 @@
    "source_url": "https://www.thecedar.org/events/cedar-commissions-2026-night-1",
    "source_urls": [
     "https://www.thecedar.org/events/cedar-commissions-2026-night-1"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "uptown-vfw|2027-02-19|dreday2027",
+   "venue_id": "uptown-vfw",
+   "title": "DRE DAY 2027",
+   "date": "2027-02-19",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/dre-day-2027-february-19-2027-819263",
+   "source_urls": [
+    "https://app.opendate.io/e/dre-day-2027-february-19-2027-819263"
    ],
    "is_demo": false
   },
@@ -12872,6 +13224,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "uptown-vfw|2027-02-27|blackboyzluvuglydubstepdjbattlebuttahoptnsjoyboyye77asmokeyandzmo",
+   "venue_id": "uptown-vfw",
+   "title": "Black Boyz Luv Ugly Dubstep: DJ Battle :: Buttah, Optns, Joyboy, YE77A, SMOKEY and ZMO",
+   "date": "2027-02-27",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/black-boyz-luv-ugly-dubstep-dj-battle-buttah-optns-joyboy-ye77a-smokey-and-zmo-february-27-2027-815675",
+   "source_urls": [
+    "https://app.opendate.io/e/black-boyz-luv-ugly-dubstep-dj-battle-buttah-optns-joyboy-ye77a-smokey-and-zmo-february-27-2027-815675"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-02-27|horizonband",
    "venue_id": "driftwood",
    "title": "Horizon Band",
@@ -13990,6 +14358,22 @@
    "source_url": "https://www.driftwoodcharbar.com/",
    "source_urls": [
     "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "uptown-vfw|2027-03-06|belfastcowboys",
+   "venue_id": "uptown-vfw",
+   "title": "The Belfast Cowboys",
+   "date": "2027-03-06",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/the-belfast-cowboys-march-06-2027-790489",
+   "source_urls": [
+    "https://app.opendate.io/e/the-belfast-cowboys-march-06-2027-790489"
    ],
    "is_demo": false
   },
@@ -16734,6 +17118,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "uptown-vfw|2027-03-25|ivandthestrangebandxpossessedbypauljames",
+   "venue_id": "uptown-vfw",
+   "title": "IV and The Strange Band x Possessed by Paul James",
+   "date": "2027-03-25",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/iv-and-the-strange-band-x-possessed-by-paul-james-march-25-2027-814222",
+   "source_urls": [
+    "https://app.opendate.io/e/iv-and-the-strange-band-x-possessed-by-paul-james-march-25-2027-814222"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-03-25|hotgaragestringband",
    "venue_id": "331-club",
    "title": "Hot Garage Stringband",
@@ -16874,6 +17274,22 @@
    "source_url": "https://shows.greenroommn.com/shows/mc4d-186230",
    "source_urls": [
     "https://shows.greenroommn.com/shows/mc4d-186230"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "uptown-vfw|2027-03-26|dollyrots",
+   "venue_id": "uptown-vfw",
+   "title": "The Dollyrots with Leggy and Cheap Bouquet",
+   "date": "2027-03-26",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://app.opendate.io/e/the-dollyrots-with-leggy-and-cheap-bouquet-march-26-2027-781360",
+   "source_urls": [
+    "https://app.opendate.io/e/the-dollyrots-with-leggy-and-cheap-bouquet-march-26-2027-781360"
    ],
    "is_demo": false
   },

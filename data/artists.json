@@ -1577,6 +1577,12 @@
   "artist": "Early Evening Jazz",
   "genre": "Jazz & Blues"
  },
+ "berlin|2027-01-02|goldharriswozniakjohnson": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "Gold · Harris · Wozniak · Johnson",
+  "genre": null
+ },
  "bunkers|2026-12-29|internationalregaeallstars": {
   "added": "",
   "apple": null,
@@ -2993,6 +2999,12 @@
   "artist": "… Women on the Moon",
   "genre": null
  },
+ "crooners|2027-01-28|barlowsneosoulnight": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Jazz & Blues"
+ },
  "crooners|2027-01-28|cafeaccordionorchestra": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/cafe-accordion-orchestra/253977175",
@@ -3010,6 +3022,12 @@
   "apple": null,
   "artist": "Rebecca Aadland & Friends",
   "genre": "Jazz & Blues"
+ },
+ "crooners|2027-01-30|saturdaynightfunkandsoulrevue": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": null
  },
  "crooners|2027-01-31|songsofhallandoates": {
   "added": "",
@@ -3094,6 +3112,12 @@
   "apple": null,
   "artist": "Sweethearts Show on Valentine’s Day",
   "genre": null
+ },
+ "crooners|2027-02-18|fredastairesongbook": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "The Fred Astaire Songbook",
+  "genre": "Jazz & Blues"
  },
  "crooners|2027-02-19|miadorr": {
   "added": "",
@@ -4720,6 +4744,12 @@
   "apple": "https://music.apple.com/us/artist/americana-roots/1506279910",
   "artist": "Americana Roots",
   "genre": "Folk & Country"
+ },
+ "eagles-34|2027-01-08|alecmadsen": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "Alec Madsen",
+  "genre": null
  },
  "eagles-34|2027-01-09|catfishseagal": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -7277,6 +7307,66 @@
   "artist": "++++++++THE HIGH & MIGHTY BAND+++++8-11",
   "genre": null
  },
+ "mortimers|2026-12-30|djsnuggles": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "mortimers|2026-12-31|assortment": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "mortimers|2027-01-01|blckbinpxrti": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "BLCK BIN PXRTI",
+  "genre": null
+ },
+ "mortimers|2027-01-02|alexisrose": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": "https://music.apple.com/us/artist/alexis-rose/1711498910",
+  "artist": "ALEXIS ROSE",
+  "genre": "Pop"
+ },
+ "mortimers|2027-01-04|autotunekaraoke": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
+ },
+ "mortimers|2027-01-11|autotunekaraoke": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
+ },
+ "mortimers|2027-01-18|autotunekaraoke": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
+ },
+ "mortimers|2027-01-25|autotunekaraoke": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
+ },
+ "mortimers|2027-01-29|harlow": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": "https://music.apple.com/us/artist/harlow/1577463349",
+  "artist": "Harlow",
+  "genre": "Folk & Country"
+ },
+ "mortimers|2027-02-01|autotunekaraoke": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
+ },
  "ordway|2027-01-10|duopleyelrichardegarrandalexandranepomnyashchayapiano": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/duo-pleyel/1500448937",
@@ -8129,6 +8219,60 @@
   "artist": "Rocky Lee & GeekedGanG",
   "genre": null
  },
+ "uptown-vfw|2027-01-15|caribbeannight": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
+ "uptown-vfw|2027-01-16|gatheringdarknessiv": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "Gathering Darkness IV",
+  "genre": null
+ },
+ "uptown-vfw|2027-01-29|4onthefloorsunflowerfoxandthechickenleggoldensatellite": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": "https://music.apple.com/us/artist/the-4onthefloor/362131943",
+  "artist": "The 4onthefloor",
+  "genre": "Rock"
+ },
+ "uptown-vfw|2027-02-05|demandandsupplyakediatherapperandtwain": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "DEMAND & SUPPLY",
+  "genre": null
+ },
+ "uptown-vfw|2027-02-19|dreday2027": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "DRE DAY 2027",
+  "genre": null
+ },
+ "uptown-vfw|2027-02-27|blackboyzluvuglydubstepdjbattlebuttahoptnsjoyboyye77asmokeyandzmo": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Dance / DJ"
+ },
+ "uptown-vfw|2027-03-06|belfastcowboys": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": "https://music.apple.com/us/artist/the-belfast-cowboys/301282172",
+  "artist": "The Belfast Cowboys",
+  "genre": "Rock"
+ },
+ "uptown-vfw|2027-03-25|ivandthestrangebandxpossessedbypauljames": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
+ "uptown-vfw|2027-03-26|dollyrots": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": "https://music.apple.com/us/artist/the-dollyrots/75832164",
+  "artist": "The Dollyrots",
+  "genre": "Rock"
+ },
  "us-bank-stadium|2027-04-10|lukecombs": {
   "added": "2026-12-28T19:19:54+00:00",
   "apple": "https://music.apple.com/us/artist/luke-combs/815635315",
@@ -8243,11 +8387,11 @@
   "artist": "TBA",
   "genre": "Electronic"
  },
- "white-squirrel|2027-01-03|ursaminor": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": "https://music.apple.com/us/artist/ursa-minor/48615280",
-  "artist": "Ursa Minor",
-  "genre": "Indie & Alternative"
+ "white-squirrel|2027-01-03|ursaminorwmoonshinehollow": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "Ursa Minor w. Moonshine Hollow",
+  "genre": null
  },
  "white-squirrel|2027-01-04|mccawleyhurricaneandottowtonyhoule": {
   "added": "2026-12-28T18:57:04+00:00",
@@ -8571,6 +8715,18 @@
   "added": "2026-12-28T18:57:04+00:00",
   "apple": "https://music.apple.com/us/artist/the-get-up-mondays/6846429794",
   "artist": "The Get Up Mondays",
+  "genre": null
+ },
+ "white-squirrel|2027-01-29|hazyphasewseminargrandholler": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "The Hazy Phase w. Seminar",
+  "genre": null
+ },
+ "white-squirrel|2027-01-29|newriverboatramblers": {
+  "added": "2026-12-29T19:49:48+00:00",
+  "apple": null,
+  "artist": "The New Riverboat Ramblers",
   "genre": null
  }
 }
