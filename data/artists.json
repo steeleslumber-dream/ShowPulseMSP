@@ -1,16 +1,4 @@
 {
- "331-club|2026-12-28|honkytonkranch": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "HonkyTonk Ranch",
-  "genre": null
- },
- "331-club|2026-12-28|roefamilysingers": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": "https://music.apple.com/us/artist/the-roe-family-singers/304384896",
-  "artist": "Roe Family Singers",
-  "genre": "Folk & Country"
- },
  "331-club|2026-12-29|decemberconspiracyseries": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -1529,12 +1517,6 @@
   "artist": "Remi Wolf",
   "genre": "Pop"
  },
- "berlin|2026-12-28|willkjeerquintet": {
-  "added": "",
-  "apple": null,
-  "artist": "Will Kjeer Quintet",
-  "genre": null
- },
  "berlin|2026-12-29|tarekabdelqaderquartet": {
   "added": "",
   "apple": null,
@@ -1581,6 +1563,12 @@
   "added": "2026-12-29T19:49:48+00:00",
   "apple": null,
   "artist": "Gold · Harris · Wozniak · Johnson",
+  "genre": null
+ },
+ "berlin|2027-01-02|latenightloungeluziafuschia": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": null,
   "genre": null
  },
  "bunkers|2026-12-29|internationalregaeallstars": {
@@ -2447,6 +2435,12 @@
   "artist": "JayBee & the Routine",
   "genre": null
  },
+ "bunkers|2027-06-27|drmamboscomboweeklyfor40yearshereatbunkers": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": "Dr Mambo's Combo",
+  "genre": null
+ },
  "cabooze|2026-12-31|ultimatenewyearseveparty": {
   "added": "",
   "apple": null,
@@ -2740,18 +2734,6 @@
   "apple": "https://music.apple.com/us/artist/darlingside/254259212",
   "artist": "Darlingside",
   "genre": "Indie & Alternative"
- },
- "crooners|2026-12-28|erinlivingstonanddalealexander": {
-  "added": "",
-  "apple": null,
-  "artist": "Erin Livingston and Dale Alexander",
-  "genre": null
- },
- "crooners|2026-12-28|swinginthenewyearstarringgarylarueandhisratpackband": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": null
  },
  "crooners|2026-12-29|aholidaytributetogordongoodwin": {
   "added": "",
@@ -3191,12 +3173,6 @@
   "artist": "Katie Kadan",
   "genre": "Jazz & Blues"
  },
- "dakota|2026-12-28|badplusfarewelltourfinale": {
-  "added": "",
-  "apple": null,
-  "artist": "The Bad Plus Farewell Tour Finale",
-  "genre": null
- },
  "dakota|2026-12-29|newstandardspreenerseveshow": {
   "added": "",
   "apple": null,
@@ -3603,12 +3579,6 @@
   "added": "",
   "apple": null,
   "artist": "Danilo Pérez Trio",
-  "genre": null
- },
- "driftwood|2026-12-28|russiansagainstwar": {
-  "added": "2026-12-28T20:09:52+00:00",
-  "apple": null,
-  "artist": "Russians Against War",
   "genre": null
  },
  "driftwood|2026-12-29|stdominicstrio": {
@@ -4696,6 +4666,24 @@
   "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
   "artist": "St Dominic's Trio",
   "genre": "Rock"
+ },
+ "driftwood|2027-06-27|arthousetheaterproductions": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": "Art House Theater Productions",
+  "genre": null
+ },
+ "driftwood|2027-06-27|phineandfriends": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": "Phine & Friends",
+  "genre": null
+ },
+ "driftwood|2027-06-27|shotgunragtimeband": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": "Shotgun Ragtime Band",
+  "genre": null
  },
  "eagles-34|2026-12-30|missshannontinglers": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -6227,6 +6215,12 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
+ "green-room|2027-02-02|newbandnight47": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
  "green-room|2027-02-04|snapzlivebandopenmic": {
   "added": "",
   "apple": null,
@@ -6749,12 +6743,6 @@
   "artist": "Deano and the Dinosaurs",
   "genre": null
  },
- "metronome|2026-12-28|mondaysmetronomefreecommunityconcerts": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "Mondays@MetroNOME",
-  "genre": null
- },
  "metronome|2026-12-30|magicnightsmetronome": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -6809,12 +6797,6 @@
   "artist": "Mondays@MetroNOME",
   "genre": null
  },
- "metronome|2027-01-12|mnguitarsocietymonthlyfreeconcertworldmusicandjazzmasters": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "MN Guitar Society Monthly FREE Concert",
-  "genre": "Jazz & Blues"
- },
  "metronome|2027-01-13|magicnightsmetronome": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -6849,6 +6831,12 @@
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
   "artist": "Magic Nights @ MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-01-21|peterkoganquintet": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": "The Peter Kogan Quintet",
   "genre": null
  },
  "metronome|2027-01-22|tenfold": {
@@ -7162,12 +7150,6 @@
   "apple": "https://music.apple.com/us/artist/red-planet/14332432",
   "artist": "Red Planet",
   "genre": "Rock"
- },
- "mn-music-cafe|2026-12-28|mondayjamholidayparty710": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": null,
-  "genre": "Dance / DJ"
  },
  "mn-music-cafe|2026-12-29|bigwoodsbrassnewyearseveeveshow": {
   "added": "2026-12-28T18:57:04+00:00",
@@ -7547,12 +7529,6 @@
   "artist": "Justin Hayward",
   "genre": "Rock"
  },
- "pillar-forum|2026-12-28|physics": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/physics/13550225",
-  "artist": "Physics",
-  "genre": "Electronic"
- },
  "pillar-forum|2026-12-29|benvogelthemigration": {
   "added": "",
   "apple": null,
@@ -7678,6 +7654,12 @@
   "apple": "https://music.apple.com/us/artist/silent-island/1460700875",
   "artist": "Silent Island",
   "genre": "Rock"
+ },
+ "pillar-forum|2027-01-29|grahamjamsexclusive": {
+  "added": "2026-12-30T14:17:47+00:00",
+  "apple": null,
+  "artist": "Graham Jams Exclusive",
+  "genre": null
  },
  "pillar-forum|2027-01-30|lavenderproject": {
   "added": "",
@@ -8290,18 +8272,6 @@
   "apple": "https://music.apple.com/us/artist/kenny-chesney/205322",
   "artist": "Kenny Chesney",
   "genre": "Folk & Country"
- },
- "white-squirrel|2026-12-28|divisionofmasterswstarflowerandredteddy": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "Division of Masters w. Starflower & Red Teddy",
-  "genre": null
- },
- "white-squirrel|2026-12-28|midnightmovers": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": "https://music.apple.com/us/artist/midnight-movers/206542077",
-  "artist": "The Midnight Movers",
-  "genre": "Rock"
  },
  "white-squirrel|2026-12-29|mindoutoftimeabobdylantribute": {
   "added": "2026-12-28T18:57:04+00:00",

@@ -1,199 +1,6 @@
 {
- "updated_at": "2026-12-29T19:49:01+00:00",
+ "updated_at": "2026-12-30T14:17:40+00:00",
  "events": [
-  {
-   "dedup_key": "crooners|2026-12-28|erinlivingstonanddalealexander",
-   "venue_id": "crooners",
-   "title": "Erin Livingston and Dale Alexander (Maggie's Piano Lounge)",
-   "date": "2026-12-28",
-   "time": "17:00",
-   "price": "Free",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/erin-livingston-and-dale-alexander/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/erin-livingston-and-dale-alexander/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "331-club|2026-12-28|honkytonkranch",
-   "venue_id": "331-club",
-   "title": "HonkyTonk Ranch",
-   "date": "2026-12-28",
-   "time": "18:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.facebook.com/profile.php?id=100094683949311&mibextid=LQQJ4d",
-   "source_urls": [
-    "https://www.facebook.com/profile.php?id=100094683949311&mibextid=LQQJ4d"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "white-squirrel|2026-12-28|midnightmovers",
-   "venue_id": "white-squirrel",
-   "title": "The Midnight Movers",
-   "date": "2026-12-28",
-   "time": "18:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://whitesquirrelbar.com/event/the-midnight-movers-2/",
-   "source_urls": [
-    "https://whitesquirrelbar.com/event/the-midnight-movers-2/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "metronome|2026-12-28|mondaysmetronomefreecommunityconcerts",
-   "venue_id": "metronome",
-   "title": "Mondays@MetroNOME – Free Community Concerts",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2026-12-28/",
-   "source_urls": [
-    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2026-12-28/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "driftwood|2026-12-28|russiansagainstwar",
-   "venue_id": "driftwood",
-   "title": "Russians Against War",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.driftwoodcharbar.com/",
-   "source_urls": [
-    "https://www.driftwoodcharbar.com/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-28|swinginthenewyearstarringgarylarueandhisratpackband",
-   "venue_id": "crooners",
-   "title": "Swingin’ The New Year starring Gary LaRue and his Rat Pack Band (Main Stage Showroom)",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "price": "$25.00 - $35.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/swingin-the-new-year-starring-gary-larue-and-his-rat-pack-band/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/swingin-the-new-year-starring-gary-larue-and-his-rat-pack-band/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "berlin|2026-12-28|willkjeerquintet",
-   "venue_id": "berlin",
-   "title": "Will Kjeer Quintet",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.berlinmpls.com/calendar/will-kjeer-quintet-december-2026",
-   "source_urls": [
-    "https://www.berlinmpls.com/calendar/will-kjeer-quintet-december-2026"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "331-club|2026-12-28|roefamilysingers",
-   "venue_id": "331-club",
-   "title": "Roe Family Singers",
-   "date": "2026-12-28",
-   "time": "20:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.facebook.com/roefamilysingers/?fref=ts",
-   "source_urls": [
-    "https://www.facebook.com/roefamilysingers/?fref=ts"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "white-squirrel|2026-12-28|divisionofmasterswstarflowerandredteddy",
-   "venue_id": "white-squirrel",
-   "title": "Division of Masters w. Starflower & Red Teddy",
-   "date": "2026-12-28",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://whitesquirrelbar.com/event/max-johnk-allweather/",
-   "source_urls": [
-    "https://whitesquirrelbar.com/event/max-johnk-allweather/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dakota|2026-12-28|badplusfarewelltourfinale",
-   "venue_id": "dakota",
-   "title": "The Bad Plus Farewell Tour Finale",
-   "date": "2026-12-28",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.dakotacooks.com/event/the-bad-plus-dec2026/2026-12-28/2/",
-   "source_urls": [
-    "https://www.dakotacooks.com/event/the-bad-plus-dec2026/2026-12-28/1/",
-    "https://www.dakotacooks.com/event/the-bad-plus-dec2026/2026-12-28/2/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mn-music-cafe|2026-12-28|mondayjamholidayparty710",
-   "venue_id": "mn-music-cafe",
-   "title": "MONDAY JAM HOLIDAY PARTY! 7-10",
-   "date": "2026-12-28",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "http://www.minnesotamusiccafe.com/home/calendar",
-   "source_urls": [
-    "http://www.minnesotamusiccafe.com/home/calendar"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "pillar-forum|2026-12-28|physics",
-   "venue_id": "pillar-forum",
-   "title": "Physics",
-   "date": "2026-12-28",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.pilllar.com/collections/tickets/products/music-physics-12-28-2026",
-   "source_urls": [
-    "https://www.pilllar.com/collections/tickets/products/music-physics-12-28-2026"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "crooners|2026-12-29|debbrownandbrianz",
    "venue_id": "crooners",
@@ -1637,6 +1444,22 @@
    "source_url": "https://cabooze.com/event/rocko-live/the-cabooze/",
    "source_urls": [
     "https://cabooze.com/event/rocko-live/the-cabooze/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "berlin|2027-01-02|latenightloungeluziafuschia",
+   "venue_id": "berlin",
+   "title": "Late Night Lounge: Luzia Fuschia",
+   "date": "2027-01-02",
+   "time": "22:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.berlinmpls.com/calendar/late-night-lounge-luzia-fuschia-jan-2027",
+   "source_urls": [
+    "https://www.berlinmpls.com/calendar/late-night-lounge-luzia-fuschia-jan-2027"
    ],
    "is_demo": false
   },
@@ -3898,22 +3721,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "metronome|2027-01-12|mnguitarsocietymonthlyfreeconcertworldmusicandjazzmasters",
-   "venue_id": "metronome",
-   "title": "MN Guitar Society Monthly FREE Concert – World Music and Jazz Masters",
-   "date": "2027-01-12",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/",
-   "source_urls": [
-    "https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "driftwood|2027-01-12|stdominicstrio",
    "venue_id": "driftwood",
    "title": "St Dominic's Trio",
@@ -6124,6 +5931,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "metronome|2027-01-21|peterkoganquintet",
+   "venue_id": "metronome",
+   "title": "The Peter Kogan Quintet",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/the-peter-kogan-quintet/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/the-peter-kogan-quintet/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "green-room|2027-01-21|snapzlivebandopenmic",
    "venue_id": "green-room",
    "title": "Snapz Live Band Open Mic",
@@ -8078,6 +7901,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "pillar-forum|2027-01-29|grahamjamsexclusive",
+   "venue_id": "pillar-forum",
+   "title": "Graham Jams Exclusive",
+   "date": "2027-01-29",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.pilllar.com/collections/tickets/products/music-graham-jams-exclusive-1-29-2027",
+   "source_urls": [
+    "https://www.pilllar.com/collections/tickets/products/music-graham-jams-exclusive-1-29-2027"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "turf-club|2027-01-29|reeseglover",
    "venue_id": "turf-club",
    "title": "Reese Glover",
@@ -8778,6 +8617,22 @@
    "source_url": "https://www.dakotacooks.com/series/mark-lettieri-group/2027-02-02/",
    "source_urls": [
     "https://www.dakotacooks.com/series/mark-lettieri-group/2027-02-02/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "green-room|2027-02-02|newbandnight47",
+   "venue_id": "green-room",
+   "title": "New Band Night #47",
+   "date": "2027-02-02",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://shows.greenroommn.com/shows/new-band-night-47-194942",
+   "source_urls": [
+    "https://shows.greenroommn.com/shows/new-band-night-47-194942"
    ],
    "is_demo": false
   },
@@ -23194,6 +23049,70 @@
    "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
    "source_urls": [
     "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-27|arthousetheaterproductions",
+   "venue_id": "driftwood",
+   "title": "Art House Theater Productions",
+   "date": "2027-06-27",
+   "time": "15:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-27|phineandfriends",
+   "venue_id": "driftwood",
+   "title": "Phine & Friends",
+   "date": "2027-06-27",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-06-27|shotgunragtimeband",
+   "venue_id": "driftwood",
+   "title": "Shotgun Ragtime Band",
+   "date": "2027-06-27",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-27|drmamboscomboweeklyfor40yearshereatbunkers",
+   "venue_id": "bunkers",
+   "title": "Dr Mambo's Combo, Weekly For 40 Years here at Bunkers",
+   "date": "2027-06-27",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
    ],
    "is_demo": false
   },

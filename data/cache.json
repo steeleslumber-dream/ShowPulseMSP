@@ -1232,6 +1232,10 @@
    "apple": null,
    "genre": null
   },
+  "grahamjamsexclusive": {
+   "apple": null,
+   "genre": null
+  },
   "grandtheftafterdark": {
    "apple": null,
    "genre": null
@@ -2257,6 +2261,10 @@
    "genre": "Indie & Alternative"
   },
   "peterasherandjeremyclyde": {
+   "apple": null,
+   "genre": null
+  },
+  "peterkoganquintet": {
    "apple": null,
    "genre": null
   },
@@ -3619,6 +3627,7 @@
   "berlin|2026-12-31|newyearsevestevekennyquintetplaycoltrane": "",
   "berlin|2027-01-02|earlyeveningjazzpatrickadkinscharliebruberbenehrlich": "",
   "berlin|2027-01-02|goldharriswozniakjohnson": "2026-12-29T19:49:48+00:00",
+  "berlin|2027-01-02|latenightloungeluziafuschia": "2026-12-30T14:17:47+00:00",
   "bunkers|2026-12-29|internationalregaeallstars": "",
   "bunkers|2026-12-30|jaybeeandtheroutinehappynewyear": "",
   "bunkers|2026-12-30|twine": "",
@@ -3764,6 +3773,7 @@
   "bunkers|2027-06-22|internationalreggaeallstars": "2026-12-28T20:15:19+00:00",
   "bunkers|2027-06-23|twine": "2026-12-28T20:15:19+00:00",
   "bunkers|2027-06-24|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
+  "bunkers|2027-06-27|drmamboscomboweeklyfor40yearshereatbunkers": "2026-12-30T14:17:47+00:00",
   "cabooze|2026-12-31|ultimatenewyearseveparty": "",
   "cabooze|2027-01-01|firstdance": "",
   "cabooze|2027-01-02|rockolive": "",
@@ -4143,6 +4153,9 @@
   "driftwood|2027-06-20|phineandfriends": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-06-20|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-06-22|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-06-27|arthousetheaterproductions": "2026-12-30T14:17:47+00:00",
+  "driftwood|2027-06-27|phineandfriends": "2026-12-30T14:17:47+00:00",
+  "driftwood|2027-06-27|shotgunragtimeband": "2026-12-30T14:17:47+00:00",
   "eagles-34|2026-12-30|missshannontinglers": "2026-12-28T20:09:52+00:00",
   "eagles-34|2026-12-31|joelgiffinnewyearparty": "2026-12-28T20:09:52+00:00",
   "eagles-34|2026-12-31|lgbtqlatindance": "2026-12-28T20:09:52+00:00",
@@ -4414,6 +4427,7 @@
   "green-room|2027-01-25|cultmember": "",
   "green-room|2027-01-28|snapzlivebandopenmic": "",
   "green-room|2027-01-30|chromeo": "",
+  "green-room|2027-02-02|newbandnight47": "2026-12-30T14:17:47+00:00",
   "green-room|2027-02-04|snapzlivebandopenmic": "",
   "green-room|2027-02-06|jackiehollander": "",
   "green-room|2027-02-11|snapzlivebandopenmic": "",
@@ -4518,6 +4532,7 @@
   "metronome|2027-01-16|saturdaynightjazzs1e3mariannatrench": "2026-12-28T18:57:04+00:00",
   "metronome|2027-01-18|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
   "metronome|2027-01-20|magicnightsmetronome": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-01-21|peterkoganquintet": "2026-12-30T14:17:47+00:00",
   "metronome|2027-01-22|tenfold": "2026-12-28T18:57:04+00:00",
   "metronome|2027-01-23|saturdaynightjazzmetronomes1e4": "2026-12-28T18:57:04+00:00",
   "metronome|2027-01-25|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
@@ -4656,6 +4671,7 @@
   "pillar-forum|2027-01-23|commonplace": "",
   "pillar-forum|2027-01-27|trubadour": "",
   "pillar-forum|2027-01-28|silentisland": "",
+  "pillar-forum|2027-01-29|grahamjamsexclusive": "2026-12-30T14:17:47+00:00",
   "pillar-forum|2027-01-30|lavenderproject": "",
   "pillar-forum|2027-02-04|sidewalkdiamonds": "",
   "pillar-forum|2027-02-06|mcpiratepants": "",
