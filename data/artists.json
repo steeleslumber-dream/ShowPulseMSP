@@ -1,16 +1,4 @@
 {
- "331-club|2026-12-29|decemberconspiracyseries": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "December Conspiracy Series",
-  "genre": null
- },
- "331-club|2026-12-29|workersplaytimeadamkiesling": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "Worker’s Playtime Adam Kiesling",
-  "genre": null
- },
  "331-club|2026-12-30|haroldshousepartyonkfaimumblindrewsoldfangledorchestrators": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -131,11 +119,11 @@
   "artist": "Emmy Woods and friends",
   "genre": null
  },
- "331-club|2027-01-11|getupmondays": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": "https://music.apple.com/us/artist/the-get-up-mondays/6846429794",
-  "artist": "The Get-Up Mondays",
-  "genre": null
+ "331-club|2027-01-11|megayachtjazzcombo": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "Mega Yacht Jazz Combo",
+  "genre": "Jazz & Blues"
  },
  "331-club|2027-01-11|roefamilysingers": {
   "added": "2026-12-28T18:57:04+00:00",
@@ -251,10 +239,10 @@
   "artist": "LETTTERS Deletist The Mizar 5",
   "genre": null
  },
- "331-club|2027-01-23|ditchpigeon": {
-  "added": "2026-12-28T18:57:04+00:00",
+ "331-club|2027-01-23|ditchpigeonshugemississippiimosaic": {
+  "added": "2026-12-31T14:18:47+00:00",
   "apple": null,
-  "artist": "ditch pigeon",
+  "artist": "ditch pigeon ShugE Mississippi ïMosaic",
   "genre": null
  },
  "331-club|2027-01-23|drinkinspellingbee": {
@@ -317,11 +305,11 @@
   "artist": "Nathan Walker Queen Jeanne",
   "genre": null
  },
- "331-club|2027-01-29|tigerblue": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": "https://music.apple.com/us/artist/tiger-blue/1262220271",
-  "artist": "Tiger Blue",
-  "genre": "Rock"
+ "331-club|2027-01-29|tigerbluethestaboteursdea": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "Tiger Blue The Staboteurs DEA",
+  "genre": null
  },
  "331-club|2027-01-30|drinkinspellingbee": {
   "added": "2026-12-28T18:57:04+00:00",
@@ -1517,12 +1505,6 @@
   "artist": "Remi Wolf",
   "genre": "Pop"
  },
- "berlin|2026-12-29|tarekabdelqaderquartet": {
-  "added": "",
-  "apple": null,
-  "artist": "Tarek Abdelqader Quartet",
-  "genre": null
- },
  "berlin|2026-12-30|carpelhurtadokavirajballadsmostly": {
   "added": "",
   "apple": null,
@@ -1569,12 +1551,6 @@
   "added": "2026-12-30T14:17:47+00:00",
   "apple": null,
   "artist": null,
-  "genre": null
- },
- "bunkers|2026-12-29|internationalregaeallstars": {
-  "added": "",
-  "apple": null,
-  "artist": "International Regae Allstars",
   "genre": null
  },
  "bunkers|2026-12-30|twine": {
@@ -2735,24 +2711,6 @@
   "artist": "Darlingside",
   "genre": "Indie & Alternative"
  },
- "crooners|2026-12-29|aholidaytributetogordongoodwin": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Tribute & Covers"
- },
- "crooners|2026-12-29|debbrownandbrianz": {
-  "added": "",
-  "apple": null,
-  "artist": "Deb Brown and Brian Z",
-  "genre": null
- },
- "crooners|2026-12-29|letsduetstarringjenmarenandandrewfleser": {
-  "added": "",
-  "apple": null,
-  "artist": null,
-  "genre": "Jazz & Blues"
- },
  "crooners|2026-12-30|holidayatthedunsmorelodge": {
   "added": "",
   "apple": null,
@@ -2782,6 +2740,12 @@
   "apple": null,
   "artist": "Holiday at the Dunsmore Lodge",
   "genre": "Jazz & Blues"
+ },
+ "crooners|2026-12-31|newyearseve": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": null
  },
  "crooners|2026-12-31|ringingin2027": {
   "added": "",
@@ -2853,6 +2817,12 @@
   "added": "",
   "apple": null,
   "artist": "The Music of Jeff Beck",
+  "genre": null
+ },
+ "crooners|2027-01-09|tomhunter": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": "https://music.apple.com/us/artist/tom-hunter/208153346",
+  "artist": "Tom Hunter",
   "genre": null
  },
  "crooners|2027-01-10|scottiemiller": {
@@ -2993,6 +2963,12 @@
   "artist": "Cafe Accordion Orchestra",
   "genre": "World & Latin"
  },
+ "crooners|2027-01-29|cheersto2027theadiyeshayajazzorchestra": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Jazz & Blues"
+ },
  "crooners|2027-01-29|leslieperez": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/leslie-perez/1613285954",
@@ -3034,6 +3010,12 @@
   "apple": null,
   "artist": "Groovy and Ethereal",
   "genre": "Jazz & Blues"
+ },
+ "crooners|2027-02-05|loveinfullswing": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "Love In Full Swing",
+  "genre": null
  },
  "crooners|2027-02-06|reminiscing7579": {
   "added": "",
@@ -3131,6 +3113,12 @@
   "artist": "Dorothy Doring and Ted Godbout",
   "genre": null
  },
+ "crooners|2027-02-26|purefunk": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": "https://music.apple.com/us/artist/pure-funk/257037472",
+  "artist": "Pure Funk",
+  "genre": "Electronic"
+ },
  "crooners|2027-02-28|celebrationofjohncoltranebyredplanet": {
   "added": "",
   "apple": null,
@@ -3172,12 +3160,6 @@
   "apple": "https://music.apple.com/us/artist/katie-kadan/670158762",
   "artist": "Katie Kadan",
   "genre": "Jazz & Blues"
- },
- "dakota|2026-12-29|newstandardspreenerseveshow": {
-  "added": "",
-  "apple": null,
-  "artist": "The New Standards Preener’s Eve Show",
-  "genre": null
  },
  "dakota|2026-12-30|newstandardspreenerseveshow": {
   "added": "",
@@ -3580,12 +3562,6 @@
   "apple": null,
   "artist": "Danilo Pérez Trio",
   "genre": null
- },
- "driftwood|2026-12-29|stdominicstrio": {
-  "added": "2026-12-28T20:09:52+00:00",
-  "apple": "https://music.apple.com/us/artist/st-dominics-trio/301412308",
-  "artist": "St Dominic's Trio",
-  "genre": "Rock"
  },
  "driftwood|2026-12-31|lodge": {
   "added": "2026-12-28T20:09:52+00:00",
@@ -4017,6 +3993,12 @@
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
   "artist": "Borrowed Days Irish Band",
+  "genre": null
+ },
+ "driftwood|2027-02-18|looserooster": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "Loose Rooster",
   "genre": null
  },
  "driftwood|2027-02-19|longhoneymoon": {
@@ -4859,6 +4841,12 @@
   "artist": "TBD",
   "genre": "Hip-Hop & R&B"
  },
+ "eagles-34|2027-02-05|buddyhollynight": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": null
+ },
  "eagles-34|2027-02-06|klezmeronice": {
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
@@ -4977,6 +4965,12 @@
   "added": "2026-12-28T20:09:52+00:00",
   "apple": null,
   "artist": null,
+  "genre": null
+ },
+ "eagles-34|2027-02-27|fundraiserforeric": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "Fundraiser for Eric",
   "genre": null
  },
  "eagles-34|2027-02-27|sharppinsslowhangbookingfirstanniversaryshow": {
@@ -6119,12 +6113,6 @@
   "artist": "Queens of the Stone Age",
   "genre": "Rock"
  },
- "green-room|2026-12-29|tomdickandharry": {
-  "added": "",
-  "apple": "https://music.apple.com/us/artist/tom/58195962",
-  "artist": "Tom",
-  "genre": "Hip-Hop & R&B"
- },
  "green-room|2026-12-31|newyearseveparty": {
   "added": "",
   "apple": null,
@@ -6299,6 +6287,12 @@
   "artist": null,
   "genre": "Dance / DJ"
  },
+ "hook-and-ladder|2027-01-15|freemusicfridaysfrontporchswinginliquorpigs": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "FREE MUSIC FRIDAYS",
+  "genre": null
+ },
  "hook-and-ladder|2027-01-15|risingvoicesfeetandbonessongsforwinternightsbrethrenbonessixfeetdeep": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/rising-voices/1538253368",
@@ -6309,6 +6303,12 @@
   "added": "",
   "apple": null,
   "artist": "A Holy Place To Be",
+  "genre": null
+ },
+ "hook-and-ladder|2027-01-22|freemusicfridaysfrontporchswinginliquorpigsfarewell": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "FREE MUSIC FRIDAYS",
   "genre": null
  },
  "hook-and-ladder|2027-01-23|phishininthedeadofwinter": {
@@ -6335,11 +6335,23 @@
   "artist": "Space Between JAM",
   "genre": null
  },
+ "hook-and-ladder|2027-01-29|freemusicfridaysfrontporchswinginliquorpigsroxpophotpressmysterymeat": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "FREE MUSIC FRIDAYS",
+  "genre": null
+ },
  "hook-and-ladder|2027-02-03|groovytuesdaydanceparty": {
   "added": "",
   "apple": null,
   "artist": null,
   "genre": "Dance / DJ"
+ },
+ "hook-and-ladder|2027-02-06|awintercruiseyachtzeeandthesoulvillains": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "A WINTER CRUISE",
+  "genre": null
  },
  "hook-and-ladder|2027-02-13|aureliovoltaire": {
   "added": "",
@@ -6797,18 +6809,6 @@
   "artist": "Mondays@MetroNOME",
   "genre": null
  },
- "metronome|2027-01-13|magicnightsmetronome": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "Magic Nights @ MetroNOME",
-  "genre": null
- },
- "metronome|2027-01-14|legendsofjazzpiano": {
-  "added": "2026-12-29T14:18:10+00:00",
-  "apple": null,
-  "artist": "Legends of Jazz Piano",
-  "genre": "Jazz & Blues"
- },
  "metronome|2027-01-15|lostgoldentoads": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -7151,10 +7151,16 @@
   "artist": "Red Planet",
   "genre": "Rock"
  },
- "mn-music-cafe|2026-12-29|bigwoodsbrassnewyearseveeveshow": {
-  "added": "2026-12-28T18:57:04+00:00",
+ "metronome|2027-07-12|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-31T14:18:47+00:00",
   "apple": null,
-  "artist": null,
+  "artist": "Mondays@MetroNOME",
+  "genre": null
+ },
+ "metronome|2027-07-19|mondaysmetronomefreecommunityconcerts": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": "Mondays@MetroNOME",
   "genre": null
  },
  "mn-music-cafe|2026-12-30|djmikeycnewyearseveevepartyspecialguestmoniqeblakely712": {
@@ -7349,6 +7355,12 @@
   "artist": null,
   "genre": "Karaoke"
  },
+ "mortimers|2027-02-08|autotunekaraoke": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": null,
+  "artist": null,
+  "genre": "Karaoke"
+ },
  "ordway|2027-01-10|duopleyelrichardegarrandalexandranepomnyashchayapiano": {
   "added": "",
   "apple": "https://music.apple.com/us/artist/duo-pleyel/1500448937",
@@ -7528,12 +7540,6 @@
   "apple": "https://music.apple.com/us/artist/justin-hayward/7266889",
   "artist": "Justin Hayward",
   "genre": "Rock"
- },
- "pillar-forum|2026-12-29|benvogelthemigration": {
-  "added": "",
-  "apple": null,
-  "artist": "Ben Vogel The Migration",
-  "genre": null
  },
  "pillar-forum|2026-12-30|anewyearseveeveevening": {
   "added": "",
@@ -8273,18 +8279,6 @@
   "artist": "Kenny Chesney",
   "genre": "Folk & Country"
  },
- "white-squirrel|2026-12-29|mindoutoftimeabobdylantribute": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": null,
-  "genre": "Tribute & Covers"
- },
- "white-squirrel|2026-12-29|newhavolinesupremes": {
-  "added": "2026-12-28T18:57:04+00:00",
-  "apple": null,
-  "artist": "The New Havoline Supremes",
-  "genre": null
- },
  "white-squirrel|2026-12-30|chriss40th": {
   "added": "2026-12-28T18:57:04+00:00",
   "apple": null,
@@ -8698,5 +8692,17 @@
   "apple": null,
   "artist": "The New Riverboat Ramblers",
   "genre": null
+ },
+ "white-squirrel|2027-01-30|bigtrouble": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": "https://music.apple.com/us/artist/big-trouble/6830295728",
+  "artist": "Big Trouble",
+  "genre": "Rock"
+ },
+ "white-squirrel|2027-01-30|machoffmann": {
+  "added": "2026-12-31T14:18:47+00:00",
+  "apple": "https://music.apple.com/us/artist/mac-hoffmann/1816164383",
+  "artist": "Mac Hoffmann",
+  "genre": "Folk & Country"
  }
 }

@@ -1,230 +1,6 @@
 {
- "updated_at": "2026-12-30T14:17:40+00:00",
+ "updated_at": "2026-12-31T14:18:07+00:00",
  "events": [
-  {
-   "dedup_key": "crooners|2026-12-29|debbrownandbrianz",
-   "venue_id": "crooners",
-   "title": "Deb Brown and Brian Z (Maggie's Piano Lounge)",
-   "date": "2026-12-29",
-   "time": "17:00",
-   "price": "Free",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/deb-brown-and-brian-z/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/deb-brown-and-brian-z/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-29|letsduetstarringjenmarenandandrewfleser",
-   "venue_id": "crooners",
-   "title": "Let’s Duet! Starring Jen Maren and Andrew Fleser (Dunsmore Jazz Room)",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "price": "$30.00 - $40.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/lets-duet-starring-jen-maren-and-andrew-fleser/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/lets-duet-starring-jen-maren-and-andrew-fleser/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "white-squirrel|2026-12-29|newhavolinesupremes",
-   "venue_id": "white-squirrel",
-   "title": "The New Havoline Supremes",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://whitesquirrelbar.com/event/the-new-havoline-supremes-6/",
-   "source_urls": [
-    "https://whitesquirrelbar.com/event/the-new-havoline-supremes-6/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "331-club|2026-12-29|workersplaytimeadamkiesling",
-   "venue_id": "331-club",
-   "title": "Worker’s Playtime Adam Kiesling",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.instagram.com/achy_sling?hvrq=NmU2NGpzeGw5d2Fv",
-   "source_urls": [
-    "https://www.instagram.com/achy_sling?hvrq=NmU2NGpzeGw5d2Fv"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-29|aholidaytributetogordongoodwin",
-   "venue_id": "crooners",
-   "title": "A Holiday Tribute to Gordon Goodwin with Star of the North Jazz Orchestra (Main Stage Showroom)",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "price": "$26.00 - $36.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/a-holiday-tribute-to-gordon-goodwin-with-star-of-the-north-jazz-orchestra/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/a-holiday-tribute-to-gordon-goodwin-with-star-of-the-north-jazz-orchestra/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "driftwood|2026-12-29|stdominicstrio",
-   "venue_id": "driftwood",
-   "title": "St Dominic's Trio",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.driftwoodcharbar.com/",
-   "source_urls": [
-    "https://www.driftwoodcharbar.com/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "berlin|2026-12-29|tarekabdelqaderquartet",
-   "venue_id": "berlin",
-   "title": "Tarek Abdelqader Quartet",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.berlinmpls.com/calendar/tarek-abdelqader-quartet-dec-2026",
-   "source_urls": [
-    "https://www.berlinmpls.com/calendar/tarek-abdelqader-quartet-dec-2026"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dakota|2026-12-29|newstandardspreenerseveshow",
-   "venue_id": "dakota",
-   "title": "The New Standards Preener’s Eve Show",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-29/",
-   "source_urls": [
-    "https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-29/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "green-room|2026-12-29|tomdickandharry",
-   "venue_id": "green-room",
-   "title": "Tom, Dick and Harry",
-   "date": "2026-12-29",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://shows.greenroommn.com/shows/tom-dick-and-harry-xmas-show-208017",
-   "source_urls": [
-    "https://shows.greenroommn.com/shows/tom-dick-and-harry-xmas-show-208017"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "white-squirrel|2026-12-29|mindoutoftimeabobdylantribute",
-   "venue_id": "white-squirrel",
-   "title": "Mind Out of Time a Bob Dylan Tribute",
-   "date": "2026-12-29",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://whitesquirrelbar.com/event/mind-out-of-time-a-bob-dylan-tribute/",
-   "source_urls": [
-    "https://whitesquirrelbar.com/event/mind-out-of-time-a-bob-dylan-tribute/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "331-club|2026-12-29|decemberconspiracyseries",
-   "venue_id": "331-club",
-   "title": "December Conspiracy Series featuring JoJo Green The Changeups",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.instagram.com/jojogreenmusic?stkn=M2hqeHMzbWo4azc5",
-   "source_urls": [
-    "https://www.instagram.com/jojogreenmusic?stkn=M2hqeHMzbWo4azc5"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "bunkers|2026-12-29|internationalregaeallstars",
-   "venue_id": "bunkers",
-   "title": "International Regae Allstars",
-   "date": "2026-12-29",
-   "time": "21:30",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.bunkersmusic.com/calendar",
-   "source_urls": [
-    "https://www.bunkersmusic.com/calendar"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mn-music-cafe|2026-12-29|bigwoodsbrassnewyearseveeveshow",
-   "venue_id": "mn-music-cafe",
-   "title": "BIG WOODS BRASS NEW YEAR'S EVE EVE SHOW",
-   "date": "2026-12-29",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "http://www.minnesotamusiccafe.com/home/calendar",
-   "source_urls": [
-    "http://www.minnesotamusiccafe.com/home/calendar"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "pillar-forum|2026-12-29|benvogelthemigration",
-   "venue_id": "pillar-forum",
-   "title": "Ben Vogel The Migration",
-   "date": "2026-12-29",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.pilllar.com/collections/tickets/products/music-ben-vogel-the-migration-12-29-2026",
-   "source_urls": [
-    "https://www.pilllar.com/collections/tickets/products/music-ben-vogel-the-migration-12-29-2026"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "metronome|2026-12-30|magicnightsmetronome",
    "venue_id": "metronome",
@@ -533,6 +309,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2026-12-31|newyearseve",
+   "venue_id": "crooners",
+   "title": "New Years Eve with Lila Ammons and Dale Alexander (Maggie's Piano Lounge)",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/new-years-eve-with-lila-ammons-and-dale-alexander/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/new-years-eve-with-lila-ammons-and-dale-alexander/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "white-squirrel|2026-12-31|feverpitch",
    "venue_id": "white-squirrel",
    "title": "Fever Pitch",
@@ -699,7 +491,7 @@
    "title": "ULTIMATE NEW YEARS EVE PARTY",
    "date": "2026-12-31",
    "time": "21:00",
-   "price": "$23.49 to $36.50",
+   "price": "$31.25 to $43.50",
    "age_limit": null,
    "event_type": "music",
    "source": "website",
@@ -2904,6 +2696,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-01-09|tomhunter",
+   "venue_id": "crooners",
+   "title": "Tom Hunter (Maggie's Piano Lounge)",
+   "date": "2027-01-09",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/tom-hunter-22/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/tom-hunter-22/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crooners|2027-01-09|celticboogie",
    "venue_id": "crooners",
    "title": "Celtic Boogie with Dick Hensold and Victor Zupanc (Dunsmore Jazz Room)",
@@ -3529,6 +3337,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "331-club|2027-01-11|megayachtjazzcombo",
+   "venue_id": "331-club",
+   "title": "Mega Yacht Jazz Combo",
+   "date": "2027-01-11",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.facebook.com/share/1Fr17XATAH/?mibextid=wwXIfr",
+   "source_urls": [
+    "https://www.facebook.com/share/1Fr17XATAH/?mibextid=wwXIfr"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "white-squirrel|2027-01-11|mumblindrewsoldfangledorchestrators",
    "venue_id": "white-squirrel",
    "title": "Mumblin’ Drew’s Oldfangled Orchestrators",
@@ -3541,22 +3365,6 @@
    "source_url": "https://whitesquirrelbar.com/event/mumblin-drews-oldfangled-orchestrators/",
    "source_urls": [
     "https://whitesquirrelbar.com/event/mumblin-drews-oldfangled-orchestrators/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "331-club|2027-01-11|getupmondays",
-   "venue_id": "331-club",
-   "title": "The Get-Up Mondays",
-   "date": "2027-01-11",
-   "time": "18:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.instagram.com/thegetupmondays?cplk=bXN1c2diYjEyN2Zu",
-   "source_urls": [
-    "https://www.instagram.com/thegetupmondays?cplk=bXN1c2diYjEyN2Zu"
    ],
    "is_demo": false
   },
@@ -3833,22 +3641,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "metronome|2027-01-13|magicnightsmetronome",
-   "venue_id": "metronome",
-   "title": "Magic Nights @ MetroNOME!",
-   "date": "2027-01-13",
-   "time": "17:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-01-13/",
-   "source_urls": [
-    "https://metronomebrewery.com/live-music/magic-nights-metronome/2027-01-13/"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "white-squirrel|2027-01-13|mollymaher",
    "venue_id": "white-squirrel",
    "title": "Molly Maher",
@@ -4021,22 +3813,6 @@
    "source_url": "https://whitesquirrelbar.com/event/fuzzy-math-3/",
    "source_urls": [
     "https://whitesquirrelbar.com/event/fuzzy-math-3/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "metronome|2027-01-14|legendsofjazzpiano",
-   "venue_id": "metronome",
-   "title": "32nd Street Jazz present Legends of Jazz Piano (minus the piano!)",
-   "date": "2027-01-14",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://metronomebrewery.com/live-music/32nd-street-jazz-present-legends-of-jazz-piano-minus-the-piano/",
-   "source_urls": [
-    "https://metronomebrewery.com/live-music/32nd-street-jazz-present-legends-of-jazz-piano-minus-the-piano/"
    ],
    "is_demo": false
   },
@@ -4229,6 +4005,22 @@
    "source_url": "https://first-avenue.com/event/2027-01-shrimp-olympics/",
    "source_urls": [
     "https://first-avenue.com/event/2027-01-shrimp-olympics/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "hook-and-ladder|2027-01-15|freemusicfridaysfrontporchswinginliquorpigs",
+   "venue_id": "hook-and-ladder",
+   "title": "FREE MUSIC FRIDAYS - Front Porch Swingin' Liquor Pigs",
+   "date": "2027-01-15",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/free-music-fridays-front-porch-swingin-liquor-pigs-january-15-2027-823549",
+   "source_urls": [
+    "https://thehookmpls.com/shows/free-music-fridays-front-porch-swingin-liquor-pigs-january-15-2027-823549"
    ],
    "is_demo": false
   },
@@ -6075,6 +5867,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "hook-and-ladder|2027-01-22|freemusicfridaysfrontporchswinginliquorpigsfarewell",
+   "venue_id": "hook-and-ladder",
+   "title": "FREE MUSIC FRIDAYS - Front Porch Swingin' Liquor Pigs, Farewell",
+   "date": "2027-01-22",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/free-music-fridays-front-porch-swingin-liquor-pigs-farewell-january-22-2027-823513",
+   "source_urls": [
+    "https://thehookmpls.com/shows/free-music-fridays-front-porch-swingin-liquor-pigs-farewell-january-22-2027-823513"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "white-squirrel|2027-01-22|marycutrufelloband",
    "venue_id": "white-squirrel",
    "title": "The Mary Cutrufello Band",
@@ -6588,9 +6396,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "331-club|2027-01-23|ditchpigeon",
+   "dedup_key": "331-club|2027-01-23|ditchpigeonshugemississippiimosaic",
    "venue_id": "331-club",
-   "title": "ditch pigeon",
+   "title": "ditch pigeon ShugE Mississippi ïMosaic",
    "date": "2027-01-23",
    "time": "22:00",
    "price": null,
@@ -7676,6 +7484,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "hook-and-ladder|2027-01-29|freemusicfridaysfrontporchswinginliquorpigsroxpophotpressmysterymeat",
+   "venue_id": "hook-and-ladder",
+   "title": "FREE MUSIC FRIDAYS - Front Porch Swingin' Liquor Pigs, Rox Pop, Hot Press, Mystery Meat",
+   "date": "2027-01-29",
+   "time": "17:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/free-music-fridays-front-porch-swingin-liquor-pigs-rox-pop-hot-press-mystery-meat-january-29-2027-823516",
+   "source_urls": [
+    "https://thehookmpls.com/shows/free-music-fridays-front-porch-swingin-liquor-pigs-rox-pop-hot-press-mystery-meat-january-29-2027-823516"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "crooners|2027-01-29|leslieperez",
    "venue_id": "crooners",
    "title": "Leslie Perez (Maggie's Piano Lounge)",
@@ -7704,6 +7528,22 @@
    "source_url": "https://whitesquirrelbar.com/event/the-new-riverboat-ramblers-2/",
    "source_urls": [
     "https://whitesquirrelbar.com/event/the-new-riverboat-ramblers-2/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "crooners|2027-01-29|cheersto2027theadiyeshayajazzorchestra",
+   "venue_id": "crooners",
+   "title": "Cheers to 2027! The Adi Yeshaya Jazz Orchestra featuring Jennifer Grimm (Main Stage Showroom)",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "price": "$30.00 - $40.00",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/cheers-to-2027-the-adi-yeshaya-jazz-orchestra-featuring-jennifer-grimm/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/cheers-to-2027-the-adi-yeshaya-jazz-orchestra-featuring-jennifer-grimm/"
    ],
    "is_demo": false
   },
@@ -7853,9 +7693,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "331-club|2027-01-29|tigerblue",
+   "dedup_key": "331-club|2027-01-29|tigerbluethestaboteursdea",
    "venue_id": "331-club",
-   "title": "Tiger Blue",
+   "title": "Tiger Blue The Staboteurs DEA",
    "date": "2027-01-29",
    "time": "22:00",
    "price": null,
@@ -7965,6 +7805,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "white-squirrel|2027-01-30|machoffmann",
+   "venue_id": "white-squirrel",
+   "title": "Mac Hoffmann",
+   "date": "2027-01-30",
+   "time": "13:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://whitesquirrelbar.com/event/mac-hoffmann/",
+   "source_urls": [
+    "https://whitesquirrelbar.com/event/mac-hoffmann/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "green-room|2027-01-30|chromeo",
    "venue_id": "green-room",
    "title": "Chromeo (DJ Set)",
@@ -7977,6 +7833,22 @@
    "source_url": "https://shows.greenroommn.com/shows/uptown-snow-ball-w-chromeo-dj-set-200054",
    "source_urls": [
     "https://shows.greenroommn.com/shows/uptown-snow-ball-w-chromeo-dj-set-200054"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "white-squirrel|2027-01-30|bigtrouble",
+   "venue_id": "white-squirrel",
+   "title": "Big Trouble",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://whitesquirrelbar.com/event/big-trouble-5/",
+   "source_urls": [
+    "https://whitesquirrelbar.com/event/big-trouble-5/"
    ],
    "is_demo": false
   },
@@ -9119,6 +8991,38 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-02-05|loveinfullswing",
+   "venue_id": "crooners",
+   "title": "Love In Full Swing with Victoria Temiz (Maggie's Piano Lounge)",
+   "date": "2027-02-05",
+   "time": "17:00",
+   "price": "Free",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/love-in-full-swing-with-victoria-temiz/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/love-in-full-swing-with-victoria-temiz/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-02-05|buddyhollynight",
+   "venue_id": "eagles-34",
+   "title": "Buddy Holly Night! With the Dieselfitters",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-02-05|yeahdoggos",
    "venue_id": "driftwood",
    "title": "Yeah Doggos",
@@ -9388,6 +9292,22 @@
    "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
    "source_urls": [
     "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "hook-and-ladder|2027-02-06|awintercruiseyachtzeeandthesoulvillains",
+   "venue_id": "hook-and-ladder",
+   "title": "A WINTER CRUISE: Yachtzee & The Soul Villains",
+   "date": "2027-02-06",
+   "time": "20:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://thehookmpls.com/shows/a-winter-cruise-yachtzee-the-soul-villains-february-05-2027-819450",
+   "source_urls": [
+    "https://thehookmpls.com/shows/a-winter-cruise-yachtzee-the-soul-villains-february-05-2027-819450"
    ],
    "is_demo": false
   },
@@ -9852,6 +9772,22 @@
    "source_url": "https://www.facebook.com/roefamilysingers/?fref=ts",
    "source_urls": [
     "https://www.facebook.com/roefamilysingers/?fref=ts"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-02-08|autotunekaraoke",
+   "venue_id": "mortimers",
+   "title": "Autotune Karaoke",
+   "date": "2027-02-08",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-02-08-21-00",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/autotune-karaoke-2027-02-08-21-00"
    ],
    "is_demo": false
   },
@@ -11426,6 +11362,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "driftwood|2027-02-18|looserooster",
+   "venue_id": "driftwood",
+   "title": "Loose Rooster",
+   "date": "2027-02-18",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "green-room|2027-02-18|snapzlivebandopenmic",
    "venue_id": "green-room",
    "title": "Snapz Live Band Open Mic",
@@ -12822,6 +12774,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "crooners|2027-02-26|purefunk",
+   "venue_id": "crooners",
+   "title": "Urban Classic Presents Pure Funk (Main Stage Showroom)",
+   "date": "2027-02-26",
+   "time": "19:00",
+   "price": "$45.00 - $55.00",
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.croonersmn.com/events/urban-classic-presents-pure-funk-4/",
+   "source_urls": [
+    "https://www.croonersmn.com/events/urban-classic-presents-pure-funk-4/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "cedar|2027-02-26|charliehunterandellafeingold",
    "venue_id": "cedar",
    "title": "Charlie Hunter & Ella Feingold",
@@ -13043,6 +13011,22 @@
    "source_url": "https://331club.com/",
    "source_urls": [
     "https://331club.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-02-27|fundraiserforeric",
+   "venue_id": "eagles-34",
+   "title": "Fundraiser for Eric",
+   "date": "2027-02-27",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
    ],
    "is_demo": false
   },
@@ -23181,6 +23165,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "metronome|2027-07-12|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-07-12",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-07-12/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-07-12/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "underground|2027-07-16|rockyleeandgeekedgang",
    "venue_id": "underground",
    "title": "Rocky Lee & GeekedGanG",
@@ -23193,6 +23193,22 @@
    "source_url": "https://link.dice.fm/G93d475e274e?pid=6af4c91f",
    "source_urls": [
     "https://link.dice.fm/G93d475e274e?pid=6af4c91f"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "metronome|2027-07-19|mondaysmetronomefreecommunityconcerts",
+   "venue_id": "metronome",
+   "title": "Mondays@MetroNOME – Free Community Concerts",
+   "date": "2027-07-19",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-07-19/",
+   "source_urls": [
+    "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-07-19/"
    ],
    "is_demo": false
   },

@@ -248,6 +248,10 @@
    "apple": null,
    "genre": null
   },
+  "awintercruise": {
+   "apple": null,
+   "genre": null
+  },
   "babesincanyon": {
    "apple": "https://music.apple.com/us/artist/babes-in-canyon/1606849819",
    "genre": "Folk & Country"
@@ -375,6 +379,10 @@
   "bigrichard": {
    "apple": "https://music.apple.com/us/artist/big-richard/1609550687",
    "genre": "Folk & Country"
+  },
+  "bigtrouble": {
+   "apple": "https://music.apple.com/us/artist/big-trouble/6830295728",
+   "genre": "Rock"
   },
   "bigxthaplug": {
    "apple": "https://music.apple.com/us/artist/bigxthaplug/1482508209",
@@ -812,6 +820,10 @@
    "apple": null,
    "genre": null
   },
+  "ditchpigeonshugemississippiimosaic": {
+   "apple": null,
+   "genre": null
+  },
   "divebarorchestrawaurorabaer": {
    "apple": null,
    "genre": null
@@ -1112,11 +1124,19 @@
    "apple": "https://music.apple.com/us/artist/the-free-label/1406225618",
    "genre": "Pop"
   },
+  "freemusicfridays": {
+   "apple": null,
+   "genre": null
+  },
   "frend": {
    "apple": null,
    "genre": null
   },
   "fromneworleans": {
+   "apple": null,
+   "genre": null
+  },
+  "fundraiserforeric": {
    "apple": null,
    "genre": null
   },
@@ -1764,6 +1784,10 @@
    "apple": "https://music.apple.com/us/artist/the-long-honeymoon/1832637072",
    "genre": "Rock"
   },
+  "looserooster": {
+   "apple": null,
+   "genre": null
+  },
   "lordjeremywboudinblanc": {
    "apple": null,
    "genre": null
@@ -1789,6 +1813,10 @@
    "genre": "Rock"
   },
   "loveanddefiancept": {
+   "apple": null,
+   "genre": null
+  },
+  "loveinfullswing": {
    "apple": null,
    "genre": null
   },
@@ -1823,6 +1851,10 @@
   "machineryhill": {
    "apple": "https://music.apple.com/us/artist/machinery-hill/355855158",
    "genre": "Rock"
+  },
+  "machoffmann": {
+   "apple": "https://music.apple.com/us/artist/mac-hoffmann/1816164383",
+   "genre": "Folk & Country"
   },
   "maesimpsonband": {
    "apple": null,
@@ -1965,6 +1997,10 @@
    "genre": null
   },
   "meatraffleska": {
+   "apple": null,
+   "genre": null
+  },
+  "megayachtjazzcombo": {
    "apple": null,
    "genre": null
   },
@@ -2339,6 +2375,10 @@
   "psa": {
    "apple": "https://music.apple.com/us/artist/psa/264762934",
    "genre": "Hip-Hop & R&B"
+  },
+  "purefunk": {
+   "apple": "https://music.apple.com/us/artist/pure-funk/257037472",
+   "genre": "Electronic"
   },
   "pyrmafrost": {
    "apple": "https://music.apple.com/us/artist/pyrmafrost/6817156532",
@@ -3000,6 +3040,10 @@
    "apple": "https://music.apple.com/us/artist/tiger-blue/1262220271",
    "genre": "Rock"
   },
+  "tigerbluethestaboteursdea": {
+   "apple": null,
+   "genre": null
+  },
   "timechanges": {
    "apple": "https://music.apple.com/us/artist/time-changes/1585064581",
    "genre": "Hip-Hop & R&B"
@@ -3023,6 +3067,10 @@
   "tom": {
    "apple": "https://music.apple.com/us/artist/tom/58195962",
    "genre": "Hip-Hop & R&B"
+  },
+  "tomhunter": {
+   "apple": "https://music.apple.com/us/artist/tom-hunter/208153346",
+   "genre": null
   },
   "tommylefroy": {
    "apple": "https://music.apple.com/us/artist/tommy-lefroy/1552366962",
@@ -3388,6 +3436,7 @@
   "331-club|2027-01-10|drsketchysantiartschool": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-10|emmywoodsandfriends": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-11|getupmondays": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-11|megayachtjazzcombo": "2026-12-31T14:18:47+00:00",
   "331-club|2027-01-11|roefamilysingers": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-12|januaryconspiracyseries": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-12|workersplaytimemikkelsbirthdayshow": "2026-12-28T18:57:04+00:00",
@@ -3408,6 +3457,7 @@
   "331-club|2027-01-21|crosspollinationknifeemoj": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-22|letttersdeletistthemizar5": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-23|ditchpigeon": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-23|ditchpigeonshugemississippiimosaic": "2026-12-31T14:18:47+00:00",
   "331-club|2027-01-23|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-24|beautifulbuffalodreamers": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-24|realchucknorad": "2026-12-28T18:57:04+00:00",
@@ -3419,6 +3469,7 @@
   "331-club|2027-01-27|lenzandfrenz": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-28|nathanwalkerqueenjeanne": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-29|tigerblue": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-29|tigerbluethestaboteursdea": "2026-12-31T14:18:47+00:00",
   "331-club|2027-01-30|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-30|lukecallen": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-31|beckykapellandthefat6": "2026-12-28T18:57:04+00:00",
@@ -3836,6 +3887,7 @@
   "crooners|2026-12-30|newyearseveeve": "",
   "crooners|2026-12-30|rickcarlson": "",
   "crooners|2026-12-31|holidayatthedunsmorelodge": "",
+  "crooners|2026-12-31|newyearseve": "2026-12-31T14:18:47+00:00",
   "crooners|2026-12-31|ringingin2027": "",
   "crooners|2027-01-02|1940ssongbookmaudhixsonandrickcarlson": "",
   "crooners|2027-01-02|christmaspostmortem": "",
@@ -3848,6 +3900,7 @@
   "crooners|2027-01-08|riverthemusicofcarolekingjonimitchellandcarlysimon": "",
   "crooners|2027-01-09|celticboogie": "",
   "crooners|2027-01-09|musicofjeffbeckericclaptonandjimmypage": "",
+  "crooners|2027-01-09|tomhunter": "2026-12-31T14:18:47+00:00",
   "crooners|2027-01-10|scottiemiller": "2026-12-29T14:18:10+00:00",
   "crooners|2027-01-10|steveclarkesmusicalbirthdaycelebration": "",
   "crooners|2027-01-11|singersvoicedanchouinard": "",
@@ -3871,6 +3924,7 @@
   "crooners|2027-01-27|womenonthemoon": "",
   "crooners|2027-01-28|barlowsneosoulnight": "2026-12-29T19:49:48+00:00",
   "crooners|2027-01-28|cafeaccordionorchestra": "",
+  "crooners|2027-01-29|cheersto2027theadiyeshayajazzorchestra": "2026-12-31T14:18:47+00:00",
   "crooners|2027-01-29|leslieperez": "",
   "crooners|2027-01-30|rebeccaaadlandandfriends": "",
   "crooners|2027-01-30|saturdaynightfunkandsoulrevue": "2026-12-29T19:49:48+00:00",
@@ -3878,6 +3932,7 @@
   "crooners|2027-02-01|indigenous": "",
   "crooners|2027-02-03|paulharperquartetplaysthemusicofwayneshorter": "",
   "crooners|2027-02-04|groovyandethereal": "",
+  "crooners|2027-02-05|loveinfullswing": "2026-12-31T14:18:47+00:00",
   "crooners|2027-02-06|reminiscing7579": "",
   "crooners|2027-02-07|duocorda": "",
   "crooners|2027-02-10|nicholasdavids6thannualsongsoflovenloss": "",
@@ -3894,6 +3949,7 @@
   "crooners|2027-02-20|martinzellar": "",
   "crooners|2027-02-21|big70ssingalong": "",
   "crooners|2027-02-21|dorothydoringandtedgodbout": "2026-12-29T14:18:10+00:00",
+  "crooners|2027-02-26|purefunk": "2026-12-31T14:18:47+00:00",
   "crooners|2027-02-28|celebrationofjohncoltranebyredplanet": "",
   "crooners|2027-03-11|heartlightamusicaltributetothelifeandlyricsofneildiamond": "",
   "crooners|2027-03-14|inatnasorchestrathemusicofasukakakitaniandjcsanford": "",
@@ -4045,6 +4101,7 @@
   "driftwood|2027-02-14|shotgunragtimeband": "2026-12-28T20:09:52+00:00",
   "driftwood|2027-02-16|stdominicstrio": "2026-12-28T20:09:52+00:00",
   "driftwood|2027-02-17|borroweddaysirishband": "2026-12-28T20:09:52+00:00",
+  "driftwood|2027-02-18|looserooster": "2026-12-31T14:18:47+00:00",
   "driftwood|2027-02-19|longhoneymoon": "2026-12-28T20:09:52+00:00",
   "driftwood|2027-02-19|machineryhill": "2026-12-28T20:09:52+00:00",
   "driftwood|2027-02-20|bandthesting": "2026-12-28T20:09:52+00:00",
@@ -4190,6 +4247,7 @@
   "eagles-34|2027-01-31|twincitiescountrydancers": "2026-12-29T14:18:10+00:00",
   "eagles-34|2027-02-03|missshannonpresents": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-03|tbd": "2026-12-29T14:18:10+00:00",
+  "eagles-34|2027-02-05|buddyhollynight": "2026-12-31T14:18:47+00:00",
   "eagles-34|2027-02-06|klezmeronice": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-07|countrydoctorsband": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-07|riversideoutlaws": "2026-12-28T20:09:52+00:00",
@@ -4213,6 +4271,7 @@
   "eagles-34|2027-02-24|tbd": "2026-12-29T14:18:10+00:00",
   "eagles-34|2027-02-25|americanarootsseriessylviaivyspiritensemblechicago": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-26|slowhangfest": "2026-12-28T20:09:52+00:00",
+  "eagles-34|2027-02-27|fundraiserforeric": "2026-12-31T14:18:47+00:00",
   "eagles-34|2027-02-27|sharppinsslowhangbookingfirstanniversaryshow": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-28|johnnynocash": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-28|twincitiescountrydancers": "2026-12-29T14:18:10+00:00",
@@ -4441,13 +4500,17 @@
   "green-room|2027-06-02|martinkemberandunitpurplemusicology": "",
   "hook-and-ladder|2027-01-01|y2gayanexclusivelysapphicnyeparty": "",
   "hook-and-ladder|2027-01-06|groovytuesdaydanceparty": "",
+  "hook-and-ladder|2027-01-15|freemusicfridaysfrontporchswinginliquorpigs": "2026-12-31T14:18:47+00:00",
   "hook-and-ladder|2027-01-15|risingvoicesfeetandbonessongsforwinternightsbrethrenbonessixfeetdeep": "",
   "hook-and-ladder|2027-01-16|aholyplacetobeacousticbowie": "",
+  "hook-and-ladder|2027-01-22|freemusicfridaysfrontporchswinginliquorpigsfarewell": "2026-12-31T14:18:47+00:00",
   "hook-and-ladder|2027-01-23|phishininthedeadofwinter": "",
   "hook-and-ladder|2027-01-24|ryanpiconequartetalbumrelease": "",
   "hook-and-ladder|2027-01-24|stingingnettles": "",
   "hook-and-ladder|2027-01-27|spacebetweenjam": "",
+  "hook-and-ladder|2027-01-29|freemusicfridaysfrontporchswinginliquorpigsroxpophotpressmysterymeat": "2026-12-31T14:18:47+00:00",
   "hook-and-ladder|2027-02-03|groovytuesdaydanceparty": "",
+  "hook-and-ladder|2027-02-06|awintercruiseyachtzeeandthesoulvillains": "2026-12-31T14:18:47+00:00",
   "hook-and-ladder|2027-02-13|aureliovoltaire": "",
   "hook-and-ladder|2027-02-20|hipshaker": "",
   "hook-and-ladder|2027-02-21|dancininthedeadofwinter": "",
@@ -4585,6 +4648,8 @@
   "metronome|2027-06-28|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
   "metronome|2027-07-05|mondaysmetronomefreecommunityconcerts": "2026-12-28T18:57:04+00:00",
   "metronome|2027-07-06|redplanet": "2026-12-28T18:57:04+00:00",
+  "metronome|2027-07-12|mondaysmetronomefreecommunityconcerts": "2026-12-31T14:18:47+00:00",
+  "metronome|2027-07-19|mondaysmetronomefreecommunityconcerts": "2026-12-31T14:18:47+00:00",
   "mn-music-cafe|2026-12-28|mondayjamholidayparty710": "2026-12-28T18:57:04+00:00",
   "mn-music-cafe|2026-12-29|bigwoodsbrassnewyearseveeveshow": "2026-12-28T18:57:04+00:00",
   "mn-music-cafe|2026-12-30|djmikeycnewyearseveevepartyspecialguestmoniqeblakely712": "2026-12-28T18:57:04+00:00",
@@ -4619,6 +4684,7 @@
   "mortimers|2027-01-25|autotunekaraoke": "2026-12-29T19:49:48+00:00",
   "mortimers|2027-01-29|harlow": "2026-12-29T19:49:48+00:00",
   "mortimers|2027-02-01|autotunekaraoke": "2026-12-29T19:49:48+00:00",
+  "mortimers|2027-02-08|autotunekaraoke": "2026-12-31T14:18:47+00:00",
   "ordway|2027-01-10|duopleyelrichardegarrandalexandranepomnyashchayapiano": "",
   "ordway|2027-01-23|andrewbradyplaysmozartsbassoonconcerto": "",
   "ordway|2027-02-12|raduratoiplaysenescuandbach": "",
@@ -4847,6 +4913,8 @@
   "white-squirrel|2027-01-27|jaredmccloudwtaylorray": "2026-12-28T18:57:04+00:00",
   "white-squirrel|2027-01-28|getupmondays": "2026-12-28T18:57:04+00:00",
   "white-squirrel|2027-01-29|hazyphasewseminargrandholler": "2026-12-29T19:49:48+00:00",
-  "white-squirrel|2027-01-29|newriverboatramblers": "2026-12-29T19:49:48+00:00"
+  "white-squirrel|2027-01-29|newriverboatramblers": "2026-12-29T19:49:48+00:00",
+  "white-squirrel|2027-01-30|bigtrouble": "2026-12-31T14:18:47+00:00",
+  "white-squirrel|2027-01-30|machoffmann": "2026-12-31T14:18:47+00:00"
  }
 }
