@@ -1,313 +1,6 @@
 {
- "updated_at": "2026-12-31T14:18:07+00:00",
+ "updated_at": "2027-01-01T14:14:17+00:00",
  "events": [
-  {
-   "dedup_key": "metronome|2026-12-30|magicnightsmetronome",
-   "venue_id": "metronome",
-   "title": "Magic Nights @ MetroNOME!",
-   "date": "2026-12-30",
-   "time": "17:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://metronomebrewery.com/live-music/magic-nights-metronome/2026-12-30/",
-   "source_urls": [
-    "https://metronomebrewery.com/live-music/magic-nights-metronome/2026-12-30/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-30|rickcarlson",
-   "venue_id": "crooners",
-   "title": "Rick Carlson (Maggie's Piano Lounge)",
-   "date": "2026-12-30",
-   "time": "17:00",
-   "price": "Free",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/rick-carlson/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/rick-carlson/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "white-squirrel|2026-12-30|jesseedwardandthedrowners",
-   "venue_id": "white-squirrel",
-   "title": "Jesse Edward and the Drowners",
-   "date": "2026-12-30",
-   "time": "18:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/",
-   "source_urls": [
-    "https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "berlin|2026-12-30|carpelhurtadokavirajballadsmostly",
-   "venue_id": "berlin",
-   "title": "Carpel / Hurtado / Kaviraj: Ballads, Mostly",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.berlinmpls.com/calendar/carpel-hurtado-kaviraj-december-2026",
-   "source_urls": [
-    "https://www.berlinmpls.com/calendar/carpel-hurtado-kaviraj-december-2026"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "331-club|2026-12-30|haroldshousepartyonkfaimumblindrewsoldfangledorchestrators",
-   "venue_id": "331-club",
-   "title": "Harold’s House Party on KFAI Mumblin’ Drew’s Old Fangled Orchestrators",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.facebook.com/profile.php?id=100063582730118",
-   "source_urls": [
-    "https://www.facebook.com/profile.php?id=100063582730118"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-30|holidayatthedunsmorelodge",
-   "venue_id": "crooners",
-   "title": "Holiday at the Dunsmore Lodge with Connie Evingson and Jon Weber (Dunsmore Jazz Room)",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "price": "$35.00 - $45.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/holiday-at-the-dunsmore-lodge-with-connie-evingson-and-jon-weber-2/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/holiday-at-the-dunsmore-lodge-with-connie-evingson-and-jon-weber/",
-    "https://www.croonersmn.com/events/holiday-at-the-dunsmore-lodge-with-connie-evingson-and-jon-weber-2/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "eagles-34|2026-12-30|missshannontinglers",
-   "venue_id": "eagles-34",
-   "title": "Miss Shannon- Tinglers",
-   "date": "2026-12-30",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.eagles34.org/events-entertainment.html",
-   "source_urls": [
-    "https://www.eagles34.org/events-entertainment.html"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-30|larrymcdonough",
-   "venue_id": "crooners",
-   "title": "Larry McDonough (Maggie's Piano Lounge)",
-   "date": "2026-12-30",
-   "time": "19:30",
-   "price": "Free",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/larry-mcdonough-2/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/larry-mcdonough-2/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "crooners|2026-12-30|newyearseveeve",
-   "venue_id": "crooners",
-   "title": "Erin and Jay Cabaret Present New Years Eve EVE! (Main Stage Showroom)",
-   "date": "2026-12-30",
-   "time": "20:00",
-   "price": "$35.00 - $45.00",
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.croonersmn.com/events/erin-and-jay-cabaret-present-new-years-eve-eve-2/",
-   "source_urls": [
-    "https://www.croonersmn.com/events/erin-and-jay-cabaret-present-new-years-eve-eve/",
-    "https://www.croonersmn.com/events/erin-and-jay-cabaret-present-new-years-eve-eve-2/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "white-squirrel|2026-12-30|chriss40th",
-   "venue_id": "white-squirrel",
-   "title": "Chris’s 40th! Ft. K.E.V.I.N., Woolly Mack, Dead On Board",
-   "date": "2026-12-30",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/",
-   "source_urls": [
-    "https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mortimers|2026-12-30|djsnuggles",
-   "venue_id": "mortimers",
-   "title": "DJ SNUGGLES",
-   "date": "2026-12-30",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.mortimerscalendar.com/event-details-registration/dj-snuggles",
-   "source_urls": [
-    "https://www.mortimerscalendar.com/event-details-registration/dj-snuggles"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "dakota|2026-12-30|newstandardspreenerseveshow",
-   "venue_id": "dakota",
-   "title": "The New Standards Preener’s Eve Show",
-   "date": "2026-12-30",
-   "time": "21:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/2/",
-   "source_urls": [
-    "https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/1/",
-    "https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/2/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "331-club|2026-12-30|lenzandfrenz",
-   "venue_id": "331-club",
-   "title": "Lenz and Frenz (Certain members of Pert Near Sandstone, Farmhouse Band, San Souci Quartet, Row of Ducks)",
-   "date": "2026-12-30",
-   "time": "21:30",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571",
-   "source_urls": [
-    "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "bunkers|2026-12-30|twine",
-   "venue_id": "bunkers",
-   "title": "Twine",
-   "date": "2026-12-30",
-   "time": "21:30",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.bunkersmusic.com/calendar",
-   "source_urls": [
-    "https://www.bunkersmusic.com/calendar"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "berlin|2026-12-30|cherrypitopenjam",
-   "venue_id": "berlin",
-   "title": "The Cherry Pit Open Jam",
-   "date": "2026-12-30",
-   "time": "22:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.berlinmpls.com/calendar/the-cherry-pit-open-jam-minneapolis-dec-30-2026",
-   "source_urls": [
-    "https://www.berlinmpls.com/calendar/the-cherry-pit-open-jam-minneapolis-dec-30-2026"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "mn-music-cafe|2026-12-30|djmikeycnewyearseveevepartyspecialguestmoniqeblakely712",
-   "venue_id": "mn-music-cafe",
-   "title": "\" D J MIKEY C \" NEW YEARS EVE EVE PARTY SPECIAL GUEST MONIQE BLAKELY 7-12",
-   "date": "2026-12-30",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "http://www.minnesotamusiccafe.com/home/calendar",
-   "source_urls": [
-    "http://www.minnesotamusiccafe.com/home/calendar"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "pillar-forum|2026-12-30|anewyearseveeveevening",
-   "venue_id": "pillar-forum",
-   "title": "A New Years Eve Eve Evening",
-   "date": "2026-12-30",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.pilllar.com/collections/tickets/products/music-a-new-years-eve-eve-evening-12-30-2026",
-   "source_urls": [
-    "https://www.pilllar.com/collections/tickets/products/music-a-new-years-eve-eve-evening-12-30-2026"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "turf-club|2026-12-30|alltomorrowspetty",
-   "venue_id": "turf-club",
-   "title": "All Tomorrow's Petty",
-   "date": "2026-12-30",
-   "time": null,
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/",
-   "source_urls": [
-    "https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/"
-   ],
-   "is_demo": false
-  },
-  {
-   "dedup_key": "berlin|2026-12-31|newyearsevelaetonolaleyexavierjohnsonryan",
-   "venue_id": "berlin",
-   "title": "NEW YEAR’S EVE | Laeton Olaleye / Xavier Johnson Ryan",
-   "date": "2026-12-31",
-   "time": "16:15",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.berlinmpls.com/calendar/nye-early-evening-jazz-laeton-olaleye-xavier-johnson-ryan",
-   "source_urls": [
-    "https://www.berlinmpls.com/calendar/nye-early-evening-jazz-laeton-olaleye-xavier-johnson-ryan"
-   ],
-   "is_demo": false
-  },
   {
    "dedup_key": "crooners|2026-12-31|newyearseve",
    "venue_id": "crooners",
@@ -1528,6 +1221,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "berlin|2027-01-03|braingiverlifeisablessingthatends",
+   "venue_id": "berlin",
+   "title": "BRAINGIVER: Life Is A Blessing That Ends (EP Release)",
+   "date": "2027-01-03",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-1",
+   "source_urls": [
+    "https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-1"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "331-club|2027-01-03|brassmessengers",
    "venue_id": "331-club",
    "title": "Brass Messengers",
@@ -1620,6 +1329,22 @@
    "source_url": "https://www.bunkersmusic.com/calendar",
    "source_urls": [
     "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-03|kylo",
+   "venue_id": "mortimers",
+   "title": "KYLO + SAMI KHOX + АСЕРОLIS + DJBVCKWOODS",
+   "date": "2027-01-03",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/kylo-sami-khox-aserolis-djbvckwoods",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/kylo-sami-khox-aserolis-djbvckwoods"
    ],
    "is_demo": false
   },
@@ -1928,6 +1653,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "mortimers|2027-01-05|rasc",
+   "venue_id": "mortimers",
+   "title": "RAS C",
+   "date": "2027-01-05",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/ras-c",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/ras-c"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "bunkers|2027-01-05|internationalreggaeallstars",
    "venue_id": "bunkers",
    "title": "International Reggae Allstars",
@@ -2088,6 +1829,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "berlin|2027-01-06|wirbaeck",
+   "venue_id": "berlin",
+   "title": "WirBaeck",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.berlinmpls.com/calendar/wirbaeck-january-2027",
+   "source_urls": [
+    "https://www.berlinmpls.com/calendar/wirbaeck-january-2027"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "icehouse|2027-01-06|mattmcintyretrio",
    "venue_id": "icehouse",
    "title": "Matt McIntyre Trio",
@@ -2148,6 +1905,38 @@
    "source_url": "https://www.bunkersmusic.com/calendar",
    "source_urls": [
     "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-06|freeshowtherapyculture",
+   "venue_id": "mortimers",
+   "title": "FREE SHOW**** THERAPY CULTURE + KID COPTER + PORB (DJ SET)",
+   "date": "2027-01-06",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/free-show-therapy-culture-kid-copter-porb-dj-set",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/free-show-therapy-culture-kid-copter-porb-dj-set"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "berlin|2027-01-06|cherrypitopenjam",
+   "venue_id": "berlin",
+   "title": "The Cherry Pit Open Jam",
+   "date": "2027-01-06",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.berlinmpls.com/calendar/the-cherry-pit-open-jam-minneapolis-jan-6-2027",
+   "source_urls": [
+    "https://www.berlinmpls.com/calendar/the-cherry-pit-open-jam-minneapolis-jan-6-2027"
    ],
    "is_demo": false
   },
@@ -2324,6 +2113,22 @@
    "source_url": "https://331club.com/",
    "source_urls": [
     "https://331club.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-07|tootsieroll",
+   "venue_id": "mortimers",
+   "title": "Tootsie Roll",
+   "date": "2027-01-07",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/tootsie-roll-6",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/tootsie-roll-6"
    ],
    "is_demo": false
   },
@@ -2516,6 +2321,22 @@
    "source_url": "https://www.thecedar.org/events/kelley-smith-and-the-laplants",
    "source_urls": [
     "https://www.thecedar.org/events/kelley-smith-and-the-laplants"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-08|munkrivers",
+   "venue_id": "mortimers",
+   "title": "Munk Rivers w/ GOOD MORNING MIDNIGHT LILY BLUE",
+   "date": "2027-01-08",
+   "time": "20:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/munk-rivers-w-good-morning-midnight-lily-blue",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/munk-rivers-w-good-morning-midnight-lily-blue"
    ],
    "is_demo": false
   },
@@ -2772,6 +2593,22 @@
    "source_url": "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events",
    "source_urls": [
     "https://www.merlinsrest.com/minneapolis-longfellow-merlins-rest-pub-events"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-09|pvcntrl",
+   "venue_id": "mortimers",
+   "title": "PV$$¥ CNTRL W/ DJ SHANNON BLOWTORCH",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/pv-cntrl-w-dj-shannon-blowtorch",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/pv-cntrl-w-dj-shannon-blowtorch"
    ],
    "is_demo": false
   },
@@ -3253,6 +3090,22 @@
    "source_url": "https://www.bunkersmusic.com/calendar",
    "source_urls": [
     "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "mortimers|2027-01-10|rewindandrepeat",
+   "venue_id": "mortimers",
+   "title": "REWIND & REPEAT w/ DJ KENNY D + MINNIE BLANCO",
+   "date": "2027-01-10",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.mortimerscalendar.com/event-details-registration/rewind-repeat-w-dj-kenny-d-minnie-blanco-2",
+   "source_urls": [
+    "https://www.mortimerscalendar.com/event-details-registration/rewind-repeat-w-dj-kenny-d-minnie-blanco-2"
    ],
    "is_demo": false
   },
@@ -3817,6 +3670,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "eagles-34|2027-01-14|lgbtqlatindance",
+   "venue_id": "eagles-34",
+   "title": "LGBTQ Latin Dance",
+   "date": "2027-01-14",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "driftwood|2027-01-14|desirestore",
    "venue_id": "driftwood",
    "title": "The Desire Store",
@@ -3913,9 +3782,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "331-club|2027-01-14|dailynorm",
+   "dedup_key": "331-club|2027-01-14|dailynormjoekellytaylorbenson",
    "venue_id": "331-club",
-   "title": "The Daily Norm",
+   "title": "The Daily Norm Joe Kelly Taylor Benson",
    "date": "2027-01-14",
    "time": "21:30",
    "price": null,
@@ -7981,6 +7850,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "white-squirrel|2027-01-30|calavrosawxawaroandhatebeast",
+   "venue_id": "white-squirrel",
+   "title": "Calavrosa w. Xawaro & Hatebeast",
+   "date": "2027-01-30",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://whitesquirrelbar.com/event/lost-evidence-w-xawaro/",
+   "source_urls": [
+    "https://whitesquirrelbar.com/event/lost-evidence-w-xawaro/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "bunkers|2027-01-30|mikelwrightandthewrongs",
    "venue_id": "bunkers",
    "title": "Mikel Wright & the Wrongs",
@@ -8137,6 +8022,22 @@
    "source_url": "https://first-avenue.com/event/2027-01-zauk/",
    "source_urls": [
     "https://first-avenue.com/event/2027-01-zauk/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "white-squirrel|2027-01-31|chasedburkhartbandwcolinroymonetteandladymercury",
+   "venue_id": "white-squirrel",
+   "title": "Chase D. Burkhart Band w. Colin Roy Monette & Lady Mercury",
+   "date": "2027-01-31",
+   "time": "13:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://whitesquirrelbar.com/event/chase-d-burkhart/",
+   "source_urls": [
+    "https://whitesquirrelbar.com/event/chase-d-burkhart/"
    ],
    "is_demo": false
   },
@@ -11507,22 +11408,6 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-02-19|midsoheartlandindierock",
-   "venue_id": "eagles-34",
-   "title": "Midso, heartland indie rock",
-   "date": "2027-02-19",
-   "time": "19:00",
-   "price": null,
-   "age_limit": null,
-   "event_type": "music",
-   "source": "website",
-   "source_url": "https://www.eagles34.org/events-entertainment.html",
-   "source_urls": [
-    "https://www.eagles34.org/events-entertainment.html"
-   ],
-   "is_demo": false
-  },
-  {
    "dedup_key": "driftwood|2027-02-19|longhoneymoon",
    "venue_id": "driftwood",
    "title": "The Long Honeymoon",
@@ -13015,9 +12900,9 @@
    "is_demo": false
   },
   {
-   "dedup_key": "eagles-34|2027-02-27|fundraiserforeric",
+   "dedup_key": "eagles-34|2027-02-27|noelfundraiser",
    "venue_id": "eagles-34",
-   "title": "Fundraiser for Eric",
+   "title": "Noel Fundraiser, feat. Performance (reunited for this event): Awkward Bodies!",
    "date": "2027-02-27",
    "time": "19:00",
    "price": null,
@@ -18077,6 +17962,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "driftwood|2027-04-03|lodge",
+   "venue_id": "driftwood",
+   "title": "Lodge",
+   "date": "2027-04-03",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "hook-and-ladder|2027-04-03|wanderingeye",
    "venue_id": "hook-and-ladder",
    "title": "The Wandering Eye",
@@ -18557,6 +18458,23 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dakota|2027-04-07|bobschneider",
+   "venue_id": "dakota",
+   "title": "Bob Schneider",
+   "date": "2027-04-07",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/event/bob-schneider-apr7-2027/2027-04-07/2/",
+   "source_urls": [
+    "https://www.dakotacooks.com/event/bob-schneider-apr7-2027/2027-04-07/1/",
+    "https://www.dakotacooks.com/event/bob-schneider-apr7-2027/2027-04-07/2/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "bunkers|2027-04-07|twine",
    "venue_id": "bunkers",
    "title": "Twine",
@@ -18601,6 +18519,22 @@
    "source_url": "https://first-avenue.com/event/2027-04-rasputina/",
    "source_urls": [
     "https://first-avenue.com/event/2027-04-rasputina/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dakota|2027-04-08|mingusdynasty",
+   "venue_id": "dakota",
+   "title": "Mingus Dynasty",
+   "date": "2027-04-08",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/series/mingus-dynasty/2027-04-08/",
+   "source_urls": [
+    "https://www.dakotacooks.com/series/mingus-dynasty/2027-04-08/"
    ],
    "is_demo": false
   },
@@ -18985,6 +18919,22 @@
    "source_url": "https://www.eagles34.org/events-entertainment.html",
    "source_urls": [
     "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dakota|2027-04-11|shabaka",
+   "venue_id": "dakota",
+   "title": "Shabaka",
+   "date": "2027-04-11",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/series/shabaka/2027-04-11/",
+   "source_urls": [
+    "https://www.dakotacooks.com/series/shabaka/2027-04-11/"
    ],
    "is_demo": false
   },
@@ -19549,6 +19499,22 @@
    "is_demo": false
   },
   {
+   "dedup_key": "cabooze|2027-04-17|afrobeatstotheworld",
+   "venue_id": "cabooze",
+   "title": "AFROBEATS TO THE WORLD",
+   "date": "2027-04-17",
+   "time": "22:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://cabooze.com/event/afrobeats-to-the-world-3/the-cabooze/",
+   "source_urls": [
+    "https://cabooze.com/event/afrobeats-to-the-world-3/the-cabooze/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "7th-st-entry|2027-04-17|markfarina",
    "venue_id": "7th-st-entry",
    "title": "Mark Farina",
@@ -19657,6 +19623,22 @@
    "source_url": "https://www.driftwoodcharbar.com/",
    "source_urls": [
     "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "eagles-34|2027-04-18|twincitiescountrydancers",
+   "venue_id": "eagles-34",
+   "title": "Twin Cities Country Dancers",
+   "date": "2027-04-18",
+   "time": "18:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.eagles34.org/events-entertainment.html",
+   "source_urls": [
+    "https://www.eagles34.org/events-entertainment.html"
    ],
    "is_demo": false
   },
@@ -19773,6 +19755,23 @@
    "is_demo": false
   },
   {
+   "dedup_key": "dakota|2027-04-19|sergiomendesband",
+   "venue_id": "dakota",
+   "title": "The Sérgio Mendes Band",
+   "date": "2027-04-19",
+   "time": "21:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/series/the-sergio-mendes-band/2027-04-19/2/",
+   "source_urls": [
+    "https://www.dakotacooks.com/series/the-sergio-mendes-band/2027-04-19/1/",
+    "https://www.dakotacooks.com/series/the-sergio-mendes-band/2027-04-19/2/"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "eagles-34|2027-04-20|bretthollanddirtbikeboyfriend420bash",
    "venue_id": "eagles-34",
    "title": "Brett Holland Dirt Bike Boyfriend 4.20 bash",
@@ -19881,6 +19880,22 @@
    "source_url": "https://first-avenue.com/event/2027-04-faun/",
    "source_urls": [
     "https://first-avenue.com/event/2027-04-faun/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "dakota|2027-04-22|jormakaukonen",
+   "venue_id": "dakota",
+   "title": "Jorma Kaukonen",
+   "date": "2027-04-22",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.dakotacooks.com/event/jorma-kaukonen-apr22-2027/",
+   "source_urls": [
+    "https://www.dakotacooks.com/event/jorma-kaukonen-apr22-2027/"
    ],
    "is_demo": false
   },
@@ -21081,6 +21096,22 @@
    "source_url": "https://www.eagles34.org/events-entertainment.html",
    "source_urls": [
     "https://www.eagles34.org/events-entertainment.html"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "driftwood|2027-05-08|voxultima",
+   "venue_id": "driftwood",
+   "title": "Vox Ultima",
+   "date": "2027-05-08",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
    ],
    "is_demo": false
   },
@@ -23133,6 +23164,38 @@
    "is_demo": false
   },
   {
+   "dedup_key": "driftwood|2027-06-29|stdominicstrio",
+   "venue_id": "driftwood",
+   "title": "St Dominic's Trio",
+   "date": "2027-06-29",
+   "time": "19:00",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.driftwoodcharbar.com/",
+   "source_urls": [
+    "https://www.driftwoodcharbar.com/"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "bunkers|2027-06-29|internationalreggaeallstars",
+   "venue_id": "bunkers",
+   "title": "International Reggae Allstars",
+   "date": "2027-06-29",
+   "time": "21:30",
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://www.bunkersmusic.com/calendar",
+   "source_urls": [
+    "https://www.bunkersmusic.com/calendar"
+   ],
+   "is_demo": false
+  },
+  {
    "dedup_key": "metronome|2027-07-05|mondaysmetronomefreecommunityconcerts",
    "venue_id": "metronome",
    "title": "Mondays@MetroNOME – Free Community Concerts",
@@ -23193,6 +23256,22 @@
    "source_url": "https://link.dice.fm/G93d475e274e?pid=6af4c91f",
    "source_urls": [
     "https://link.dice.fm/G93d475e274e?pid=6af4c91f"
+   ],
+   "is_demo": false
+  },
+  {
+   "dedup_key": "first-avenue|2027-07-18|aheartwellending",
+   "venue_id": "first-avenue",
+   "title": "A Heartwell Ending",
+   "date": "2027-07-18",
+   "time": null,
+   "price": null,
+   "age_limit": null,
+   "event_type": "music",
+   "source": "website",
+   "source_url": "https://first-avenue.com/event/2027-07-a-heartwell-ending/",
+   "source_urls": [
+    "https://first-avenue.com/event/2027-07-a-heartwell-ending/"
    ],
    "is_demo": false
   },

@@ -68,6 +68,14 @@
    "apple": null,
    "genre": null
   },
+  "afrobeatstotheworld": {
+   "apple": null,
+   "genre": null
+  },
+  "aheartwellending": {
+   "apple": "https://music.apple.com/us/artist/a-heartwell-ending/168815027",
+   "genre": "Rock"
+  },
   "ahollyjollyholiday": {
    "apple": null,
    "genre": null
@@ -408,6 +416,10 @@
    "apple": null,
    "genre": null
   },
+  "bobschneider": {
+   "apple": "https://music.apple.com/us/artist/bob-schneider/86359",
+   "genre": "Folk & Country"
+  },
   "bomjaversary": {
    "apple": null,
    "genre": null
@@ -439,6 +451,10 @@
   "boythrob": {
    "apple": "https://music.apple.com/us/artist/boy-throb/1858762551",
    "genre": "Pop"
+  },
+  "braingiver": {
+   "apple": "https://music.apple.com/us/artist/braingiver/1867226271",
+   "genre": null
   },
   "brassmessengers": {
    "apple": null,
@@ -489,6 +505,10 @@
    "genre": "World & Latin"
   },
   "cajuncrawfishhotdish": {
+   "apple": null,
+   "genre": null
+  },
+  "calavrosawxawaroandhatebeast": {
    "apple": null,
    "genre": null
   },
@@ -719,6 +739,10 @@
   "dailynorm": {
    "apple": "https://music.apple.com/us/artist/the-daily-norm/1777619506",
    "genre": "Folk & Country"
+  },
+  "dailynormjoekellytaylorbenson": {
+   "apple": null,
+   "genre": null
   },
   "dakotaandersensingsjohnnyhartman": {
    "apple": null,
@@ -1576,6 +1600,10 @@
    "apple": "https://music.apple.com/us/artist/jon-spencer/4306692",
    "genre": "Indie & Alternative"
   },
+  "jormakaukonen": {
+   "apple": "https://music.apple.com/us/artist/jorma-kaukonen/171953",
+   "genre": null
+  },
   "joshmeloy": {
    "apple": "https://music.apple.com/us/artist/josh-meloy/1373834116",
    "genre": "Folk & Country"
@@ -1675,6 +1703,10 @@
   "kungfuhippies": {
    "apple": "https://music.apple.com/us/artist/kung-fu-hippies/1310121640",
    "genre": "Rock"
+  },
+  "kylo": {
+   "apple": "https://music.apple.com/us/artist/kylo/6811112871",
+   "genre": "World & Latin"
   },
   "lambrinigirls": {
    "apple": "https://music.apple.com/us/artist/lambrini-girls/1541291393",
@@ -2060,6 +2092,10 @@
    "apple": null,
    "genre": null
   },
+  "mingusdynasty": {
+   "apple": "https://music.apple.com/us/artist/mingus-dynasty/58195716",
+   "genre": "Jazz & Blues"
+  },
   "missio": {
    "apple": "https://music.apple.com/us/artist/missio/1228281701",
    "genre": "Indie & Alternative"
@@ -2127,6 +2163,10 @@
   "mumblindrewsoldfangledorchestrators": {
    "apple": "https://music.apple.com/us/artist/mumblin-drews-oldfangled-orchestrators/1563222314",
    "genre": "Folk & Country"
+  },
+  "munkrivers": {
+   "apple": "https://music.apple.com/us/artist/munk-rivers/1728388602",
+   "genre": "Indie & Alternative"
   },
   "music": {
    "apple": null,
@@ -2219,6 +2259,10 @@
   "noahrinker": {
    "apple": "https://music.apple.com/us/artist/noah-rinker/1629238644",
    "genre": "Folk & Country"
+  },
+  "noelfundraiser": {
+   "apple": null,
+   "genre": null
   },
   "nolanmanclsaxonquintetwany": {
    "apple": null,
@@ -2411,6 +2455,10 @@
   "rareamericans": {
    "apple": "https://music.apple.com/us/artist/rare-americans/1401691888",
    "genre": "Indie & Alternative"
+  },
+  "rasc": {
+   "apple": null,
+   "genre": null
   },
   "rasputina": {
    "apple": "https://music.apple.com/us/artist/rasputina/506852",
@@ -2643,6 +2691,14 @@
   "semisonic": {
    "apple": "https://music.apple.com/us/artist/semisonic/61855",
    "genre": "Rock"
+  },
+  "sergiomendesband": {
+   "apple": null,
+   "genre": null
+  },
+  "shabaka": {
+   "apple": "https://music.apple.com/us/artist/shabaka/1622105482",
+   "genre": "Jazz & Blues"
   },
   "shabbyroadorchestra": {
    "apple": null,
@@ -3076,6 +3132,10 @@
    "apple": "https://music.apple.com/us/artist/tommy-lefroy/1552366962",
    "genre": "Indie & Alternative"
   },
+  "tootsieroll": {
+   "apple": "https://music.apple.com/us/artist/tootsie-roll/931602876",
+   "genre": "Pop"
+  },
   "topiaryblush": {
    "apple": "https://music.apple.com/us/artist/topiary-blush/1757371340",
    "genre": "Jazz & Blues"
@@ -3232,6 +3292,10 @@
    "apple": "https://music.apple.com/us/artist/vlad-holiday/596576577",
    "genre": "Indie & Alternative"
   },
+  "voxultima": {
+   "apple": "https://music.apple.com/us/artist/the-vox-ultima/6812493140",
+   "genre": "Indie & Alternative"
+  },
   "walkinloons": {
    "apple": null,
    "genre": null
@@ -3297,6 +3361,10 @@
    "genre": null
   },
   "wilsonparcepreleasesbow": {
+   "apple": null,
+   "genre": null
+  },
+  "wirbaeck": {
    "apple": null,
    "genre": null
   },
@@ -3443,6 +3511,7 @@
   "331-club|2027-01-13|haroldshousepartyonkfaitompevear": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-13|tincantelephone": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-14|dailynorm": "2026-12-28T18:57:04+00:00",
+  "331-club|2027-01-14|dailynormjoekellytaylorbenson": "2027-01-01T14:15:15+00:00",
   "331-club|2027-01-16|delvilesrobynjamnergillweather": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-16|drinkinspellingbee": "2026-12-28T18:57:04+00:00",
   "331-club|2027-01-17|elevendegenerates": "2026-12-28T18:57:04+00:00",
@@ -3679,6 +3748,9 @@
   "berlin|2027-01-02|earlyeveningjazzpatrickadkinscharliebruberbenehrlich": "",
   "berlin|2027-01-02|goldharriswozniakjohnson": "2026-12-29T19:49:48+00:00",
   "berlin|2027-01-02|latenightloungeluziafuschia": "2026-12-30T14:17:47+00:00",
+  "berlin|2027-01-03|braingiverlifeisablessingthatends": "2027-01-01T14:15:15+00:00",
+  "berlin|2027-01-06|cherrypitopenjam": "2027-01-01T14:15:15+00:00",
+  "berlin|2027-01-06|wirbaeck": "2027-01-01T14:15:15+00:00",
   "bunkers|2026-12-29|internationalregaeallstars": "",
   "bunkers|2026-12-30|jaybeeandtheroutinehappynewyear": "",
   "bunkers|2026-12-30|twine": "",
@@ -3825,12 +3897,14 @@
   "bunkers|2027-06-23|twine": "2026-12-28T20:15:19+00:00",
   "bunkers|2027-06-24|jaybeeandtheroutine": "2026-12-28T20:15:19+00:00",
   "bunkers|2027-06-27|drmamboscomboweeklyfor40yearshereatbunkers": "2026-12-30T14:17:47+00:00",
+  "bunkers|2027-06-29|internationalreggaeallstars": "2027-01-01T14:15:15+00:00",
   "cabooze|2026-12-31|ultimatenewyearseveparty": "",
   "cabooze|2027-01-01|firstdance": "",
   "cabooze|2027-01-02|rockolive": "",
   "cabooze|2027-01-29|bomjaversarybomja007denimafterdarkii": "",
   "cabooze|2027-03-05|terrapinflyer": "",
   "cabooze|2027-03-27|nirvanagrungexperience": "",
+  "cabooze|2027-04-17|afrobeatstotheworld": "2027-01-01T14:15:15+00:00",
   "cedar|2027-01-08|kelleysmithandthelaplants": "",
   "cedar|2027-01-16|antjeduvekotanddavidberkeley": "",
   "cedar|2027-01-22|aleladiane": "",
@@ -4027,6 +4101,11 @@
   "dakota|2027-03-23|newyorkphilharmonicstringquartet": "",
   "dakota|2027-03-24|waltertrout": "",
   "dakota|2027-03-29|danilopereztriopanamonk": "",
+  "dakota|2027-04-07|bobschneider": "2027-01-01T14:15:15+00:00",
+  "dakota|2027-04-08|mingusdynasty": "2027-01-01T14:15:15+00:00",
+  "dakota|2027-04-11|shabaka": "2027-01-01T14:15:15+00:00",
+  "dakota|2027-04-19|sergiomendesband": "2027-01-01T14:15:15+00:00",
+  "dakota|2027-04-22|jormakaukonen": "2027-01-01T14:15:15+00:00",
   "driftwood|2026-12-28|russiansagainstwar": "2026-12-28T20:09:52+00:00",
   "driftwood|2026-12-29|stdominicstrio": "2026-12-28T20:09:52+00:00",
   "driftwood|2026-12-31|lodge": "2026-12-28T20:09:52+00:00",
@@ -4150,6 +4229,7 @@
   "driftwood|2027-03-28|phineandfriends": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-03-28|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-03-30|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-04-03|lodge": "2027-01-01T14:15:15+00:00",
   "driftwood|2027-04-04|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-04-04|phineandfriends": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-04-04|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
@@ -4177,6 +4257,7 @@
   "driftwood|2027-05-02|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-05-03|acoustijam": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-05-04|stdominicstrio": "2026-12-28T20:15:19+00:00",
+  "driftwood|2027-05-08|voxultima": "2027-01-01T14:15:15+00:00",
   "driftwood|2027-05-09|arthousetheaterproductions": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-05-09|phineandfriends": "2026-12-28T20:15:19+00:00",
   "driftwood|2027-05-09|shotgunragtimeband": "2026-12-28T20:15:19+00:00",
@@ -4213,6 +4294,7 @@
   "driftwood|2027-06-27|arthousetheaterproductions": "2026-12-30T14:17:47+00:00",
   "driftwood|2027-06-27|phineandfriends": "2026-12-30T14:17:47+00:00",
   "driftwood|2027-06-27|shotgunragtimeband": "2026-12-30T14:17:47+00:00",
+  "driftwood|2027-06-29|stdominicstrio": "2027-01-01T14:15:15+00:00",
   "eagles-34|2026-12-30|missshannontinglers": "2026-12-28T20:09:52+00:00",
   "eagles-34|2026-12-31|joelgiffinnewyearparty": "2026-12-28T20:09:52+00:00",
   "eagles-34|2026-12-31|lgbtqlatindance": "2026-12-28T20:09:52+00:00",
@@ -4227,6 +4309,7 @@
   "eagles-34|2027-01-10|twincitiescountrydancers": "2026-12-29T14:18:10+00:00",
   "eagles-34|2027-01-13|badcompanions": "2026-12-29T14:18:10+00:00",
   "eagles-34|2027-01-13|missshannonpresents": "2026-12-28T20:09:52+00:00",
+  "eagles-34|2027-01-14|lgbtqlatindance": "2027-01-01T14:15:15+00:00",
   "eagles-34|2027-01-16|annaharrisshowshadwalddetailscoming": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-01-17|tailspin": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-01-17|twincitiescountrydancers": "2026-12-29T14:18:10+00:00",
@@ -4272,6 +4355,7 @@
   "eagles-34|2027-02-25|americanarootsseriessylviaivyspiritensemblechicago": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-26|slowhangfest": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-27|fundraiserforeric": "2026-12-31T14:18:47+00:00",
+  "eagles-34|2027-02-27|noelfundraiser": "2027-01-01T14:15:15+00:00",
   "eagles-34|2027-02-27|sharppinsslowhangbookingfirstanniversaryshow": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-28|johnnynocash": "2026-12-28T20:09:52+00:00",
   "eagles-34|2027-02-28|twincitiescountrydancers": "2026-12-29T14:18:10+00:00",
@@ -4313,6 +4397,7 @@
   "eagles-34|2027-04-14|tbd": "2026-12-29T14:18:10+00:00",
   "eagles-34|2027-04-17|morpheusfundraiser": "2026-12-28T20:15:19+00:00",
   "eagles-34|2027-04-18|tcramblers": "2026-12-28T20:15:19+00:00",
+  "eagles-34|2027-04-18|twincitiescountrydancers": "2027-01-01T14:15:15+00:00",
   "eagles-34|2027-04-20|bretthollanddirtbikeboyfriend420bash": "2026-12-28T20:15:19+00:00",
   "eagles-34|2027-04-21|missshannonpresents": "2026-12-28T20:15:19+00:00",
   "eagles-34|2027-04-25|johnnynocash": "2026-12-28T20:15:19+00:00",
@@ -4438,6 +4523,7 @@
   "first-avenue|2027-05-19|johnmichaelhowell": "",
   "first-avenue|2027-06-01|tysegall": "",
   "first-avenue|2027-06-27|whitney": "",
+  "first-avenue|2027-07-18|aheartwellending": "2027-01-01T14:15:15+00:00",
   "fitzgerald|2027-01-16|happybirthdayjanisthefinalcelebrationatributetothelifeandmusicofjanisjoplin": "",
   "fitzgerald|2027-01-23|22ndannualthelastwaltztribute": "",
   "fitzgerald|2027-01-30|zauk": "",
@@ -4678,7 +4764,14 @@
   "mortimers|2026-12-31|assortment": "2026-12-29T19:49:48+00:00",
   "mortimers|2027-01-01|blckbinpxrti": "2026-12-29T19:49:48+00:00",
   "mortimers|2027-01-02|alexisrose": "2026-12-29T19:49:48+00:00",
+  "mortimers|2027-01-03|kylo": "2027-01-01T14:15:15+00:00",
   "mortimers|2027-01-04|autotunekaraoke": "2026-12-29T19:49:48+00:00",
+  "mortimers|2027-01-05|rasc": "2027-01-01T14:15:15+00:00",
+  "mortimers|2027-01-06|freeshowtherapyculture": "2027-01-01T14:15:15+00:00",
+  "mortimers|2027-01-07|tootsieroll": "2027-01-01T14:15:15+00:00",
+  "mortimers|2027-01-08|munkrivers": "2027-01-01T14:15:15+00:00",
+  "mortimers|2027-01-09|pvcntrl": "2027-01-01T14:15:15+00:00",
+  "mortimers|2027-01-10|rewindandrepeat": "2027-01-01T14:15:15+00:00",
   "mortimers|2027-01-11|autotunekaraoke": "2026-12-29T19:49:48+00:00",
   "mortimers|2027-01-18|autotunekaraoke": "2026-12-29T19:49:48+00:00",
   "mortimers|2027-01-25|autotunekaraoke": "2026-12-29T19:49:48+00:00",
@@ -4915,6 +5008,8 @@
   "white-squirrel|2027-01-29|hazyphasewseminargrandholler": "2026-12-29T19:49:48+00:00",
   "white-squirrel|2027-01-29|newriverboatramblers": "2026-12-29T19:49:48+00:00",
   "white-squirrel|2027-01-30|bigtrouble": "2026-12-31T14:18:47+00:00",
-  "white-squirrel|2027-01-30|machoffmann": "2026-12-31T14:18:47+00:00"
+  "white-squirrel|2027-01-30|calavrosawxawaroandhatebeast": "2027-01-01T14:15:15+00:00",
+  "white-squirrel|2027-01-30|machoffmann": "2026-12-31T14:18:47+00:00",
+  "white-squirrel|2027-01-31|chasedburkhartbandwcolinroymonetteandladymercury": "2027-01-01T14:15:15+00:00"
  }
 }
